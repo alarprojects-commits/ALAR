@@ -225,6 +225,43 @@ Route::get('/blog/hire-executive-chauffeur-nj-rates-vehicles-booking', function 
     return view('blogs.hire-executive-chauffeur-nj-rates-vehicles-booking');
 })->name('blog.hire-executive-chauffeur-nj-rates-vehicles-booking');
 
+// Legacy WordPress / old slug 301s (Day 4 SEO) → current primary URLs only.
+$legacyRedirects = [
+    '/newark-airport' => '/airports/ewr',
+    '/jfk-airport' => '/airports/jfk',
+    '/jfk-airport-limo-service' => '/airports/jfk',
+    '/laguardia-airport' => '/airports/lga',
+    '/laguardia-airport-transportation' => '/airports/lga',
+    '/los-angeles-international-airport' => '/airports/lax',
+    '/seattle-tacoma-international-airport' => '/airports/sea',
+    '/group-transportation' => '/services/group-transportation',
+    // party-bus-service / party-bus-rental already redirected above
+    '/wedding-limo-and-car-service' => '/services/wedding-limo',
+    '/prom-limo-rental' => '/services/prom-limo',
+    '/sporting-events' => '/services/sporting-events',
+    '/sporting-event-transportation' => '/services/sporting-events',
+    '/hourly-service' => '/services/hourly-limo',
+    '/luxury-new-jersey-limo-service' => '/services/chauffeured-service',
+    '/book-now' => '/book-online',
+    '/our-fleets' => '/our-fleet',
+    '/newyork' => '/service-areas/new-york',
+    '/san-francisco' => '/service-areas/california',
+    '/san-francisco-airport' => '/service-areas/california',
+    '/san-francisco-international-airport' => '/service-areas/california',
+    '/luxury-limo-service-in-san-francisco' => '/service-areas/california',
+    '/seattle' => '/service-areas/washington',
+    '/state-limousine-in-las-vegas-nevada' => '/service-areas/nevada',
+    '/information/privacy_policy.html' => '/privacy-policy',
+    '/faqs' => '/contact-us',
+    '/frequently-asked-questions' => '/contact-us',
+    '/airport-transfer' => '/services/airport-transportation',
+];
+
+foreach ($legacyRedirects as $from => $to) {
+    Route::permanentRedirect($from, $to);
+    Route::permanentRedirect(rtrim($from, '/').'/', $to);
+}
+
 Route::fallback(function () {
     $path = '/'.ltrim(request()->path(), '/');
 
@@ -233,12 +270,15 @@ Route::fallback(function () {
         '#^/shop(/|$)#i',
         '#^/wp-(admin|content|includes|json|login|v2)(/|$)#i',
         '#^/wordpress(/|$)#i',
+        '#^/wp(/|$)#i',
         '#\\.aspx$#i',
         '#\\.jsp$#i',
         '#^/cgi-bin(/|$)#i',
         '#^/xmlrpc\\.php$#i',
         '#^/contents(/|$)#i',
         '#^/toyu(/|$)#i',
+        '#^/reserve(/|$)#i',
+        '#^/item(/|$)#i',
     ];
 
     foreach ($spam as $pattern) {

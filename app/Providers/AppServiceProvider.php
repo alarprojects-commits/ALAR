@@ -34,12 +34,6 @@ class AppServiceProvider extends ServiceProvider
             }
         }
 
-        // Block Japanese spam URLs (e.g., ?item/123 or ?item=123)
-        $queryString = request()->getQueryString();
-        if ($queryString && str_contains($queryString, 'item')) {
-            abort(404);
-        }
-
         View::composer(
             ['book-online', 'services.corporate-transportation', 'services.chauffeur-service'],
             function ($view) {
