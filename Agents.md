@@ -27,6 +27,7 @@
 - [Blog Keyword Usage Ledger](./.agent/blog-keyword-usage.md)
 - [GSC Cluster Tracking](./.agent/gsc-cluster-tracking.md)
 - [Tri-State Competitors](./.agent/competitors.md)
+- [Organic SEO Daily Plan](./.agent/seo-organic-daily-plan.md)
 
 ## Required Load Order
 1. `/.agent/agents.md`
@@ -41,6 +42,7 @@
 10. `/.agent/blog-keyword-usage.md`
 11. `/.agent/gsc-cluster-tracking.md`
 12. `/.agent/competitors.md`
+13. `/.agent/seo-organic-daily-plan.md`
 
 ## Fallback Policy
 - If a modular file is missing, keep processing with remaining files

@@ -1,0 +1,1028 @@
+# ALAR Organic Traffic — Day-by-Day SEO Execution Plan
+
+**Brand:** ALAR Chauffeur Service  
+**Domain:** https://alarchauffeurservice.com  
+**Goal:** Grow Google organic clicks and GA Organic Search sessions by fixing crawl waste, strengthening money pages, and pushing Tri-State clusters toward page 2 (then LAX).  
+**Baseline (Day 1 locked 2026-11-25 — use 28d for scorecards):**
+
+| Metric | Value | Source |
+|--------|-------|--------|
+| Organic Search sessions (28d) | 23 (5.04% of 456) | GA4 Traffic acquisition |
+| Web clicks (28d) | 11 | GSC Performance |
+| Impressions (28d) | 12.5K | GSC |
+| Avg CTR (28d) | 0.1% | GSC |
+| Avg position (28d) | 69.9 | GSC |
+| Indexed pages | 42 | GSC Pages |
+| Not indexed | 8.92K | GSC Pages |
+| Biggest waste URL | `/airports/lax` — 5,761 impressions (28d), 0 clicks, pos 82.3 | GSC |
+| Primary market URL | `/airports/ewr` — 455 impressions (28d), 1 click, pos 68.3 | GSC |
+
+**Related files (always follow):**
+- `/.agent/seo.md` — on-page rules
+- `/.agent/gsc-cluster-tracking.md` — one primary URL per cluster
+- `/.agent/blog-keywords.md` — approved keywords
+- `/.agent/competitors.md` — what to adapt (not copy)
+- `config/seo.php` — titles/descriptions when PageSeo is used
+
+---
+
+## How to use this file every day
+
+1. Open today’s **Day N** section.
+2. Complete every checkbox in order.
+3. Fill the **Daily log** row at the bottom of that day.
+4. If a day spills over, finish it before starting the next day (do not skip Day 1–5).
+5. Tell Cursor: `Perform Day N from /.agent/seo-organic-daily-plan.md` and paste any GSC/GA notes.
+
+### Daily time budget
+- **Light days:** 30–45 min (GSC checks, meta, indexing)
+- **Content days:** 60–120 min (page rewrites)
+- **Off-page days:** 45–90 min (citations / outreach)
+
+### Tools you need open
+- Google Search Console → `sc-domain:alarchauffeurservice.com`
+- Google Analytics 4 → Alar Chauffeur Service property
+- Azad SEO → Ahrefs and/or Semrush (when the day says so)
+- This repo in Cursor
+
+### Success definition (do not use site-wide avg position alone)
+Judge progress by **cluster primary URLs** in GSC (last 28 days vs previous 28):
+1. EWR / Newark core queries moving toward ≤20
+2. JFK / NJ↔JFK toward ≤25 then ≤20
+3. NJ chauffeur / airport / group clusters gaining clicks
+4. LAX moving 80s → 40s (Phase 3 — after Tri-State foundations)
+5. GA Organic Search sessions rising week over week
+
+### Hard rules
+- Brand: **ALAR Chauffeur Service**
+- Positioning: reserved chauffeur, confirmed rate — **not** Uber/Lyft/taxi
+- Do **not** invent published `$` rate tables unless marketing supplies real rates
+- Do **not** target competitor brand names as keywords
+- One `<h1>` per page; titles ~50–60 chars; meta descriptions ~140–160 chars
+- One primary URL per money query (see cluster map)
+- Do **not** use Indexifications / spam blast indexing as a substitute for real content
+
+---
+
+## Primary URL map (do not break)
+
+| Cluster | Primary URL | Support only |
+|---------|-------------|----------------|
+| Group transportation NJ | `/services/group-transportation` | `/service-areas/new-jersey` |
+| Chauffeur / executive NJ | `/services/chauffeured-service` | NJ service area |
+| Airport chauffeur NJ | `/services/airport-transportation` | EWR / JFK / LGA |
+| Newark / EWR | `/airports/ewr` | `/blog/newark-airport-car-service-ewr` |
+| JFK / NJ↔JFK | `/airports/jfk` | JFK blogs + NJ |
+| LGA | `/airports/lga` | Airport transportation |
+| Corporate NJ | `/services/corporate-transportation` | EWR + NJ |
+| Cruise port | `/services/cruise-port-transfers` | — |
+| LAX | `/airports/lax` | `/service-areas/california` |
+| SF / Bay Area | `/service-areas/california` | (no SFO page unless marketing commits) |
+
+---
+
+# PHASE 0 — Baseline & crawl hygiene (Days 1–5)
+
+> Goal: Stop wasting Google crawl budget. Without this, content work underperforms.
+
+---
+
+## Day 1 — Baseline snapshot + GSC inventory
+
+**Objective:** Lock today’s numbers so every later day is measurable.
+
+### Do
+- [x] GSC → Performance → **28 days** → screenshot / note: clicks, impressions, CTR, avg position
+- [x] GSC → Performance → Queries → export or copy top 25 queries (clicks + impressions + position)
+- [x] GSC → Performance → Pages → copy top 15 pages
+- [x] GSC → Pages (Indexing) → copy “Why pages aren’t indexed” table counts
+- [x] GA4 → Traffic acquisition → Last 28 days → note sessions by channel (Direct / Organic Search / Organic Social)
+- [x] Paste numbers into **Baseline log** below
+- [x] Confirm sitemap opens: `https://alarchauffeurservice.com/sitemap.xml` and child sitemaps
+
+### Baseline log (fill once)
+| Field | Value | Date |
+|-------|-------|------|
+| GSC clicks (28d) | 11 | 2026-11-25 |
+| GSC impressions (28d) | 12.5K | 2026-11-25 |
+| GSC CTR | 0.1% | 2026-11-25 |
+| GSC avg position | 69.9 | 2026-11-25 |
+| Indexed / Not indexed | 42 / 8.92K | 2026-11-25 |
+| GA Organic Search sessions (28d) | 23 (5.04%) | 2026-11-25 |
+| GA total sessions (28d) | 456 | 2026-11-25 |
+
+**GSC window:** Oct 26 – Nov 22, 2026 (Last 28 days in Search Console)  
+**GA4 window:** Oct 28 – Nov 24, 2026 (Last 28 days)
+
+### Known baseline problems (from Nov 2026 audit — verify still true)
+**Verified still true on 2026-11-25:**
+- Not found (404): **6,763** (confirmed)
+- Blocked by robots.txt: **1,872** (confirmed)
+- 403 forbidden: **199** (confirmed)
+- Crawled – currently not indexed: **34** (confirmed)
+- Only **42** indexed (confirmed)
+- Also: Page with redirect 18; Alternate canonical 13; Duplicate w/o canonical 10; Server error (5xx) 7; Excluded by noindex 7
+
+### Day 1 inventory — Top 25 queries (GSC, 28d)
+
+| # | Query | Clicks | Impressions | CTR | Position |
+|---|-------|--------|-------------|-----|----------|
+| 1 | car service ewr | 1 | 11 | 9.1% | 73.9 |
+| 2 | seattle airport car service | 1 | 4 | 25% | 26.3 |
+| 3 | car to las terminal 1 | 1 | 3 | 33.3% | 6.3 |
+| 4 | chauffeur services in new jersey | 1 | 1 | 100% | 1.0 |
+| 5 | alar | 0 | 703 | 0% | 3.8 |
+| 6 | car service to lax | 0 | 306 | 0% | 94.8 |
+| 7 | lax car service | 0 | 275 | 0% | 88.9 |
+| 8 | chauffeur service | 0 | 233 | 0% | 53.8 |
+| 9 | car service to lax airport | 0 | 126 | 0% | 81.3 |
+| 10 | lax airport car service | 0 | 126 | 0% | 84.7 |
+| 11 | car services from lax | 0 | 114 | 0% | 84.9 |
+| 12 | car service lax | 0 | 103 | 0% | 85.3 |
+| 13 | flat rent car service lax | 0 | 97 | 0% | 65.3 |
+| 14 | airport chauffeur service | 0 | 93 | 0% | 48.1 |
+| 15 | lax airport pickup service | 0 | 89 | 0% | 83.7 |
+| 16 | car service to airport lax | 0 | 87 | 0% | 82.7 |
+| 17 | car service in lax | 0 | 82 | 0% | 87.8 |
+| 18 | los angeles airport car service | 0 | 81 | 0% | 85.1 |
+| 19 | flat rate lax car service | 0 | 80 | 0% | 64.1 |
+| 20 | lax private car service | 0 | 79 | 0% | 85.2 |
+| 21 | los angeles car service from lax | 0 | 77 | 0% | 82.1 |
+| 22 | cheap lax car service | 0 | 77 | 0% | 87.8 |
+| 23 | car services to lax | 0 | 74 | 0% | 79.6 |
+| 24 | lax car services | 0 | 73 | 0% | 87.1 |
+| 25 | los angeles car service lax | 0 | 72 | 0% | 80.7 |
+
+### Day 1 inventory — Top 15 pages (GSC, 28d)
+
+| # | Page | Clicks | Impressions | CTR | Position |
+|---|------|--------|-------------|-----|----------|
+| 1 | `/` | 5 | 829 | 0.6% | 5.9 |
+| 2 | `/airports/ewr` | 1 | 455 | 0.2% | 68.3 |
+| 3 | `/service-areas/nevada` | 1 | 165 | 0.6% | 72.2 |
+| 4 | `/service-areas/pennsylvania` | 1 | 44 | 2.3% | 65.7 |
+| 5 | `/about-us` | 1 | 24 | 4.2% | 12.9 |
+| 6 | `/contact-us` | 1 | 23 | 4.3% | 26.9 |
+| 7 | `/airports/sea` | 1 | 11 | 9.1% | 33.0 |
+| 8 | `/airports/lax` | 0 | 5,761 | 0% | 82.3 |
+| 9 | `/airports/hpn` | 0 | 967 | 0% | 78.9 |
+| 10 | `/blog/newark-airport-car-service-ewr` | 0 | 635 | 0% | 59.6 |
+| 11 | `/airports/jfk` | 0 | 490 | 0% | 76.8 |
+| 12 | `/service-areas/california` | 0 | 487 | 0% | 53.4 |
+| 13 | `/airports/lga` | 0 | 389 | 0% | 73.0 |
+| 14 | `/airports/phl` | 0 | 309 | 0% | 67.9 |
+| 15 | `/service-areas/new-york` | 0 | 295 | 0% | 65.8 |
+
+### Day 1 inventory — GA4 channels (28d sessions)
+
+| Channel | Sessions | Share |
+|---------|----------|-------|
+| Direct | 348 | 76.32% |
+| Organic Social | 72 | 15.79% |
+| Organic Search | 23 | 5.04% |
+| Cross-network | 7 | 1.54% |
+| Unassigned | 2 | 0.44% |
+| AI Assistant | 1 | 0.22% |
+| Paid Search | 1 | 0.22% |
+| Referral | 1 | 0.22% |
+| **Total** | **456** | **100%** |
+
+### Day 1 inventory — Sitemap live check
+
+| URL | Status | Notes |
+|-----|--------|-------|
+| `/sitemap.xml` | 200 | Valid sitemap index XML |
+| `/sitemap-main-pages.xml` | 200 | Valid urlset |
+| `/sitemap-services.xml` | 200 | Valid urlset |
+| `/sitemap-service-areas.xml` | 200 | Valid urlset |
+| `/sitemap-airports.xml` | 200 | Valid urlset |
+| `/sitemap-blogs.xml` | 200 | Valid urlset |
+
+### Done when
+- Baseline log row is complete and saved in this file (or a dated note under Day 1 log).
+
+### Day 1 log
+| Done? | Blockers | Notes |
+|-------|----------|-------|
+| Yes | None | Baseline locked 2026-11-25. Organic Search only 5% of sessions; LAX page dominates impressions (5.8K) at pos 82 with 0 clicks. Crawl waste unchanged (6.7K 404s + 1.8K robots). Ready for Day 2 robots.txt. |
+
+---
+
+## Day 2 — Robots.txt cleanup (Laravel-ready)
+
+**Objective:** Replace WordPress leftover robots rules with a clean allowlist/denylist for this Laravel site.
+
+**File:** `public/robots.txt`
+
+### Current problem
+Old file mixed useful spam Disallows with harmful blanket rules (`/*.php$`, `/*?*`). Google reports ~1.8K URLs blocked by robots.txt; ~6.7K separate 404s are a different GSC bucket.
+
+### Do
+- [x] List every public path that must stay crawlable: `/`, `/services/*`, `/airports/*`, `/service-areas/*`, `/blog/*`, `/book-online`, `/contact-us`, `/about-us`, sitemap URLs
+- [x] Rewrite `public/robots.txt` to:
+  - `Allow: /` for public content
+  - **Keep** defensive spam Disallows: `/wp-*`, `/wordpress/`, `/shop/`, `/cgi-bin/`, `/xmlrpc.php`, `.aspx`, `.jsp`, `/tag/`, `/category/`, `/author/`, `/search/`
+  - **Remove** blanket `Disallow: /*?*` (query-string block)
+  - **Remove** blanket `Disallow: /*.php$` (Laravel-hostile)
+  - Keep `Sitemap: https://alarchauffeurservice.com/sitemap.xml`
+- [x] Deploy / sync to live hosting (git push → cPanel)
+- [x] Live-check: `https://alarchauffeurservice.com/robots.txt` — matches repo (re-verified 2026-12-02)
+- [x] GSC → Removals is **not** required for robots changes; just confirm file is live
+
+### Acceptance
+- [x] Live robots.txt matches the new file (spam Disallows kept; no `/*.php$` / `/*?*`)
+- [x] No accidental Disallow of `/services`, `/airports`, `/blog`, `/service-areas`
+
+### Day 2 log
+| Done? | Live robots URL checked? | Notes |
+|-------|--------------------------|-------|
+| Yes | Yes (2026-12-02) | Complete. Spam Disallows kept; `/*.php$` + `/*?*` removed. Live matches local/repo. |
+
+---
+
+## Day 3 — 404 pattern diagnosis (sample 50 URLs)
+
+**Objective:** Understand what the 6.7K “Not found” URLs are so we can redirect or ignore correctly.
+
+### Do
+- [x] GSC → Pages → **Not found (404)** → Open examples → export or copy ~50 sample URLs
+- [x] Group samples into buckets:
+  1. Old WordPress (`/wp-content`, `/wp-admin`, post IDs, dates)
+  2. Old service/city slugs that should 301 to a live page
+  3. Spam / hack / gibberish paths (ignore; noindex not needed if already 404)
+  4. Typos of real ALAR URLs
+  5. Parameter or feed URLs
+- [x] Create a short table in notes (below)
+- [x] Identify top **10** valuable redirects (old money URLs → current primary URLs)
+
+### Fresh GSC counts (2026-12-02 / last update 11/27/26)
+| Metric | Day 1 baseline | Now |
+|--------|----------------|-----|
+| Not indexed | 8.92K | **5.83K** |
+| Indexed | 42 | **48** |
+| Not found (404) | 6,763 | **3,683** |
+| Blocked by robots.txt | 1,872 | 1,872 |
+| 403 | 199 | 198 |
+
+### Sample URLs reviewed (~50 from GSC 404 examples table)
+
+**A. Old money / city / airport slugs (redirect candidates)**
+- `/san-francisco-international-airport`
+- `/luxury-new-jersey-limo-service`
+- `/faqs`
+- `/group-transportation`
+- `/seattle-tacoma-international-airport`
+- `/laguardia-airport-transportation`
+- `/luxury-limo-service-in-san-francisco`
+- `/kansas-city`
+- `/party-bus-service`
+- `/party-bus-rental`
+- `/wedding-limo-and-car-service`
+- `/newark-airport`
+- `/jfk-airport-limo-service`
+- `/san-francisco`
+- `/laguardia-airport`
+- `/jfk-airport`
+- `/seattle`
+- `/los-angeles-international-airport`
+- `/our-fleets`
+- `/sporting-events`
+- `/newyork`
+- `/san-francisco-airport`
+- `/prom-limo-rental`
+- `/book-now`
+- `/hourly-service`
+- `/state-limousine-in-las-vegas-nevada`
+- `/information/privacy_policy.html`
+- `/airport-transfer`
+- `/sporting-event-transportation`
+
+**B. Removed / retired content (leave 404 or soft-ignore — do not 301 to homepage)**
+- `/blog/luxury-chauffeur-service-for-fifa-2026-in-nyc-new-jersey`
+- `/services/fifa-world-cup-2026-transportation`
+- `/kansas-city` / `/airport-transfers-kci` (out of market)
+
+**C. Spam / foreign casino / shop probes (ignore — prefer 410 via fallback; no homepage 301)**
+- `/shop/*`, `/shop/*.aspx`, `/toyu/*`, `/contents/*`
+- `/wp-content/*`, `/wp/v2/users/me`
+- Casino/spam slugs (`pin-up`, `mostbet`, foreign casino posts, `/item/*`)
+- `/cdn-cgi/zaraz/t`, `/hg`, `/jukyuban`, `/reserve/tool`
+
+### Pattern → action table
+
+| Pattern | Count estimate (of ~3.7K 404s) | Action |
+|---------|--------------------------------|--------|
+| `/wp-*`, `/shop/*`, `/toyu/*`, `.aspx`/`.jsp` spam | Large share | Keep robots Disallow + fallback **410**; no 301 |
+| Foreign casino / hack spam posts | Large share | Ignore; keep 404/410; never 301 → homepage |
+| Old airport/city/service slugs | Dozens of high-value | **301 → current primary URLs** (Day 4) |
+| Near-miss fleet/book/FAQ/privacy | Handful | 301 → `/our-fleet`, `/book-online`, `/contact-us` or `/privacy-policy` |
+| Retired FIFA / KC pages | Few | Leave 404 (intentional removal) |
+
+### Top 10+ redirects for Day 4 (old → live primary)
+
+| # | Old 404 URL | 301 target |
+|---|-------------|------------|
+| 1 | `/newark-airport` | `/airports/ewr` |
+| 2 | `/jfk-airport` | `/airports/jfk` |
+| 3 | `/jfk-airport-limo-service` | `/airports/jfk` |
+| 4 | `/laguardia-airport` | `/airports/lga` |
+| 5 | `/laguardia-airport-transportation` | `/airports/lga` |
+| 6 | `/los-angeles-international-airport` | `/airports/lax` |
+| 7 | `/seattle-tacoma-international-airport` | `/airports/sea` |
+| 8 | `/group-transportation` | `/services/group-transportation` |
+| 9 | `/party-bus-service` + `/party-bus-rental` | `/services/party-bus` |
+| 10 | `/wedding-limo-and-car-service` | `/services/wedding-limo` |
+| 11 | `/prom-limo-rental` | `/services/prom-limo` |
+| 12 | `/sporting-events` + `/sporting-event-transportation` | `/services/sporting-events` |
+| 13 | `/hourly-service` | `/services/hourly-limo` |
+| 14 | `/luxury-new-jersey-limo-service` | `/services/chauffeured-service` |
+| 15 | `/book-now` | `/book-online` |
+| 16 | `/our-fleets` | `/our-fleet` |
+| 17 | `/newyork` | `/service-areas/new-york` |
+| 18 | `/san-francisco` + `/san-francisco-airport` + `/san-francisco-international-airport` + `/luxury-limo-service-in-san-francisco` | `/service-areas/california` (SF support; no SFO airport page) |
+| 19 | `/seattle` | `/service-areas/washington` |
+| 20 | `/state-limousine-in-las-vegas-nevada` | `/service-areas/nevada` |
+| 21 | `/information/privacy_policy.html` | `/privacy-policy` |
+| 22 | `/faqs` + `/frequently-asked-questions` | `/contact-us` |
+
+### Do not
+- Mass-create hundreds of thin pages just to “fix” 404 counts
+- 301 spam URLs to homepage (homepage soft-404 risk / dilution)
+
+### Day 3 log
+| Done? | Top 10 redirects listed? | Notes |
+|-------|--------------------------|-------|
+| Yes | Yes (22 mapped for Day 4) | 404s already down 6.7K → 3.7K. Biggest win for Day 4 = old airport/service slug 301s. Spam/shop stay ignore+410. |
+
+---
+
+## Day 4 — Implement redirects + fix 403s
+
+**Objective:** Recover link equity and stop soft confusion on near-miss URLs.
+
+### Do
+- [x] Implement the Day 3 top 10–20 redirects in Laravel (`routes/web.php` redirects, or server rewrite rules — match existing project pattern)
+- [x] GSC → Pages → **Blocked due to access forbidden (403)** → open examples
+- [x] For each 403 pattern: either allow public GETs that should be public, or return clean 404, or noindex+login wall for true private areas
+- [x] Fix any accidental 403 on CSS/JS/assets if present (N/A — not asset 403s)
+- [x] Deploy (git push → cPanel)
+- [x] Spot-check 5 redirected URLs in browser (expect 301 → correct final URL)
+- [x] Spot-check 3 former 403 URLs
+
+### Acceptance
+- [x] Redirect targets are **primary cluster URLs**, not random blogs
+- [x] No redirect chains (A→B→C); one hop preferred
+
+### 403 findings (2026-12-02)
+- GSC 403 examples (~198): almost all `/?item/#####` spam query URLs
+- Root cause: `AppServiceProvider` aborted 404 for any query containing `item` **during boot** → exception view called `route('home')` before routes ready → **500** (reported historically as 403)
+- Fix: removed boot abort; `SetSeoHeaders` now returns **410 Gone** + `noindex` for `item` query spam; robots.txt Disallow `/*?item`
+
+### Local spot-checks (artisan serve)
+| URL | Result |
+|-----|--------|
+| `/newark-airport` | 301 → `/airports/ewr` |
+| `/jfk-airport-limo-service` | 301 → `/airports/jfk` |
+| `/laguardia-airport-transportation` | 301 → `/airports/lga` |
+| `/los-angeles-international-airport` | 301 → `/airports/lax` |
+| `/group-transportation` | 301 → `/services/group-transportation` |
+| `/book-now` | 301 → `/book-online` |
+| `/faqs` | 301 → `/contact-us` |
+| `/?item/30232874` | 410 |
+| `/?item=510591824` | 410 |
+
+### Day 4 log
+| Done? | Redirects shipped | 403 fixes | Notes |
+|-------|-------------------|-----------|-------|
+| Yes | ~25 legacy 301s in `routes/web.php` | `?item` spam → 410 + robots Disallow | Local spot-checks pass. Pushed `696e827`. Live still 404/500 on 2026-12-02 check — cPanel sync lag; re-verify live after deploy catches up. |
+
+---
+
+## Day 5 — Sitemap + indexation hygiene
+
+**Objective:** Ensure Google is offered only real, canonical, indexable URLs.
+
+### Do
+- [ ] Open `app/Http/Controllers/SitemapController.php` (and any related config)
+- [ ] Confirm every **primary URL** from the cluster map is in the correct sitemap
+- [ ] Remove from sitemaps: thank-you pages, thin duplicates, noindex pages, non-canonical alternates
+- [ ] Confirm chauffeur URL matches live route (`services.chauffeured-service` / correct slug)
+- [ ] Live-fetch each sitemap listed in GSC:
+  - `sitemap.xml`
+  - `sitemap-main-pages.xml`
+  - `sitemap-services.xml`
+  - `sitemap-airports.xml`
+  - `sitemap-service-areas.xml`
+  - `sitemap-blogs.xml`
+- [ ] GSC → Sitemaps → resubmit / ensure “Success” status
+- [ ] GSC URL Inspection on these primaries → **Request indexing** if “URL is not on Google” or stale:
+  - `/`
+  - `/airports/ewr`
+  - `/airports/jfk`
+  - `/airports/lga`
+  - `/airports/lax`
+  - `/service-areas/new-jersey`
+  - `/services/airport-transportation`
+  - `/services/chauffeured-service`
+  - `/services/group-transportation`
+
+### Day 5 log
+| Done? | Primaries requested | Sitemap issues found | Notes |
+|-------|---------------------|----------------------|-------|
+| | | | |
+
+---
+
+# PHASE 1 — Tri-State money pages (Days 6–14)
+
+> Goal: Improve the pages that can actually win local commercial intent (EWR, JFK, NJ, airport service, chauffeur, group).
+
+**Content pattern for every money page (checklist reuse):**
+- [ ] One clear H1 matching intent
+- [ ] Opening paragraph: who / where / what (Edison NJ desk + reserved chauffeur)
+- [ ] **Included in your confirmed rate** block: flight tracking (airports), complimentary wait policy as already stated on site, meet & greet when arranged, luggage help; honest note on tolls/gratuity in quote
+- [ ] Corridor block (e.g. Edison / Central NJ → EWR)
+- [ ] Fleet / who it’s for (exec, family, group) without stuffing
+- [ ] FAQ (3–6 real questions) + FAQ schema if pattern exists
+- [ ] CTAs: Book Online + Free Quote
+- [ ] Internal links to sibling primaries with descriptive anchors
+- [ ] Sync `config/seo.php` or Blade `@section('meta_title')` / `meta_description`
+
+---
+
+## Day 6 — Audit all Tri-State primaries (read-only)
+
+**Objective:** Know exact gaps before rewriting.
+
+### Pages to open live + in code
+- [ ] `/airports/ewr` → `resources/views/airports/ewr.blade.php`
+- [ ] `/airports/jfk` → `resources/views/airports/jfk.blade.php`
+- [ ] `/airports/lga` → `resources/views/airports/lga.blade.php`
+- [ ] `/service-areas/new-jersey` → matching Blade
+- [ ] `/services/airport-transportation`
+- [ ] `/services/chauffeured-service`
+- [ ] `/services/group-transportation`
+- [ ] `/services/corporate-transportation`
+- [ ] `/blog/newark-airport-car-service-ewr` (support only)
+
+### Score each page (Y/N)
+| Page | Unique H1 | Inclusions | Corridor | FAQ | Strong CTA | Meta OK | Links to primary siblings |
+|------|-----------|------------|----------|-----|------------|---------|---------------------------|
+| EWR | | | | | | | |
+| JFK | | | | | | | |
+| LGA | | | | | | | |
+| NJ | | | | | | | |
+| Airport svc | | | | | | | |
+| Chauffeur | | | | | | | |
+| Group | | | | | | | |
+
+### Also
+- [ ] GSC filter each primary URL → note impressions / position (28d)
+- [ ] Check cannibalization: do EWR queries also rank the Newark blog or homepage? Note conflicts.
+
+### Day 6 log
+| Done? | Worst 3 pages | Cannibalization notes |
+|-------|---------------|------------------------|
+| | | |
+
+---
+
+## Day 7 — Rewrite `/airports/ewr` (primary)
+
+**Objective:** Move EWR from ~pos 68 toward page 2 with commercial clarity.
+
+### Keywords (natural use — from bank + GSC)
+Primary intent: Newark / EWR car service / airport chauffeur  
+Support: Edison NJ → EWR, flight tracking, meet and greet, confirmed rate
+
+### Do
+- [ ] Apply full money-page checklist to `ewr.blade.php`
+- [ ] Soften any copy that makes the blog compete as the main EWR result
+- [ ] Add internal links: → airport-transportation, NJ, JFK, LGA, Book Online
+- [ ] Update meta title/description (50–60 / 140–160)
+- [ ] Validate JSON-LD still valid if present
+- [ ] Deploy → URL Inspection → Request indexing
+- [ ] From Newark blog: add 1 clear contextual link to `/airports/ewr` with natural anchor (“Newark Airport car service”)
+
+### Acceptance
+- [ ] Page answers “book reserved chauffeur to/from EWR” in first screenful
+- [ ] Blog is clearly support, not twin money page
+
+### Day 7 log
+| Done? | Meta title used | Notes |
+|-------|-----------------|-------|
+| | | |
+
+---
+
+## Day 8 — Rewrite `/airports/jfk` (primary)
+
+### Do
+- [ ] Money-page checklist on `jfk.blade.php`
+- [ ] Corridors: NJ → JFK and CT (Stamford/Greenwich/Fairfield) → JFK
+- [ ] Links to EWR, LGA, NJ, CT service area, airport-transportation
+- [ ] Meta update + deploy + Request indexing
+- [ ] GSC: note JFK query impressions after change (for Day 15 compare)
+
+### Day 8 log
+| Done? | Corridors added | Notes |
+|-------|-----------------|-------|
+| | | |
+
+---
+
+## Day 9 — Rewrite `/airports/lga` + strengthen `/services/airport-transportation`
+
+### Do
+- [ ] LGA: money-page checklist; Tri-State pickup framing; links to JFK/EWR
+- [ ] Airport transportation service page:
+  - Cut keyword dumps if present
+  - Add inclusions block
+  - Corridor CTAs to EWR / JFK / LGA primaries (not thin lists only)
+- [ ] Ensure this page does **not** steal EWR/JFK H1 intent (it is hub; airports are primaries for airport-name queries)
+- [ ] Meta + deploy + Request indexing for both
+
+### Day 9 log
+| Done? | Notes |
+|-------|-------|
+| | |
+
+---
+
+## Day 10 — Rewrite `/service-areas/new-jersey`
+
+### Do
+- [ ] Edison / Middlesex / Central NJ → EWR / JFK / LGA / TEB corridor block
+- [ ] Link strongly to airport primaries + chauffeur + group + corporate
+- [ ] Include local trust: Edison desk address if appropriate for NAP consistency
+- [ ] Meta aimed at NJ chauffeur / airport car service intent (not California)
+- [ ] Deploy + Request indexing
+
+### Day 10 log
+| Done? | Notes |
+|-------|-------|
+| | |
+
+---
+
+## Day 11 — Chauffeur + group + corporate service pages
+
+### Do
+- [ ] `/services/chauffeured-service` — executive / premium NJ intent; inclusions; link to airports
+- [ ] `/services/group-transportation` — Sprinter/group NJ; clear passenger/luggage framing; CTA
+- [ ] `/services/corporate-transportation` — Newark/Edison corporate + airport links
+- [ ] Confirm no three pages share the same H1/title pattern
+- [ ] Meta + deploy + Request indexing
+
+### Day 11 log
+| Done? | Notes |
+|-------|-------|
+| | |
+
+---
+
+## Day 12 — Title & meta pass (all Tri-State primaries)
+
+**Objective:** Prepare CTR wins when positions enter 20–40.
+
+### Do
+- [ ] For each primary below, rewrite title + description in Blade/`config/seo.php`:
+
+| URL | Title must include | Avoid |
+|-----|--------------------|-------|
+| `/airports/ewr` | Newark / EWR + car service or chauffeur + ALAR | Generic “best limo” |
+| `/airports/jfk` | JFK + NJ or Tri-State + chauffeur | Stuffing all airports |
+| `/airports/lga` | LGA + chauffeur/car service | Duplicate of JFK title |
+| `/service-areas/new-jersey` | New Jersey + chauffeur / black car | California terms |
+| `/services/airport-transportation` | Airport + chauffeur + Tri-State/NJ | Naming only LAX |
+| `/services/chauffeured-service` | Chauffeur service NJ / executive | Rideshare language |
+| `/services/group-transportation` | Group transportation NJ / Sprinter | Vague “travel” |
+| `/` | Brand-forward + Tri-State chauffeur | Keyword salad |
+
+- [ ] Check live `<title>` and meta description in View Source
+- [ ] Keep brand: ALAR Chauffeur Service
+
+### Day 12 log
+| Done? | Pages updated count | Notes |
+|-------|---------------------|-------|
+| | | |
+
+---
+
+## Day 13 — Internal linking map (sitewide)
+
+**Objective:** Force Google to understand primary URLs.
+
+### Do
+- [ ] Homepage: add/adjust links to EWR, JFK, NJ, chauffeur, group (descriptive anchors)
+- [ ] Footer / nav: confirm airport hub + services hub reachable in ≤2 clicks
+- [ ] California / LAX / SF pages: do **not** outrank Tri-State in global nav priority
+- [ ] Blog index: feature Newark EWR post with link to `/airports/ewr`
+- [ ] Soften competing H1/meta on support pages that share impressions with primaries (Day 6 notes)
+- [ ] Grep codebase for orphan money pages (linked from nowhere)
+
+### Anchor examples (good)
+- “Newark Airport car service”
+- “JFK chauffeur from New Jersey”
+- “Group Sprinter transportation in NJ”
+
+### Anchor examples (bad)
+- “Click here”
+- “Learn more”
+- Exact spammy keyword repeated 20 times
+
+### Day 13 log
+| Done? | Orphans found | Notes |
+|-------|---------------|-------|
+| | | |
+
+---
+
+## Day 14 — Phase 1 QA + GSC biweekly review #1
+
+### Do
+- [ ] Mobile check all rewritten pages
+- [ ] One H1 each; heading order sane
+- [ ] Forms / Book Online still work
+- [ ] Follow `/.agent/gsc-cluster-tracking.md` biweekly checklist
+- [ ] Fill cluster log:
+
+| Date | Cluster | Avg pos (sample) | Clicks | Notes |
+|------|---------|------------------|--------|-------|
+| | EWR | | | |
+| | JFK | | | |
+| | LGA | | | |
+| | NJ chauffeur | | | |
+| | Group NJ | | | |
+| | Airport svc | | | |
+
+- [ ] GA4: Organic Search sessions last 7 days vs previous 7
+
+### Day 14 log
+| Done? | Biggest win | Biggest gap |
+|-------|-------------|-------------|
+| | | |
+
+---
+
+# PHASE 2 — Content depth, blogs, CT, cruise (Days 15–21)
+
+> Goal: Support primaries with useful content; capture assisting queries; fix secondary geo without starving Tri-State.
+
+---
+
+## Day 15 — Blog plan from GSC + keyword bank
+
+### Do
+- [ ] Open `/.agent/blog-keywords.md` + `/.agent/blog-keyword-usage.md`
+- [ ] Pick **3** blog topics (one cluster each), unused primaries preferred:
+  1. EWR / Newark support (if gaps remain)
+  2. JFK from NJ / Edison corridor
+  3. Group transportation NJ **or** corporate Newark
+- [ ] For each: 1 primary + 3–4 secondary keywords from **same** cluster
+- [ ] Each blog must link to its **primary money URL** in the first third of the article
+- [ ] Write outline only today (H2s + FAQ + CTA)
+
+### Day 15 log
+| Blog topic | Primary URL it supports | Keywords |
+|------------|-------------------------|----------|
+| | | |
+| | | |
+| | | |
+
+---
+
+## Day 16 — Publish blog #1 + update usage ledger
+
+### Do
+- [ ] Write + publish blog #1
+- [ ] Meta title/description
+- [ ] Image alts
+- [ ] Internal links to primary + 2 siblings
+- [ ] Append usage to `/.agent/blog-keyword-usage.md`
+- [ ] Add to blog sitemap / confirm auto-inclusion
+- [ ] Request indexing
+
+### Day 16 log
+| Done? | URL | Notes |
+|-------|-----|-------|
+| | | |
+
+---
+
+## Day 17 — Publish blog #2
+
+### Do
+- [ ] Same checklist as Day 16 for blog #2
+- [ ] Ensure it does not cannibalize Day 16 (different cluster)
+
+### Day 17 log
+| Done? | URL | Notes |
+|-------|-----|-------|
+| | | |
+
+---
+
+## Day 18 — Connecticut corridors + cruise port
+
+### Do
+- [ ] `/service-areas/connecticut` — Fairfield / Stamford / Greenwich → JFK / BDL / EWR commercial blocks + CTAs
+- [ ] `/airports/bdl` — quick inclusions + CT links if thin
+- [ ] `/services/cruise-port-transfers` — clear ports + Tri-State pickup + link to airports where relevant
+- [ ] Meta + deploy + indexing requests
+
+### Day 18 log
+| Done? | Notes |
+|-------|-------|
+| | |
+
+---
+
+## Day 19 — Publish blog #3 + FAQ schema sweep
+
+### Do
+- [ ] Publish blog #3
+- [ ] On EWR, JFK, NJ, airport-transportation: ensure FAQ blocks exist and JSON-LD is valid (match existing `@push('schema')` pattern)
+- [ ] Test with Rich Results Test (optional) for 1–2 URLs
+
+### Day 19 log
+| Done? | Notes |
+|-------|-------|
+| | |
+
+---
+
+## Day 20 — Image SEO + page speed basics
+
+### Do
+- [ ] Audit hero/fleet images on money pages: descriptive `alt`, compressed file sizes
+- [ ] Lazy-load where the theme already supports it; don’t break LCP hero if design requires eager load
+- [ ] Remove unused giant media on rewritten pages if any
+- [ ] GSC → Core Web Vitals: note if data appeared; if still “No data”, skip obsessing
+- [ ] GA4 → Landing page: check bounce/engagement on `/` vs EWR vs Book Online
+
+### Day 20 log
+| Done? | Images fixed | Notes |
+|-------|--------------|-------|
+| | | |
+
+---
+
+## Day 21 — Phase 2 review + cannibalization recheck
+
+### Do
+- [ ] GSC Pages tab: for `car service ewr`, `newark airport car service`, `jfk car service`, `chauffeur service new jersey` — which URL wins impressions?
+- [ ] If wrong URL wins: strengthen internal links to primary; soften support title
+- [ ] Update biweekly cluster log
+- [ ] Confirm California page impression drop (earlier −89%) — decide whether to schedule LAX work next (yes if Tri-State pages are updated)
+
+### Day 21 log
+| Query | Winning URL | Correct primary? | Action |
+|-------|-------------|------------------|--------|
+| | | | |
+
+---
+
+# PHASE 3 — LAX / West Coast recovery (Days 22–26)
+
+> Goal: Turn `/airports/lax` from 6K impressions @ pos 82 into a click-producing page — **after** Tri-State foundations.
+
+---
+
+## Day 22 — LAX page full rewrite
+
+### Do
+- [ ] Rewrite `resources/views/airports/lax.blade.php` with money-page checklist
+- [ ] CA positioning as secondary market (honest coverage — don’t fake “based in LA” if desk is Edison)
+- [ ] Inclusions + terminals framing + Book CTA
+- [ ] California service area links **to** LAX as primary for LAX queries
+- [ ] Meta targeting: LAX car service / LAX airport chauffeur (not NJ terms)
+- [ ] Deploy + Request indexing
+
+### Day 22 log
+| Done? | Notes |
+|-------|-------|
+| | |
+
+---
+
+## Day 23 — California + SF support pages
+
+### Do
+- [ ] `/service-areas/california` — recover from impression drop; support LAX/SF; don’t outrank `/airports/lax` for “lax car service”
+- [ ] `/service-areas/san-francisco` — luxury chauffeur SF intent (already has some clicks); link to CA hub; no fake SFO airport page unless committed
+- [ ] Meta pass + internal links
+- [ ] Deploy + indexing
+
+### Day 23 log
+| Done? | Notes |
+|-------|-------|
+| | |
+
+---
+
+## Day 24 — LAS + SEA light upgrades
+
+### Do
+- [ ] `/airports/las` and `/airports/sea` — ensure unique H1, inclusions, meta, CTA (lighter pass than LAX)
+- [ ] Nevada / Washington service-area cross-links if pages exist
+- [ ] Don’t prioritize these over EWR/JFK in nav
+
+### Day 24 log
+| Done? | Notes |
+|-------|-------|
+| | |
+
+---
+
+## Day 25 — Azad SEO: keyword gap (Ahrefs or Semrush)
+
+### Do
+- [ ] Azad → Ahrefs or Semrush → Site Explorer / Organic Research for:
+  - `alarchauffeurservice.com`
+  - 2–3 competitors from `/.agent/competitors.md` (e.g. affordablelimo.com, ewr-limo.com, lsblackcars.com)
+- [ ] Export top competitor organic keywords for EWR / JFK / NJ chauffeur
+- [ ] List **15 gaps** ALAR should target on existing primaries (not 15 new thin pages)
+- [ ] Add gaps as H2/FAQ candidates on existing Day 7–11 pages (edit, don’t spawn duplicates)
+
+### Deliverable table
+| Keyword | Competitor ranking | ALAR primary URL | On-page action |
+|---------|--------------------|------------------|----------------|
+| | | | |
+
+### Day 25 log
+| Done? | Tool used | Gaps listed |
+|-------|-----------|-------------|
+| | | |
+
+---
+
+## Day 26 — Azad SEO: backlink gap + outreach list
+
+### Do
+- [ ] Ahrefs/Majestic: referring domains for ALAR vs 2 competitors
+- [ ] Build outreach list (20 targets): local NJ chambers, hotels near Edison, airport travel guides, wedding vendors (if relevant), corporate mobility blogs
+- [ ] Prepare 1 short pitch template (no spam blasts)
+- [ ] Submit 5 genuine citations/listings with consistent NAP:
+  - ALAR Chauffeur Service
+  - 10 Fairmount Ave, Edison, NJ 08820, US
+  - Live phone/email from site
+- [ ] Disavow **only** if toxic spam is clearly harming — otherwise skip
+
+### Day 26 log
+| Done? | Citations submitted | Outreach emails sent |
+|-------|---------------------|----------------------|
+| | | |
+
+---
+
+# PHASE 4 — Conversion, measurement, next cycle (Days 27–30)
+
+---
+
+## Day 27 — CTR + SERP snippet polish
+
+### Do
+- [ ] GSC → Queries with impressions > 50 and CTR = 0% → list top 20
+- [ ] Map each to a primary URL; improve title/description only on that URL
+- [ ] Brand query `alar` (high impressions / low clicks historically): ensure homepage title clearly says **ALAR Chauffeur Service** + Edison/NJ chauffeur
+- [ ] Check Google live SERP for brand + “EWR car service” (incognito)
+
+### Day 27 log
+| Query | URL | New title |
+|-------|-----|-----------|
+| | | |
+
+---
+
+## Day 28 — GA4 cleanup for SEO decisions
+
+### Do
+- [ ] Confirm Organic Search key events (quote/book) fire
+- [ ] Mark important events if not already (generate_lead / form submit)
+- [ ] Create a simple Explore or note: Landing page × Session source = Organic Search
+- [ ] Compare engagement: Organic Search vs Direct (Organic should stay higher quality)
+
+### Day 28 log
+| Done? | Key events working? | Notes |
+|-------|---------------------|-------|
+| | | |
+
+---
+
+## Day 29 — Full QA crawl of money URLs
+
+### Do
+- [ ] Click every primary URL live — 200 OK, no noindex by mistake
+- [ ] Canonical = self
+- [ ] Sitemap contains them
+- [ ] No duplicate title tags across primaries
+- [ ] Robots.txt still clean
+- [ ] Fix anything broken from earlier days
+
+### Day 29 checklist table
+| URL | 200 | Indexed (GSC) | Unique title | Canonical OK |
+|-----|-----|---------------|--------------|--------------|
+| `/` | | | | |
+| `/airports/ewr` | | | | |
+| `/airports/jfk` | | | | |
+| `/airports/lga` | | | | |
+| `/airports/lax` | | | | |
+| `/service-areas/new-jersey` | | | | |
+| `/services/airport-transportation` | | | | |
+| `/services/chauffeured-service` | | | | |
+| `/services/group-transportation` | | | | |
+
+### Day 29 log
+| Done? | Issues fixed | Notes |
+|-------|--------------|-------|
+| | | |
+
+---
+
+## Day 30 — Month scorecard + next 30-day plan seed
+
+### Do
+- [ ] GSC 28d vs Day 1 baseline (clicks, impressions, CTR)
+- [ ] Per-cluster positions (EWR, JFK, LGA, NJ, LAX)
+- [ ] GA Organic Search sessions 28d vs baseline
+- [ ] Indexed count vs not indexed (404/robots should trend down over weeks — not overnight)
+- [ ] Write **Top 5 wins** and **Top 5 remaining gaps**
+- [ ] Seed next month priorities (example): more CT town corridors, PHL/BOS depth, digital PR, more group NJ content
+
+### Month scorecard
+| KPI | Day 1 | Day 30 | Δ |
+|-----|-------|--------|---|
+| GSC clicks (28d) | | | |
+| GSC impressions (28d) | | | |
+| GSC CTR | | | |
+| GA Organic sessions (28d) | | | |
+| Indexed pages | | | |
+| EWR sample pos | | | |
+| JFK sample pos | | | |
+| LAX sample pos | | | |
+
+### Day 30 log
+| Done? | Next month focus |
+|-------|------------------|
+| | |
+
+---
+
+# Ongoing habits (after Day 30)
+
+### Every Monday (20 min)
+- [ ] GSC Performance 7d: clicks + new queries
+- [ ] Check Coverage anomalies (spike in 404/5xx)
+
+### Every 14 days
+- [ ] Full `/.agent/gsc-cluster-tracking.md` checklist + log row
+
+### Every new page
+- [ ] Follow `/.agent/seo.md`
+- [ ] Add to sitemap if public
+- [ ] Link from a hub/primary
+- [ ] Update keyword usage ledger if blog
+
+### Never
+- [ ] Buy spam links / PBNs
+- [ ] Auto-index blast thin URLs
+- [ ] Duplicate the same article across airports with spun text
+- [ ] Publish fake dollar rates
+- [ ] Target competitor brands
+
+---
+
+# Quick “ask Cursor” prompts
+
+Copy-paste when you start work:
+
+- `Perform Day X from /.agent/seo-organic-daily-plan.md. Follow /.agent/seo.md and cluster primaries in /.agent/gsc-cluster-tracking.md.`
+- `Rewrite /airports/ewr per Day 7 money-page checklist; sync config/seo.php; don’t invent prices.`
+- `Implement Day 4 redirects from this list: …`
+- `Compare these GSC queries to primary URLs and fix cannibalization: …`
+
+---
+
+# Removals / additions summary
+
+### Remove or stop
+- WordPress-era robots rules that don’t match Laravel (Day 2)
+- Soft competition between blogs and airport primaries (soften support pages)
+- Keyword-dump sections on service pages
+- Sitemap entries for noindex / junk URLs
+- Homepage 301 dumping for spam 404s
+
+### Add
+- Clean robots + redirects for valuable old URLs
+- Inclusions + corridor blocks on money pages
+- FAQ + schema where missing
+- 3 supporting blogs tied to primaries
+- Citation / NAP consistency + selective outreach
+- Measurement: baseline → Day 14 → Day 30 scorecards
+
+### Improve
+- EWR, JFK, LGA, NJ, airport, chauffeur, group first
+- LAX second wave
+- Titles/metas for CTR
+- Internal linking to one primary per cluster
