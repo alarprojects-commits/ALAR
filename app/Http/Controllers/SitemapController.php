@@ -22,7 +22,7 @@ class SitemapController extends Controller
                 'services.concert-festival',
                 'services.party-bus',
                 'services.cruise-port-transfers',
-                'services.chauffeur-service', // view path; live route name is services.chauffeured-service
+                'services.chauffeur-service', // Blade view path (route name: services.chauffeured-service)
                 'services.hourly-limo',
             ])],
             ['loc' => route('sitemap.service-areas'), 'lastmod' => $this->latestLastmod([
@@ -100,10 +100,10 @@ class SitemapController extends Controller
             $this->page('services.wedding-limo', 'services.wedding-limo', 'monthly', '0.8'),
             $this->page('services.prom-limo', 'services.prom-limo', 'monthly', '0.7'),
             $this->page('services.sporting-events', 'services.sporting-events', 'monthly', '0.7'),
-            $this->page('services.group-transportation', 'services.group-transportation', 'monthly', '0.7'),
+            $this->page('services.group-transportation', 'services.group-transportation', 'monthly', '0.8'),
             $this->page('services.concert-festival', 'services.concert-festival', 'monthly', '0.7'),
             $this->page('services.party-bus', 'services.party-bus', 'monthly', '0.7'),
-            $this->page('services.cruise-port-transfers', 'services.cruise-port-transfers', 'monthly', '0.7'),
+            $this->page('services.cruise-port-transfers', 'services.cruise-port-transfers', 'monthly', '0.8'),
             $this->page('services.chauffeured-service', 'services.chauffeur-service', 'monthly', '0.8'),
             $this->page('services.hourly-limo', 'services.hourly-limo', 'monthly', '0.8'),
         ]);
@@ -136,7 +136,7 @@ class SitemapController extends Controller
             $this->page('airports.phl', 'airports.phl', 'monthly', '0.7'),
             $this->page('airports.bdl', 'airports.bdl', 'monthly', '0.7'),
             $this->page('airports.bos', 'airports.bos', 'monthly', '0.7'),
-            $this->page('airports.lax', 'airports.lax', 'monthly', '0.7'),
+            $this->page('airports.lax', 'airports.lax', 'monthly', '0.8'),
             $this->page('airports.las', 'airports.las', 'monthly', '0.7'),
             $this->page('airports.sea', 'airports.sea', 'monthly', '0.7'),
         ]);

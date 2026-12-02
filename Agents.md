@@ -28,6 +28,7 @@
 - [GSC Cluster Tracking](./.agent/gsc-cluster-tracking.md)
 - [Tri-State Competitors](./.agent/competitors.md)
 - [Organic SEO Daily Plan](./.agent/seo-organic-daily-plan.md)
+- [Organic SEO Next-Cycle Strategy](./.agent/seo-organic-next-cycle-strategy.md) — after Day 30
 
 ## Required Load Order
 1. `/.agent/agents.md`
@@ -43,6 +44,7 @@
 11. `/.agent/gsc-cluster-tracking.md`
 12. `/.agent/competitors.md`
 13. `/.agent/seo-organic-daily-plan.md`
+14. `/.agent/seo-organic-next-cycle-strategy.md`
 
 ## Fallback Policy
 - If a modular file is missing, keep processing with remaining files

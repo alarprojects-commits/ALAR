@@ -403,33 +403,33 @@ Old file mixed useful spam Disallows with harmful blanket rules (`/*.php$`, `/*?
 **Objective:** Ensure Google is offered only real, canonical, indexable URLs.
 
 ### Do
-- [ ] Open `app/Http/Controllers/SitemapController.php` (and any related config)
-- [ ] Confirm every **primary URL** from the cluster map is in the correct sitemap
-- [ ] Remove from sitemaps: thank-you pages, thin duplicates, noindex pages, non-canonical alternates
-- [ ] Confirm chauffeur URL matches live route (`services.chauffeured-service` / correct slug)
-- [ ] Live-fetch each sitemap listed in GSC:
+- [x] Open `app/Http/Controllers/SitemapController.php` (and any related config)
+- [x] Confirm every **primary URL** from the cluster map is in the correct sitemap
+- [x] Remove from sitemaps: thank-you pages, thin duplicates, noindex pages, non-canonical alternates
+- [x] Confirm chauffeur URL matches live route (`services.chauffeured-service` / correct slug)
+- [x] Live-fetch each sitemap listed in GSC:
   - `sitemap.xml`
   - `sitemap-main-pages.xml`
   - `sitemap-services.xml`
   - `sitemap-airports.xml`
   - `sitemap-service-areas.xml`
   - `sitemap-blogs.xml`
-- [ ] GSC → Sitemaps → resubmit / ensure “Success” status
-- [ ] GSC URL Inspection on these primaries → **Request indexing** if “URL is not on Google” or stale:
-  - `/`
-  - `/airports/ewr`
-  - `/airports/jfk`
-  - `/airports/lga`
-  - `/airports/lax`
-  - `/service-areas/new-jersey`
-  - `/services/airport-transportation`
-  - `/services/chauffeured-service`
-  - `/services/group-transportation`
+- [x] GSC → Sitemaps → resubmit / ensure “Success” status
+- [x] GSC URL Inspection on these primaries → **Request indexing** if “URL is not on Google” or stale:
+  - `/` — on Google; indexing requested
+  - `/airports/ewr` — on Google; indexing requested
+  - `/airports/jfk` — on Google; indexing requested
+  - `/airports/lga` — on Google; indexing requested
+  - `/airports/lax` — on Google; indexing requested
+  - `/service-areas/new-jersey` — on Google; indexing requested
+  - `/services/airport-transportation` — on Google; indexing requested
+  - `/services/chauffeured-service` — on Google; indexing requested
+  - `/services/group-transportation` — on Google; indexing requested
 
 ### Day 5 log
 | Done? | Primaries requested | Sitemap issues found | Notes |
 |-------|---------------------|----------------------|-------|
-| | | | |
+| Yes | All 9 cluster primaries | GSC previously only blogs + airports; **submitted `sitemap.xml` index** → Success, **49** pages | All primaries already indexed; re-requested after crawl hygiene; chauffeur slug OK; priority bumps group/cruise/LAX in `SitemapController` (push to deploy) |
 
 ---
 
@@ -455,35 +455,65 @@ Old file mixed useful spam Disallows with harmful blanket rules (`/*.php$`, `/*?
 **Objective:** Know exact gaps before rewriting.
 
 ### Pages to open live + in code
-- [ ] `/airports/ewr` → `resources/views/airports/ewr.blade.php`
-- [ ] `/airports/jfk` → `resources/views/airports/jfk.blade.php`
-- [ ] `/airports/lga` → `resources/views/airports/lga.blade.php`
-- [ ] `/service-areas/new-jersey` → matching Blade
-- [ ] `/services/airport-transportation`
-- [ ] `/services/chauffeured-service`
-- [ ] `/services/group-transportation`
-- [ ] `/services/corporate-transportation`
-- [ ] `/blog/newark-airport-car-service-ewr` (support only)
+- [x] `/airports/ewr` → `resources/views/airports/ewr.blade.php`
+- [x] `/airports/jfk` → `resources/views/airports/jfk.blade.php`
+- [x] `/airports/lga` → `resources/views/airports/lga.blade.php`
+- [x] `/service-areas/new-jersey` → matching Blade
+- [x] `/services/airport-transportation`
+- [x] `/services/chauffeured-service`
+- [x] `/services/group-transportation`
+- [x] `/services/corporate-transportation`
+- [x] `/blog/newark-airport-car-service-ewr` (support only)
 
 ### Score each page (Y/N)
 | Page | Unique H1 | Inclusions | Corridor | FAQ | Strong CTA | Meta OK | Links to primary siblings |
 |------|-----------|------------|----------|-----|------------|---------|---------------------------|
-| EWR | | | | | | | |
-| JFK | | | | | | | |
-| LGA | | | | | | | |
-| NJ | | | | | | | |
-| Airport svc | | | | | | | |
-| Chauffeur | | | | | | | |
-| Group | | | | | | | |
+| EWR | Y | Y | Y | Y | Y | Y | Partial (hub + corp/chauffeur; **no JFK/LGA sibling links**) |
+| JFK | Y | Y | Y | Y | Y | Y | Y |
+| LGA | Y | **N** (no “Included in your confirmed rate” block) | Y | Y | Y | Y | Y |
+| NJ | Y | Partial (wait/meet-greet in corridor list, not a dedicated inclusions H2) | Y | Y (+ FAQ schema) | Y | Y | Y |
+| Airport svc | Y | Y | Y | Y | Y | Y | Y |
+| Chauffeur | Y | **N** (no dedicated inclusions block) | Partial | Y | Y | Y | Y |
+| Group | Y | **N** (luggage help mentioned; no dedicated inclusions block) | Partial | Y | Y | Y | Y |
+
+**Corporate (extra):** H1/CTA/meta OK; flight-tracking bullets present; **no FAQ accordion**; sibling links to EWR/airport/chauffeur/NJ OK.
+
+**Newark blog (support):** H1 overlaps EWR money intent; **does** link to `/airports/ewr` as primary — keep as support only; soften further on Day 7 if needed.
+
+### GSC primaries (28d, pulled 2026-12-02 — window ~Nov 3–30)
+
+| Page | Clicks | Impr | CTR | Pos |
+|------|--------|------|-----|-----|
+| `/` | 5 | 789 | 0.6% | 6.7 |
+| `/airports/ewr` | 1 | 687 | 0.1% | 69.9 |
+| `/blog/newark-airport-car-service-ewr` | 0 | 638 | 0% | **59.6** |
+| `/airports/jfk` | 0 | 618 | 0% | 76.4 |
+| `/airports/lga` | 0 | 564 | 0% | 73.5 |
+| `/service-areas/new-jersey` | 0 | 303 | 0% | 72.3 |
+| `/services/chauffeured-service` | 0 | 88 | 0% | 69.1 |
+| `/services/corporate-transportation` | 0 | 83 | 0% | 60.4 |
+| `/services/airport-transportation` | 0 | 68 | 0% | 63.7 |
+| `/services/group-transportation` | 0 | 33 | 0% | 57.4 |
+| `/blog/car-service-to-jfk-from-manhattan` | 0 | 123 | 0% | 74.2 |
+| `/blog/car-service-nj-to-jfk-edison-jersey-city-hoboken` | 0 | 39 | 0% | **34.9** |
+
+Site-wide 28d context: **10 clicks / 14.9K impr / 0.1% CTR / pos 70.6**
 
 ### Also
-- [ ] GSC filter each primary URL → note impressions / position (28d)
-- [ ] Check cannibalization: do EWR queries also rank the Newark blog or homepage? Note conflicts.
+- [x] GSC filter each primary URL → note impressions / position (28d)
+- [x] Check cannibalization: do EWR queries also rank the Newark blog or homepage? Note conflicts.
+
+### Day 6 → Days 7–11 rewrite priority (from gaps)
+1. **Day 7 EWR** — already strong on-page; focus ranking + **kill blog cannibalization** (blog pos 59.6 beats primary 69.9) + add JFK/LGA sibling links  
+2. **Day 8 JFK** — strong template; push pos 76 → page 2; watch NJ→JFK blog (pos 34.9) staying support-only  
+3. **Day 9 LGA** — **add inclusions block** + tighten NJ corridor copy (biggest checklist miss among airports)  
+4. **Day 10 NJ** — polish dedicated inclusions H2; keep as hub into airports/services  
+5. **Day 11 Chauffeur + Group (+ Corporate FAQ)** — add inclusions blocks; Corporate needs FAQ section
 
 ### Day 6 log
 | Done? | Worst 3 pages | Cannibalization notes |
 |-------|---------------|------------------------|
-| | | |
+| Yes | **LGA** (no inclusions), **Chauffeur** (no inclusions), **Corporate** (no FAQ) — commercially hottest: **EWR** then **JFK** (high impr, deep positions) | **EWR vs Newark blog:** blog 638 impr @59.6 vs primary 687 @69.9 — blog is winning the better average position; Day 7 must reinforce `/airports/ewr` and soften blog H1/meta. **JFK:** NJ→JFK blog @34.9 is fine as support if it keeps linking up; Manhattan JFK blog @74.2 overlaps weakly. Homepage brand/nav traffic separate (pos ~6.7). |
 
 ---
 
@@ -949,6 +979,7 @@ Support: Edison NJ → EWR, flight tracking, meet and greet, confirmed rate
 - [ ] Indexed count vs not indexed (404/robots should trend down over weeks — not overnight)
 - [ ] Write **Top 5 wins** and **Top 5 remaining gaps**
 - [ ] Seed next month priorities (example): more CT town corridors, PHL/BOS depth, digital PR, more group NJ content
+- [ ] Hand off to **Cycle B**: open `/.agent/seo-organic-next-cycle-strategy.md` and paste this scorecard into Cycle B baseline (do not start Cycle B until Day 30 is done)
 
 ### Month scorecard
 | KPI | Day 1 | Day 30 | Δ |
@@ -970,6 +1001,9 @@ Support: Edison NJ → EWR, flight tracking, meet and greet, confirmed rate
 ---
 
 # Ongoing habits (after Day 30)
+
+> Full next-cycle plan (Weeks 1–12): **`/.agent/seo-organic-next-cycle-strategy.md`**  
+> Tell Cursor: `Execute Week N from /.agent/seo-organic-next-cycle-strategy.md`
 
 ### Every Monday (20 min)
 - [ ] GSC Performance 7d: clicks + new queries
@@ -1001,6 +1035,7 @@ Copy-paste when you start work:
 - `Rewrite /airports/ewr per Day 7 money-page checklist; sync config/seo.php; don’t invent prices.`
 - `Implement Day 4 redirects from this list: …`
 - `Compare these GSC queries to primary URLs and fix cannibalization: …`
+- `Start Week 1 from /.agent/seo-organic-next-cycle-strategy.md after Day 30 scorecard`
 
 ---
 
