@@ -163,8 +163,8 @@ return [
         ],
         'airports.jfk' => [
             'type' => 'Service',
-            'name' => 'JFK Airport Car Service From NJ | Confirmed NJ Rate',
-            'description' => 'Book JFK airport car service from Edison, NJ. Terminal-specific pickup, flight tracking, meet & greet, and a confirmed rate from NJ, NYC & CT. Reserve online.',
+            'name' => 'JFK Airport Car Service From NJ & CT | Edison Desk',
+            'description' => 'NJ and Fairfield County transfers to JFK with terminal-specific staging. Flight tracking and a confirmed rate from Edison, Hoboken, Stamford & Greenwich.',
             'keywords' => 'JFK airport car service, limo service to JFK, car service NJ to JFK, car service JFK to NJ, Hoboken to JFK car service, JFK chauffeur service, Jersey City airport limo, Stamford to JFK car service, Greenwich to JFK car service',
             'service_type' => 'Airport shuttle service',
             'area_served' => $triState,
@@ -189,8 +189,8 @@ return [
         ],
         'airports.ewr' => [
             'type' => 'Service',
-            'name' => 'Newark Airport Car Service EWR | Confirmed NJ Rate',
-            'description' => 'Book Newark Airport car service from Edison, NJ. Flight-tracked Terminal A, B & C pickups, meet & greet, and a confirmed rate to NJ & NYC. Reserve online.',
+            'name' => 'Newark Airport Car Service EWR | Terminals A–C Pickup',
+            'description' => 'EWR Terminal A, B & C pickups from our Edison desk. Flight tracking, meet & greet, and a locked rate to Central NJ, Jersey City & NYC. Reserve online.',
             'keywords' => 'Newark Airport car service, EWR car service, professional chauffeur EWR, private car service to EWR, Newark Airport limo, chauffeur services Newark NJ, Jersey City to EWR car service',
             'service_type' => 'Airport shuttle service',
             'area_served' => $triState,

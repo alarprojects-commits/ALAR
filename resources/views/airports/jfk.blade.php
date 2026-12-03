@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'JFK Airport Car Service From NJ | Confirmed NJ Rate')
-@section('meta_description', 'Book JFK airport car service from Edison, NJ. Terminal-specific pickup, flight tracking, meet & greet, and a confirmed rate from NJ, NYC & CT. Reserve online.')
+@section('meta_title', 'JFK Airport Car Service From NJ & CT | Edison Desk')
+@section('meta_description', 'NJ and Fairfield County transfers to JFK with terminal-specific staging. Flight tracking and a confirmed rate from Edison, Hoboken, Stamford & Greenwich.')
 @section('og_image', asset('assets/img/airports/jfk.webp'))
 @section('og_type', 'website')
 
