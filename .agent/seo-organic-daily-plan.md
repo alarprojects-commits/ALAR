@@ -548,16 +548,16 @@ Support: Edison NJ → EWR, flight tracking, meet and greet, confirmed rate
 ## Day 8 — Rewrite `/airports/jfk` (primary)
 
 ### Do
-- [ ] Money-page checklist on `jfk.blade.php`
-- [ ] Corridors: NJ → JFK and CT (Stamford/Greenwich/Fairfield) → JFK
-- [ ] Links to EWR, LGA, NJ, CT service area, airport-transportation
-- [ ] Meta update + deploy + Request indexing
-- [ ] GSC: note JFK query impressions after change (for Day 15 compare)
+- [x] Money-page checklist on `jfk.blade.php`
+- [x] Corridors: NJ → JFK and CT (Stamford/Greenwich/Fairfield) → JFK
+- [x] Links to EWR, LGA, NJ, CT service area, airport-transportation
+- [x] Meta update + deploy + Request indexing
+- [x] GSC: note JFK query impressions after change (for Day 15 compare)
 
 ### Day 8 log
 | Done? | Corridors added | Notes |
 |-------|-----------------|-------|
-| | | |
+| Yes | **NJ→JFK** (Edison/JC/Hoboken/Princeton + NJ service-area + timing-blog support link); **CT→JFK** (Stamford/Greenwich/Fairfield + CT service-area + BDL sibling) | Meta: `JFK Airport Car Service From NJ \| Confirmed NJ Rate` (51) / desc 158. Primary framing + EWR/LGA/airport-transportation sibling links; FAQ + Stamford/Greenwich FAQ. Softened NJ→JFK + Manhattan blogs to timing support with early “JFK airport car service” links. Local 200s OK. GSC indexing requested (on Google). **Day 15 baseline (28d, 2026-12-03):** page 0 clicks / **620 impr** / 0% CTR / **pos 76.4**. Top queries: jfk car service 99@69.0; jfk airport car service 79@89.4; car service to jfk 67@77.8. Pushed to origin; live host may lag until pull. |
 
 ---
 

@@ -163,9 +163,9 @@ return [
         ],
         'airports.jfk' => [
             'type' => 'Service',
-            'name' => 'JFK Car Service From NJ & NYC: Beat the Chaos | Alar',
-            'description' => 'JFK is huge. Your chauffeur shouldn\'t be hard to find. Terminal-specific pickup, live flight tracking & a confirmed rate from NJ, NYC, CT & PA.',
-            'keywords' => 'JFK airport car service, limo service to JFK, car service NJ to JFK, car service JFK to NJ, Hoboken to JFK car service, JFK chauffeur service, Jersey City airport limo',
+            'name' => 'JFK Airport Car Service From NJ | Confirmed NJ Rate',
+            'description' => 'Book JFK airport car service from Edison, NJ. Terminal-specific pickup, flight tracking, meet & greet, and a confirmed rate from NJ, NYC & CT. Reserve online.',
+            'keywords' => 'JFK airport car service, limo service to JFK, car service NJ to JFK, car service JFK to NJ, Hoboken to JFK car service, JFK chauffeur service, Jersey City airport limo, Stamford to JFK car service, Greenwich to JFK car service',
             'service_type' => 'Airport shuttle service',
             'area_served' => $triState,
             'faqs' => $airportFaqs,
@@ -517,9 +517,9 @@ return [
         ],
         'blog.car-service-to-jfk-from-manhattan' => [
             'type' => 'Article',
-            'name' => 'Car Service to JFK from Manhattan',
-            'description' => 'Book car service to JFK from Manhattan with a confirmed rate, flight tracking, and meet and greet from Midtown, Downtown, and the Upper East Side.',
-            'keywords' => 'car service to JFK from Manhattan, limo service to JFK, Manhattan to JFK transfer, JFK airport car service',
+            'name' => 'Manhattan to JFK Timing Tips for Airport Day',
+            'description' => 'Midtown and Downtown leave-time tips for JFK. For terminals and booking, use our primary JFK airport car service guide, then reserve online.',
+            'keywords' => 'Manhattan to JFK timing, how early to leave Manhattan for JFK, Midtown to JFK drive time, JFK arrival tips Manhattan',
             'crumbs' => [
                 ['label' => 'Blog', 'url' => '/blog'],
                 ['label' => 'Manhattan to JFK'],
@@ -557,9 +557,9 @@ return [
         ],
         'blog.car-service-nj-to-jfk-edison-jersey-city-hoboken' => [
             'type' => 'Article',
-            'name' => 'Car Service NJ to JFK from Edison & Hoboken',
-            'description' => 'Plan car service NJ to JFK from Edison, Jersey City, or Hoboken. Leave-time buffers, reserved chauffeurs, and confirmed rates with Alar.',
-            'keywords' => 'car service NJ to JFK, JFK airport car service, limo service to JFK, Jersey City airport limo, Hoboken to JFK car service',
+            'name' => 'NJ to JFK Leave-Time Tips: Edison & Hoboken',
+            'description' => 'Leave-time buffers from Edison, Jersey City, and Hoboken to JFK. For terminals and booking, use our primary JFK airport car service guide, then reserve online.',
+            'keywords' => 'NJ to JFK leave time, Edison to JFK timing, Hoboken to JFK buffer, Jersey City to JFK drive time',
             'crumbs' => [
                 ['label' => 'Blog', 'url' => '/blog'],
                 ['label' => 'Car Service NJ to JFK'],
