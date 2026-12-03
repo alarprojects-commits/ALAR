@@ -541,7 +541,7 @@ Support: Edison NJ → EWR, flight tracking, meet and greet, confirmed rate
 ### Day 7 log
 | Done? | Meta title used | Notes |
 |-------|-----------------|-------|
-| Yes | `Newark Airport Car Service EWR \| Confirmed NJ Rate` (50) / desc 154 | Primary EWR: Edison desk hero, inclusions, corridor, JFK/LGA/airport-transportation links, FAQ + schema via config. Blog softened to “Booking Tips…” support H1/meta; multiple contextual links to `/airports/ewr` with “Newark Airport car service” anchors. Local 200s OK. GSC URL Inspection + request indexing for EWR + Newark blog. |
+| Yes | `Newark Airport Car Service EWR \| Confirmed NJ Rate` (50) / desc 154 | Primary EWR: Edison desk hero, inclusions, corridor, JFK/LGA/airport-transportation links, FAQ + schema via config. Blog softened to “Booking Tips…” support H1/meta; multiple contextual links to `/airports/ewr` with “Newark Airport car service” anchors. Local 200s OK. Pushed `b3f41f8`. GSC indexing requested for EWR + Newark blog (both already on Google). Live host still serving prior HTML at check time—pull/deploy on production if not auto-synced. |
 
 ---
 
