@@ -189,9 +189,9 @@ return [
         ],
         'airports.ewr' => [
             'type' => 'Service',
-            'name' => 'Newark Airport Car Service: Terminal A, B & C Covered | Alar',
-            'description' => 'Flying out of Newark? Your Edison-based chauffeur knows Terminals A, B & C. Flight tracking, meet & greet and a confirmed rate to NJ & NYC. Book now.',
-            'keywords' => 'Newark Airport car service, EWR car service, professional chauffeur EWR, private car service to EWR, Newark Airport limo, chauffeur services Newark NJ',
+            'name' => 'Newark Airport Car Service EWR | Confirmed NJ Rate',
+            'description' => 'Book Newark Airport car service from Edison, NJ. Flight-tracked Terminal A, B & C pickups, meet & greet, and a confirmed rate to NJ & NYC. Reserve online.',
+            'keywords' => 'Newark Airport car service, EWR car service, professional chauffeur EWR, private car service to EWR, Newark Airport limo, chauffeur services Newark NJ, Jersey City to EWR car service',
             'service_type' => 'Airport shuttle service',
             'area_served' => $triState,
             'faqs' => $airportFaqs,

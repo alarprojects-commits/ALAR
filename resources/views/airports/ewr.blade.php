@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'Newark Airport Car Service: Terminal A, B & C Covered | Alar')
-@section('meta_description', 'Flying out of Newark? Your Edison-based chauffeur knows Terminals A, B & C. Flight tracking, meet & greet and a confirmed rate to NJ & NYC. Book now.')
+@section('meta_title', 'Newark Airport Car Service EWR | Confirmed NJ Rate')
+@section('meta_description', 'Book Newark Airport car service from Edison, NJ. Flight-tracked Terminal A, B & C pickups, meet & greet, and a confirmed rate to NJ & NYC. Reserve online.')
 @section('og_image', asset('assets/img/airports/ewr.webp'))
 @section('og_type', 'website')
 
@@ -10,7 +10,7 @@
             <div class="ve-hero-simple-content">
                 <span class="ve-section-tag">Airport Guides</span>
                 <h1>Newark Airport Car Service (EWR) From Our Edison Desk</h1>
-            <p>Flight-tracked pickups at Terminals A, B and C, with meet and greet and chauffeur coverage across NJ and NYC.</p>
+                <p>Reserve a chauffeur for EWR arrivals and departures-flight tracking, meet and greet, and a confirmed rate before dispatch.</p>
                 <div class="ve-hero-ctas">
                     <a href="{{ route('book-online') }}" class="ve-btn-primary">Book Online</a>
                     <a href="{{ route('free-quote') }}" class="ve-btn-outline">Free Quote</a>
@@ -31,8 +31,9 @@
 
                         <div class="ve-area-intro mb-50">
                             <h2>Reserved chauffeur transfers for <span>EWR</span></h2>
-                            <p class="ve-lead">Alar Chauffeur Service provides <a href="{{ route('services.airport-transportation') }}" style="color: var(--ve-gold);"><b>airport transportation</b></a> and chauffeur pickups at Newark Liberty International Airport (EWR). Share your flight number, terminal, and destination so we can confirm the vehicle and rate before dispatch-not an on-demand rideshare curb queue.</p>
-                            <p>Newark’s terminals each have distinct pickup zones. We confirm Terminal A, B, or C (or the active construction meet point) on the reservation.</p>
+                            <p class="ve-lead">Alar Chauffeur Service is the primary booking page for <b>Newark Airport car service</b> from our Edison, NJ desk. We arrange reserved chauffeur pickups at Newark Liberty International Airport (EWR) with a confirmed rate before dispatch-not an on-demand rideshare curb queue.</p>
+                            <p>Share your flight number, terminal, and destination so we stage at Terminal A, B, or C (or the active construction meet point). Start from this guide, then <a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book Online</b></a> or request a <a href="{{ route('free-quote') }}" style="color: var(--ve-gold);"><b>Free Quote</b></a>.</p>
+                            <p>Flying a different Tri-State hub instead? Compare <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK airport car service</b></a> and <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LaGuardia (LGA) car service</b></a>, or open the full <a href="{{ route('services.airport-transportation') }}" style="color: var(--ve-gold);"><b>airport transportation</b></a> hub.</p>
                         </div>
 
                         <div class="ve-area-description">
@@ -50,8 +51,8 @@
                             <p class="mt-20"><a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book Online</b></a> or get a <a href="{{ route('free-quote') }}" style="color: var(--ve-gold);"><b>Free Quote</b></a> for your EWR transfer.</p>
 
                             <h2>Edison &amp; Central NJ to <span>EWR</span></h2>
-                            <p>Edison, Metuchen, Woodbridge, New Brunswick, and nearby Middlesex addresses are among our most booked corridors to Newark Liberty. Share pickup ZIP, airline, flight number, and terminal so we price the real drive and stage at Terminal A, B, or C-not a generic curb pin.</p>
-                            <p>Statewide coverage sits on our <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>New Jersey car service</b></a> page. Corporate itineraries often pair EWR with <a href="{{ route('services.corporate-transportation') }}" style="color: var(--ve-gold);"><b>corporate transportation New Jersey</b></a>.</p>
+                            <p>Edison, Metuchen, Woodbridge, New Brunswick, and nearby Middlesex addresses are among our most booked corridors to Newark Liberty. Jersey City, Hoboken, and North Jersey travelers also book private car service to EWR when they want a confirmed vehicle instead of a taxi line.</p>
+                            <p>Share pickup ZIP, airline, flight number, and terminal so we price the real drive and stage at Terminal A, B, or C-not a generic curb pin. Statewide coverage sits on our <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>New Jersey car service</b></a> page. Corporate itineraries often pair EWR with <a href="{{ route('services.corporate-transportation') }}" style="color: var(--ve-gold);"><b>corporate transportation New Jersey</b></a>; solo executives use <a href="{{ route('services.chauffeured-service') }}" style="color: var(--ve-gold);"><b>chauffeur service NJ</b></a>.</p>
 
                             <h2>Airport pickup and meet points at <span>EWR</span></h2>
                             <h3>Terminals A, B, and C</h3>
@@ -106,7 +107,7 @@
                             </div>
 
                             <h3>Related Newark Airport reading</h3>
-                            <p>For a longer booking walkthrough, read our blog on <a href="{{ route('blog.newark-airport-car-service-ewr') }}" style="color: var(--ve-gold);"><b>Newark Airport car service EWR</b></a>. County coverage lives on the <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>New Jersey service area</b></a> page.</p>
+                            <p>This page is the main EWR booking guide. For traveler tips only, see our support article on <a href="{{ route('blog.newark-airport-car-service-ewr') }}" style="color: var(--ve-gold);"><b>booking Newark Airport transfers</b></a>. County coverage lives on the <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>New Jersey service area</b></a> page.</p>
 
                             @include('components.related-airport-guides', ['current' => 'ewr'])
 

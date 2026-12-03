@@ -526,22 +526,22 @@ Primary intent: Newark / EWR car service / airport chauffeur
 Support: Edison NJ → EWR, flight tracking, meet and greet, confirmed rate
 
 ### Do
-- [ ] Apply full money-page checklist to `ewr.blade.php`
-- [ ] Soften any copy that makes the blog compete as the main EWR result
-- [ ] Add internal links: → airport-transportation, NJ, JFK, LGA, Book Online
-- [ ] Update meta title/description (50–60 / 140–160)
-- [ ] Validate JSON-LD still valid if present
-- [ ] Deploy → URL Inspection → Request indexing
-- [ ] From Newark blog: add 1 clear contextual link to `/airports/ewr` with natural anchor (“Newark Airport car service”)
+- [x] Apply full money-page checklist to `ewr.blade.php`
+- [x] Soften any copy that makes the blog compete as the main EWR result
+- [x] Add internal links: → airport-transportation, NJ, JFK, LGA, Book Online
+- [x] Update meta title/description (50–60 / 140–160)
+- [x] Validate JSON-LD still valid if present
+- [x] Deploy → URL Inspection → Request indexing
+- [x] From Newark blog: add 1 clear contextual link to `/airports/ewr` with natural anchor (“Newark Airport car service”)
 
 ### Acceptance
-- [ ] Page answers “book reserved chauffeur to/from EWR” in first screenful
-- [ ] Blog is clearly support, not twin money page
+- [x] Page answers “book reserved chauffeur to/from EWR” in first screenful
+- [x] Blog is clearly support, not twin money page
 
 ### Day 7 log
 | Done? | Meta title used | Notes |
 |-------|-----------------|-------|
-| | | |
+| Yes | `Newark Airport Car Service EWR \| Confirmed NJ Rate` (50) / desc 154 | Primary EWR: Edison desk hero, inclusions, corridor, JFK/LGA/airport-transportation links, FAQ + schema via config. Blog softened to “Booking Tips…” support H1/meta; multiple contextual links to `/airports/ewr` with “Newark Airport car service” anchors. Local 200s OK. GSC URL Inspection + request indexing for EWR + Newark blog. |
 
 ---
 
