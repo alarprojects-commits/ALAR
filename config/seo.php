@@ -50,9 +50,9 @@ return [
         ],
         'service-area.new-jersey' => [
             'type' => 'Service',
-            'name' => 'New Jersey Car Service & Airport Chauffeur | Alar NJ',
-            'description' => 'Book New Jersey car service from Edison to Jersey City, Short Hills, and Central Jersey. Airport transfers to JFK, LGA, and EWR with confirmed rates.',
-            'keywords' => 'New Jersey car service, chauffeur service New Jersey, airport car service NJ, Jersey City airport limo, car service NJ to JFK, chauffeur services Short Hills NJ, central jersey transportation, limousine service New Jersey',
+            'name' => 'New Jersey Chauffeur Service From Edison | Airports',
+            'description' => 'Reserved NJ chauffeur from 10 Fairmount Ave, Edison. Middlesex & Central NJ corridors to EWR, JFK, LGA & TEB with confirmed rates. Book online.',
+            'keywords' => 'New Jersey car service, chauffeur service New Jersey, airport car service NJ, Edison NJ chauffeur, Middlesex County car service, car service NJ to JFK, Newark Airport car service NJ, central jersey transportation',
             'service_type' => 'Chauffeur service',
             'area_served' => ['New Jersey'],
             'faqs' => $stateFaqs,

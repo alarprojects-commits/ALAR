@@ -582,16 +582,16 @@ Support: Edison NJ → EWR, flight tracking, meet and greet, confirmed rate
 ## Day 10 — Rewrite `/service-areas/new-jersey`
 
 ### Do
-- [ ] Edison / Middlesex / Central NJ → EWR / JFK / LGA / TEB corridor block
-- [ ] Link strongly to airport primaries + chauffeur + group + corporate
-- [ ] Include local trust: Edison desk address if appropriate for NAP consistency
-- [ ] Meta aimed at NJ chauffeur / airport car service intent (not California)
-- [ ] Deploy + Request indexing
+- [x] Edison / Middlesex / Central NJ → EWR / JFK / LGA / TEB corridor block
+- [x] Link strongly to airport primaries + chauffeur + group + corporate
+- [x] Include local trust: Edison desk address if appropriate for NAP consistency
+- [x] Meta aimed at NJ chauffeur / airport car service intent (not California)
+- [x] Deploy + Request indexing
 
 ### Day 10 log
 | Done? | Notes |
 |-------|-------|
-| | |
+| Yes | Money-page rewrite: Edison-desk H1, dedicated inclusions H2, Edison/Middlesex → EWR/JFK/LGA/TEB corridor paragraphs, strong links to chauffeur/corporate/group/airport hub. NAP: **10 Fairmount Ave, Edison, NJ 08820** in body + LocalBusiness schema. Meta `New Jersey Chauffeur Service From Edison \| Airports` (51/143)-NJ airport intent, no CA. Local 200 OK. GSC indexing requested. |
 
 ---
 
