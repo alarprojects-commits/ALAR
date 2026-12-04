@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'NJ Airport Chauffeur: 60 Min Free Wait, No Surge | Alar')
-@section('meta_description', 'Landed early? Delayed? We track your flight and your chauffeur is waiting. Meet & greet, 60 minutes free wait, fixed rate to JFK, LGA & EWR. Reserve now.')
+@section('meta_title', 'Airport Transfers NJ | Flight-Tracked JFK, LGA, EWR')
+@section('meta_description', 'Tri-State airport chauffeur hub from Edison, NJ. Compare JFK, LGA, and EWR guides, then book flight-tracked transfers with meet & greet and a confirmed rate.')
 
 @push('schema')
 <script type="application/ld+json">
@@ -12,8 +12,8 @@
       "@@type": "WebPage",
       "@@id": "https://alarchauffeurservice.com/services/airport-transportation/#webpage",
       "url": "https://alarchauffeurservice.com/services/airport-transportation",
-      "name": "Airport Car Service NYC & NJ | JFK, LGA, EWR Limo",
-      "description": "Airport car service NYC and Tri-State limo for John F. Kennedy (JFK), LaGuardia (LGA), Newark Liberty (EWR), Westchester (HPN), SFO, LAX, and more with luxury chauffeurs.",
+      "name": "Airport Transfers NJ | Flight-Tracked JFK, LGA, EWR",
+      "description": "Tri-State airport chauffeur hub from Edison, NJ. Compare primary JFK, LGA, and EWR guides, then book flight-tracked transfers.",
       "isPartOf": {
         "@@id": "https://alarchauffeurservice.com/#website"
       },
@@ -88,9 +88,9 @@
     {
       "@@type": "Service",
       "@@id": "https://alarchauffeurservice.com/services/airport-transportation/#service",
-      "name": "Airport Car Service NYC & NJ",
+      "name": "Airport Transportation Hub",
       "serviceType": "Airport Transfer",
-      "description": "Luxury airport car service covering JFK Airport Limo Service NYC, LGA Limo Service LaGuardia, Newark Airport Limo Service EWR, Westchester HPN, SFO, LAX, and other major airports.",
+      "description": "Tri-State airport transportation hub linking to primary EWR, JFK, and LGA guides with reserved chauffeur transfers and confirmed rates.",
       "provider": {
         "@@id": "https://alarchauffeurservice.com/#localbusiness"
       },
@@ -125,8 +125,8 @@
     <div class="container">
         <div class="ve-hero-simple-content">
             <span class="ve-section-tag">Premium Service</span>
-            <h1>Airport Chauffeur Service NJ With Flight Tracking Included</h1>
-            <p>Private transfers to JFK, LGA, EWR and Westchester in sedans, SUVs and Sprinters. Meet and greet, luggage help, and a confirmed rate.</p>
+            <h1>Airport Transportation Hub for Tri-State Transfers</h1>
+            <p>Compare JFK, LGA, and EWR guides from our Edison desk, then book a reserved chauffeur with flight tracking and a confirmed rate.</p>
             <div class="ve-hero-ctas">
                 <a href="{{ route('book-online') }}" class="ve-btn-primary">Book Online</a>
                 <a href="{{ route('free-quote') }}" class="ve-btn-outline">Free Quote</a>
@@ -155,12 +155,12 @@
 
                     <div class="ve-detail-text wow fadeInUp" data-wow-delay="200ms">
                         <span class="ve-section-tag">Stress-Free Travel</span>
-                        <h2>Airport Car Service NYC &amp; <span>Tri-State Airport Limo</span></h2>
-                        <p class="ve-lead">Reserve <a href="/" style="color: var(--ve-gold);"><b>ALAR Chauffeur Service</b></a> airport transfers from our Edison, NJ desk. Confirmed rate before dispatch, live flight tracking, and a professional chauffeur for JFK, LGA, EWR, and Tri-State corridors-not a curb rideshare queue.</p>
+                        <h2>How this hub works with our <span>airport guides</span></h2>
+                        <p class="ve-lead">This page is the Tri-State <b>airport transportation</b> hub from <a href="/" style="color: var(--ve-gold);"><b>ALAR Chauffeur Service</b></a> in Edison, NJ. Airport-name booking details live on the primary guides for <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>EWR</b></a>, <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK</b></a>, and <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LGA</b></a>-use those pages for terminals, then return here for fleet and booking context.</p>
 
                         <p>Choose a sedan, SUV, or Sprinter that matches passengers and bags. We confirm the vehicle and rate before the chauffeur rolls so you are not renegotiating at arrivals.</p>
 
-                        <h3 class="mt-30">Included in your <span>confirmed rate</span></h3>
+                        <h2 class="mt-30">Included in your <span>confirmed rate</span></h2>
                         <p>Ask on the quote what tolls and gratuity cover for your corridor. Every airport booking includes the essentials below when the flight number is on the reservation.</p>
                         <div class="ve-amenities-list mt-20 mb-30">
                             <ul>
@@ -172,16 +172,20 @@
                             </ul>
                         </div>
 
-                        <h3 class="mt-30">Book by corridor: Edison &amp; <span>Tri-State airports</span></h3>
-                        <p>Open the airport page for terminal tips, then <a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book Online</b></a> or request a <a href="{{ route('free-quote') }}" style="color: var(--ve-gold);"><b>Free Quote</b></a>.</p>
-                        <div class="ve-amenities-list mt-20 mb-30">
-                            <ul>
-                                <li><i class="fa fa-check"></i> Edison / Central NJ → <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>Newark (EWR)</b></a> - shortest core corridor from our desk</li>
-                                <li><i class="fa fa-check"></i> NJ / NYC → <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK</b></a> and <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LaGuardia (LGA)</b></a></li>
-                                <li><i class="fa fa-check"></i> CT / Westchester → <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK</b></a>, <a href="{{ route('airports.bdl') }}" style="color: var(--ve-gold);"><b>Bradley (BDL)</b></a>, <a href="{{ route('airports.hpn') }}" style="color: var(--ve-gold);"><b>HPN</b></a></li>
-                                <li><i class="fa fa-check"></i> Private aviation: <a href="{{ route('airports.teb') }}" style="color: var(--ve-gold);"><b>Teterboro (TEB)</b></a> · More: <a href="{{ route('airports.index') }}" style="color: var(--ve-gold);"><b>all airport guides</b></a></li>
-                            </ul>
-                        </div>
+                        <h2 class="mt-30">Book the primary guide for your <span>airport</span></h2>
+                        <p>Open the money page for terminal tips and corridor detail, then <a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book Online</b></a> or request a <a href="{{ route('free-quote') }}" style="color: var(--ve-gold);"><b>Free Quote</b></a>.</p>
+
+                        <h3 class="mt-30">Edison &amp; Central NJ → <span>EWR</span></h3>
+                        <p>Shortest core corridor from our desk. Use the primary <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>Newark Airport car service</b></a> page for Terminals A, B, and C, wait policy, and booking.</p>
+
+                        <h3>NJ &amp; NYC → <span>JFK</span></h3>
+                        <p>International banks and long-haul luggage runs. Start on <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK airport car service</b></a> for NJ and Fairfield County corridors, then reserve online.</p>
+
+                        <h3>NJ &amp; NYC → <span>LGA</span></h3>
+                        <p>Domestic and short-haul tickets into Queens. Book through <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LaGuardia airport car service</b></a> for named terminal staging and Tri-State pickup framing.</p>
+
+                        <h3>CT, Westchester &amp; private aviation</h3>
+                        <p>Fairfield and Westchester guests often compare <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK</b></a>, <a href="{{ route('airports.bdl') }}" style="color: var(--ve-gold);"><b>Bradley (BDL)</b></a>, and <a href="{{ route('airports.hpn') }}" style="color: var(--ve-gold);"><b>HPN</b></a>. Private aviation uses <a href="{{ route('airports.teb') }}" style="color: var(--ve-gold);"><b>Teterboro (TEB)</b></a>. Full list: <a href="{{ route('airports.index') }}" style="color: var(--ve-gold);"><b>all airport guides</b></a>.</p>
 
                         <div class="row mt-40 mb-40">
                             <div class="col-md-6 mb-30">
@@ -217,18 +221,15 @@
                             </div>
                         </div>
 
-                        <h3>Timely, Expert, and Premium <span>Airport Transportation Experience</span></h3>
+                        <h3>Timely, expert airport <span>transfers</span></h3>
                         <p>At <a href="/" style="color: var(--ve-gold);"><b>ALAR Chauffeur Service</b></a>, punctuality
-                            is our top priority, especially for airport transfers. Our skilled chauffeurs ensure
-                            seamless travel between your location and theairport, making your journey stress-free and
-                            reliable. Whether you are a business traveler, a family on vacation, or someone seeking a
-                            luxurious ride, our airport transport service is designed to meet every need.</p>
+                            is our top priority for airport transfers. Our chauffeurs keep the handoff clean between your door and the terminal so business travelers, families, and executives are not improvising at curb.</p>
 
-                        <p>We also specialize in a range of premium services, including <a
-                                href="{{ route('service-area.new-york') }}" style="color: var(--ve-gold);"><b>New York airport limo</b></a>, <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>New Jersey car service</b></a>, <a
+                        <p>Pair this hub with <a
+                                href="{{ route('service-area.new-york') }}" style="color: var(--ve-gold);"><b>New York car service</b></a>, <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>New Jersey car service</b></a>, <a
                                 href="{{ route('services.corporate-transportation') }}" style="color: var(--ve-gold);"><b>corporate transportation New Jersey</b></a>, <a
-                                href="{{ route('services.group-transportation') }}" style="color: var(--ve-gold);"><b>group transportation NJ</b></a>, and our <a
-                                href="{{ route('our-fleet') }}" style="color: var(--ve-gold);"><b>sedan, SUV &amp; Sprinter fleet</b></a>. <a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book airport car service NJ</b></a> with a confirmed rate.</p>
+                                href="{{ route('services.group-transportation') }}" style="color: var(--ve-gold);"><b>group transportation NJ</b></a>, and <a
+                                href="{{ route('our-fleet') }}" style="color: var(--ve-gold);"><b>our fleet</b></a>. Ready to reserve? <a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book Online</b></a>.</p>
 
                         <div class="ve-amenities-list mt-30 wow fadeInUp" data-wow-delay="300ms">
                             <div class="row">

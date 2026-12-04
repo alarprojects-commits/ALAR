@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'Car Service NJ to LGA: Skip the Terminal Chaos | Alar')
-@section('meta_description', 'Heading to LaGuardia from NJ or NYC? Get a confirmed-rate chauffeur who tracks your flight and waits at the right terminal. Reserve your LGA ride now.')
+@section('meta_title', 'LaGuardia (LGA) Car Service From NJ | Flight Tracked')
+@section('meta_description', 'Reserved LGA pickups from Hudson, Bergen & Edison. Named terminal staging, flight tracking, and a confirmed rate into Queens, Manhattan & North Jersey.')
 @section('og_image', asset('assets/img/airports/lga.webp'))
 @section('og_type', 'website')
 
@@ -9,8 +9,8 @@
         <div class="container">
             <div class="ve-hero-simple-content">
                 <span class="ve-section-tag">Airport Guides</span>
-                <h1>LaGuardia Airport Car Service From New Jersey</h1>
-            <p>Terminal pickups, flight tracking and a confirmed rate for LGA rides across NY, NJ, CT and PA.</p>
+                <h1>LaGuardia Airport Car Service From Our Edison Desk</h1>
+                <p>Reserve a chauffeur for LGA arrivals and departures-named terminal staging, flight tracking, and a confirmed rate before dispatch.</p>
                 <div class="ve-hero-ctas">
                     <a href="{{ route('book-online') }}" class="ve-btn-primary">Book Online</a>
                     <a href="{{ route('free-quote') }}" class="ve-btn-outline">Free Quote</a>
@@ -31,16 +31,34 @@
 
                         <div class="ve-area-intro mb-50">
                             <h2>Reserved chauffeur transfers for <span>LGA</span></h2>
-                            <p class="ve-lead">Alar Chauffeur Service provides <a href="{{ route('services.airport-transportation') }}" style="color: var(--ve-gold);"><b>airport transportation</b></a> and chauffeur pickups at LaGuardia Airport (LGA). Share your flight number, terminal, and destination so we can confirm the vehicle and rate before dispatch-not an on-demand rideshare curb queue.</p>
-                            <p>LaGuardia terminals sit close to the city but still need a named terminal and a reachable mobile number for a clean handoff.</p>
+                            <p class="ve-lead">Alar Chauffeur Service is the primary booking page for <b>LaGuardia airport car service</b> from our Edison, NJ desk. We arrange reserved chauffeur pickups at LaGuardia Airport (LGA) with a confirmed rate before dispatch-not an on-demand rideshare curb queue.</p>
+                            <p>Share your flight number, airline, and terminal so we stage at the correct curb-not a generic “LGA” pin. Start from this guide, then <a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book Online</b></a> or request a <a href="{{ route('free-quote') }}" style="color: var(--ve-gold);"><b>Free Quote</b></a>.</p>
+                            <p>Flying a different Tri-State hub instead? Compare <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK airport car service</b></a> and <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>Newark Airport car service (EWR)</b></a>, or open the full <a href="{{ route('services.airport-transportation') }}" style="color: var(--ve-gold);"><b>airport transportation</b></a> hub.</p>
                         </div>
 
                         <div class="ve-area-description">
+                            <h2>Included in your <span>confirmed rate</span></h2>
+                            <p>We confirm what bridges, tunnels, tolls, and gratuity cover on your quote. Every LGA booking includes the items below when the flight number is on the reservation.</p>
+                            <div class="ve-amenities-list">
+                                <ul>
+                                    <li><i class="fa fa-check"></i> Live flight tracking with dispatch adjustments for delays</li>
+                                    <li><i class="fa fa-check"></i> 60 minutes complimentary wait after landing</li>
+                                    <li><i class="fa fa-check"></i> Meet-and-greet or curbside pickup as arranged</li>
+                                    <li><i class="fa fa-check"></i> Luggage assistance from terminal to vehicle</li>
+                                    <li><i class="fa fa-check"></i> No surge-rate locked when you confirm the trip</li>
+                                </ul>
+                            </div>
+                            <p class="mt-20"><a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book Online</b></a> or get a <a href="{{ route('free-quote') }}" style="color: var(--ve-gold);"><b>Free Quote</b></a> for your LGA transfer.</p>
+
+                            <h2>New Jersey &amp; Tri-State pickups to <span>LGA</span></h2>
+                            <p>Hudson, Bergen, Essex, and Middlesex travelers book car service NJ to LGA when LaGuardia is the right ticket and they want a confirmed vehicle instead of bridge-and-tunnel guesswork. Edison and Central Jersey guests often compare LGA with EWR on the same itinerary.</p>
+                            <p>Share pickup ZIP, airline, flight number, and terminal so we price the real drive and stage at the right door. Statewide coverage sits on our <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>New Jersey car service</b></a> page. Corporate itineraries often pair LGA with <a href="{{ route('services.corporate-transportation') }}" style="color: var(--ve-gold);"><b>corporate transportation New Jersey</b></a>; solo executives use <a href="{{ route('services.chauffeured-service') }}" style="color: var(--ve-gold);"><b>chauffeur service NJ</b></a>.</p>
+
                             <h2>Airport pickup and meet points at <span>LGA</span></h2>
                             <h3>Terminal meet points</h3>
-                            <p>Tell us your airline and terminal so the chauffeur is not circling the wrong curb during peak banks.</p>
+                            <p>LaGuardia’s rebuilt campus still needs a named terminal and a reachable mobile number. Tell us your airline so the chauffeur is not circling the wrong curb during peak banks.</p>
                             <h3>Flight tracking</h3>
-                            <p>Live arrival updates keep the car timed to your wheels-down, including delays.</p>
+                            <p>When the flight number is on the booking, we follow live arrival changes so the chauffeur adjusts for delays or early wheels-down.</p>
                             <h3>Luggage and headcount</h3>
                             <p>Share bag count early so we assign a sedan or SUV that fits without a last-minute upgrade.</p>
 
@@ -60,8 +78,9 @@
                                 <ul>
                                     <li><i class="fa fa-check"></i> Manhattan and Queens hotel corridors</li>
                                     <li><i class="fa fa-check"></i> Brooklyn and Bronx addresses</li>
-                                    <li><i class="fa fa-check"></i> New Jersey business and residential pickups</li>
-                                    <li><i class="fa fa-check"></i> Connecticut and Pennsylvania long-haul connections</li>
+                                    <li><i class="fa fa-check"></i> Hoboken, Jersey City, and North Jersey</li>
+                                    <li><i class="fa fa-check"></i> Edison and Central Jersey business pickups</li>
+                                    <li><i class="fa fa-check"></i> Connecticut and Pennsylvania connections on request</li>
                                 </ul>
                             </div>
 
@@ -71,11 +90,7 @@
                             <h3>Sedans and executive SUVs</h3>
                             <p>Best for one to three passengers with standard luggage on most LGA runs.</p>
                             <h3>Sprinters and group vehicles</h3>
-                            <p>Need room for a larger party? Book <a href="{{ route('services.group-transportation') }}" style="color: var(--ve-gold);"><b>group transportation NJ</b></a> or see Sprinter options on <a href="{{ route('our-fleet') }}" style="color: var(--ve-gold);"><b>our fleet</b></a>-especially for international arrivals.</p>
-
-                            <h2>Car service NJ to <span>LaGuardia</span></h2>
-                            <p>Car service NJ to LGA is a frequent booking from Hudson, Bergen, Essex, and Middlesex Counties into Queens. We time the pickup for bridge and tunnel traffic so you are not guessing curb waits at a rebuilt LaGuardia campus.</p>
-                            <p>Compare nearby hubs on our <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK</b></a> and <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>EWR</b></a> guides, or start from the full <a href="{{ route('services.airport-transportation') }}" style="color: var(--ve-gold);"><b>airport transportation</b></a> service page.</p>
+                            <p>Need room for a larger party? Book <a href="{{ route('services.group-transportation') }}" style="color: var(--ve-gold);"><b>group transportation NJ</b></a> or see Sprinter options on <a href="{{ route('our-fleet') }}" style="color: var(--ve-gold);"><b>our fleet</b></a>.</p>
 
                             <h2>How to book your <span>LGA</span> transfer</h2>
                             <p>Send date, pickup or drop-off address, passenger count, airline, flight number, and terminal through <a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book Online</b></a> or <a href="{{ route('contact-us') }}" style="color: var(--ve-gold);"><b>Contact Us</b></a>. We confirm the rate and vehicle before the chauffeur is dispatched.</p>
@@ -127,6 +142,18 @@
                                         <div id="lgaFaq3" class="collapse" data-parent="#lgaFaq">
                                             <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
                                                 <p>No. Alar provides prearranged chauffeur and airport shuttle-style transfers with a confirmed rate-aligned with chauffeur service and airport shuttle service, not metered taxi or self-drive van rental.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="card ve-faq-card">
+                                        <div class="card-header ve-faq-card-header">
+                                            <button class="btn ve-faq-toggle btn-block text-left collapsed px-4 py-3" type="button" data-toggle="collapse" data-target="#lgaFaq4">
+                                                <h3 class="m-0" style="font-size: 1.2rem; color: inherit; font-weight: 700;">When should I choose LGA instead of JFK or EWR?</h3>
+                                            </button>
+                                        </div>
+                                        <div id="lgaFaq4" class="collapse" data-parent="#lgaFaq">
+                                            <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
+                                                <p>Choose LGA when your ticket lands there and the drive from your door beats the other hubs. Compare terminal and corridor details on our <a href="{{ route('airports.jfk') }}">JFK</a> and <a href="{{ route('airports.ewr') }}">EWR</a> guides, then book the airport on the ticket.</p>
                                             </div>
                                         </div>
                                     </div>

@@ -564,18 +564,18 @@ Support: Edison NJ → EWR, flight tracking, meet and greet, confirmed rate
 ## Day 9 — Rewrite `/airports/lga` + strengthen `/services/airport-transportation`
 
 ### Do
-- [ ] LGA: money-page checklist; Tri-State pickup framing; links to JFK/EWR
-- [ ] Airport transportation service page:
+- [x] LGA: money-page checklist; Tri-State pickup framing; links to JFK/EWR
+- [x] Airport transportation service page:
   - Cut keyword dumps if present
   - Add inclusions block
   - Corridor CTAs to EWR / JFK / LGA primaries (not thin lists only)
-- [ ] Ensure this page does **not** steal EWR/JFK H1 intent (it is hub; airports are primaries for airport-name queries)
-- [ ] Meta + deploy + Request indexing for both
+- [x] Ensure this page does **not** steal EWR/JFK H1 intent (it is hub; airports are primaries for airport-name queries)
+- [x] Meta + deploy + Request indexing for both
 
 ### Day 9 log
 | Done? | Notes |
 |-------|-------|
-| | |
+| Yes | **LGA:** added missing inclusions H2; Edison-desk primary framing; NJ/Tri-State pickup corridor; early JFK/EWR/airport-hub links; FAQ on when to choose LGA. Meta `LaGuardia (LGA) Car Service From NJ \| Flight Tracked` (52/151)-unique vs EWR/JFK. **Airport hub:** H1 reframed as Tri-State hub (not airport-name twin); corridor CTAs expanded to EWR/JFK/LGA paragraphs; keyword-dump H2/schema cleaned; meta `Airport Transfers NJ \| Flight-Tracked JFK, LGA, EWR` (51/157). Local 200s OK. GSC indexing requested for both. |
 
 ---
 
