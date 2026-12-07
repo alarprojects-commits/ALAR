@@ -319,9 +319,9 @@ return [
         ],
         'services.corporate-transportation' => [
             'type' => 'Service',
-            'name' => 'Corporate Car Service NJ: Arrive Ready to Close | Alar',
-            'description' => 'Your next meeting starts in the back seat. Executive chauffeurs, priority dispatch & monthly invoicing for NJ business travelers. Request a corporate rate.',
-            'keywords' => 'corporate transportation New Jersey, corporate transportation NJ, corporate car service NJ, professional executive transport NJ, corporate chauffeur services Newark NJ',
+            'name' => 'Corporate Transportation NJ | Edison & Newark Desk',
+            'description' => 'Corporate car service from Edison and Newark. Priority dispatch, EWR/JFK/LGA airport links, and confirmed business rates. Request a corporate quote.',
+            'keywords' => 'corporate transportation New Jersey, corporate transportation NJ, corporate car service NJ, professional executive transport NJ, corporate chauffeur services Newark NJ, Edison corporate car service',
             'service_type' => 'Chauffeur service',
             'area_served' => $triState,
             'crumbs' => [
@@ -367,9 +367,9 @@ return [
         ],
         'services.group-transportation' => [
             'type' => 'Service',
-            'name' => 'Group Transportation NJ: One Ride, Whole Crew | Alar',
-            'description' => 'Stop herding five cars. Sprinters, SUVs & coaches keep your whole group together for weddings, airports, events & corporate trips. Get a group quote.',
-            'keywords' => 'group transportation NJ, group travel transportation NJ, private group transportation NJ, luxury group transportation NJ, new jersey group transportation, group transportation company nj, group transportation services nj',
+            'name' => 'Group Transportation NJ | Sprinters for Airport Days',
+            'description' => 'NJ Sprinter and coach group transportation from Edison. Share passenger count and luggage for weddings, airports, and corporate shuttles. Get a group quote.',
+            'keywords' => 'group transportation NJ, Sprinter group transportation NJ, private group transportation NJ, airport group transportation NJ, new jersey group transportation, group transportation company nj',
             'service_type' => 'Chauffeur service',
             'area_served' => $triState,
             'crumbs' => [
@@ -415,8 +415,8 @@ return [
         ],
         'services.chauffeured-service' => [
             'type' => 'Service',
-            'name' => 'Chauffeur Service NJ - Reserve Private Black Car | Alar',
-            'description' => 'Book chauffeur service in New Jersey for airports, hotels, and executive travel. Reserved black car, confirmed rates, Tri-State coverage from Alar in Edison.',
+            'name' => 'Book Executive Chauffeur Service NJ | Edison NJ Desk',
+            'description' => 'Hire an executive chauffeur in New Jersey for airports, hotels, and roadshow days. Reserved black car from Edison with a confirmed rate. Book online.',
             'keywords' => 'chauffeur service, chauffeur service New Jersey, executive chauffeur service NJ, hire executive chauffeur NJ, premium chauffeur services, hotel transfers NJ',
             'service_type' => 'Chauffeur service',
             'area_served' => $allAreas,

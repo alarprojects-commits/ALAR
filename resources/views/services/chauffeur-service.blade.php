@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'Chauffeur Service NJ - Reserve Private Black Car | Alar')
-@section('meta_description', 'Book chauffeur service in New Jersey for airports, hotels, and executive travel. Reserved black car, confirmed rates, Tri-State coverage from Alar in Edison.')
+@section('meta_title', 'Book Executive Chauffeur Service NJ | Edison NJ Desk')
+@section('meta_description', 'Hire an executive chauffeur in New Jersey for airports, hotels, and roadshow days. Reserved black car from Edison with a confirmed rate. Book online.')
 @section('content')
 
 <!-- ===== PAGE HERO ===== -->
@@ -8,7 +8,7 @@
     <div class="container">
         <div class="ve-hero-simple-content">
             <span class="ve-section-tag">Premium Service</span>
-            <h1>Chauffeur Service in <span>New Jersey</span></h1>
+            <h1>Executive Chauffeur Service in <span>New Jersey</span></h1>
             <p>Reserve a professional chauffeur for Tri-State airports, hotel transfers, and executive travel-confirmed rates from our Edison, NJ desk.</p>
             <div class="ve-hero-ctas">
                 <a href="{{ route('book-online') }}#booking-form" class="ve-btn-primary" data-engage="start_booking">Book Online</a>
@@ -69,10 +69,24 @@
 
                     <div class="ve-detail-text wow fadeInUp" data-wow-delay="200ms">
                         <span class="ve-section-tag">Stress-Free Travel</span>
-                        <h2>Luxury Chauffeur Service in New Jersey <span>& NYC</span></h2>
-                        <p class="ve-lead">When it comes to comfortable and reliable travel, choosing a <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>chauffeur service in New Jersey</b></a> is the best decision for both personal and business needs. Whether you need a <a href="{{ route('home') }}" style="color: var(--ve-gold);"><b>limo service in NJ & NYC</b></a> for daily travel, airport transfers, or long-distance journeys, Alar Chauffeur Service provides a seamless experience.</p>
+                        <h2>Luxury chauffeur service in New Jersey <span>&amp; NYC</span></h2>
+                        <p class="ve-lead">Book <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>chauffeur service in New Jersey</b></a> from <a href="{{ route('home') }}" style="color: var(--ve-gold);"><b>ALAR Chauffeur Service</b></a> in Edison. Reserved black car for airports, hotel transfers, and executive days-with a confirmed rate before dispatch, not a curb rideshare queue.</p>
 
-                        <p>Unlike regular taxis or ride-sharing, a private chauffeur ensures professionalism, punctuality, and complete privacy. This makes it ideal for corporate travel, family trips, and even special events where comfort and reliability matter most.</p>
+                        <p>Unlike taxis or ride-sharing, a private chauffeur gives you professionalism, punctuality, and privacy for corporate travel, family trips, and special events.</p>
+
+                        <h2 class="mt-40">Included in your <span>confirmed rate</span></h2>
+                        <p>We confirm what tolls and gratuity cover on your quote. Airport days include the items below when the flight number is on the reservation.</p>
+                        <div class="ve-amenities-list mt-20 mb-30">
+                            <ul>
+                                <li><i class="fa fa-check"></i> Professional chauffeur-not street-hail taxi service</li>
+                                <li><i class="fa fa-check"></i> Live flight tracking for airport transfers when the flight number is on the booking</li>
+                                <li><i class="fa fa-check"></i> 60 minutes complimentary wait after landing</li>
+                                <li><i class="fa fa-check"></i> Meet-and-greet or curbside pickup as arranged</li>
+                                <li><i class="fa fa-check"></i> Luggage assistance and a late-model vehicle</li>
+                                <li><i class="fa fa-check"></i> No surge-rate locked when you confirm the trip</li>
+                            </ul>
+                        </div>
+                        <p class="mb-30">Airport primaries: <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>EWR</b></a>, <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK</b></a>, <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LGA</b></a>. Or open the <a href="{{ route('services.airport-transportation') }}" style="color: var(--ve-gold);"><b>airport transportation</b></a> hub.</p>
 
                         <div class="row mt-40 mb-40">
                             <div class="col-md-6 mb-30">
@@ -261,7 +275,7 @@
                                         <div id="airportFaqTwo" class="collapse" aria-labelledby="airportFaqHeadingTwo"
                                             data-parent="#airportFaqAccordion">
                                             <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
-                                                 Yes, we provide state-to-state chauffeur service across the USA.
+                                                Yes. We run Tri-State and nearby interstate chauffeur trips (NJ, NY, CT, PA, and longer corridors on request) with a confirmed rate before dispatch.
                                             </div>
                                         </div>
                                     </div>

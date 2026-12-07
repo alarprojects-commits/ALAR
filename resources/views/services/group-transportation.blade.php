@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'Group Transportation NJ: One Ride, Whole Crew | Alar')
-@section('meta_description', 'Stop herding five cars. Sprinters, SUVs & coaches keep your whole group together for weddings, airports, events & corporate trips. Get a group quote.')
+@section('meta_title', 'Group Transportation NJ | Sprinters for Airport Days')
+@section('meta_description', 'NJ Sprinter and coach group transportation from Edison. Share passenger count and luggage for weddings, airports, and corporate shuttles. Get a group quote.')
 
 @push('schema')
 <script type="application/ld+json">
@@ -97,10 +97,8 @@
       "areaServed": [
         "New Jersey",
         "New York",
-        "California",
-        "Nevada",
-        "Washington",
-        "Kansas City"
+        "Connecticut",
+        "Pennsylvania"
       ],
       "offers": {
         "@@type": "AggregateOffer",
@@ -123,8 +121,8 @@
     <div class="container">
         <div class="ve-hero-simple-content">
             <span class="ve-section-tag">Travel Together</span>
-            <h1>Group Transportation NJ: Everyone Arrives Together</h1>
-            <p>Sprinters, SUVs and coaches for weddings, corporate trips, airport groups and events. One coordinated plan instead of five cars.</p>
+            <h1>Group Transportation NJ With Sprinters &amp; Coaches</h1>
+            <p>Share passenger count and luggage-we match Sprinters, SUVs, or coaches for weddings, corporate shuttles, and airport groups from Edison.</p>
             <div class="ve-hero-ctas">
                 <a href="{{ route('book-online') }}" class="ve-btn-primary">Book Online</a>
                 <a href="{{ route('free-quote') }}" class="ve-btn-outline">Free Quote</a>
@@ -162,21 +160,24 @@
                         <p>Alar Chauffeur Service dispatches private group transportation NJ from our Edison desk across the Tri-State. One reserved Sprinter or coach keeps your party on a single confirmed-rate itinerary-no split rideshares, no curb lottery.</p>
                         <p>Organizers who need group travel transportation NJ for corporate shuttles, weddings, or airport parties get a dedicated chauffeur, luggage help, and a clear pickup plan before departure day.</p>
 
-                        <h3>What private group travel includes</h3>
+                        <h2>Included in your <span>confirmed rate</span></h2>
+                        <p>Tell us headcount, bag count, and stops so we assign the right cabin. We confirm what tolls and gratuity cover on your quote.</p>
                         <div class="ve-amenities-list mt-30">
                             <div class="row">
                                 <div class="col-md-6">
                                     <ul>
                                         <li><i class="fa fa-check"></i> Confirmed rate before the chauffeur is dispatched</li>
-                                        <li><i class="fa fa-check"></i> Sprinter and larger group vehicles from <a href="{{ route('our-fleet') }}" style="color: var(--ve-gold);"><b>our fleet</b></a></li>
+                                        <li><i class="fa fa-check"></i> Vehicle sized for passenger count and luggage</li>
+                                        <li><i class="fa fa-check"></i> Sprinters and larger group vehicles from <a href="{{ route('our-fleet') }}" style="color: var(--ve-gold);"><b>our fleet</b></a></li>
                                         <li><i class="fa fa-check"></i> Door-to-door pickups across Central and North Jersey</li>
                                     </ul>
                                 </div>
                                 <div class="col-md-6">
                                     <ul>
-                                        <li><i class="fa fa-check"></i> Airport group meet points at EWR, JFK, and LGA</li>
+                                        <li><i class="fa fa-check"></i> Airport group meet points at <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>EWR</b></a>, <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK</b></a>, and <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LGA</b></a></li>
+                                        <li><i class="fa fa-check"></i> Luggage assistance for the whole party</li>
                                         <li><i class="fa fa-check"></i> Corporate shuttle and event load-in timing</li>
-                                        <li><i class="fa fa-check"></i> Easy online booking via <a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book Online</b></a></li>
+                                        <li><i class="fa fa-check"></i> Easy booking via <a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book Online</b></a></li>
                                     </ul>
                                 </div>
                             </div>
@@ -200,24 +201,7 @@
                             </div>
 
                             <div class="mt-40 wow fadeInUp" data-wow-delay="100ms">
-                                <p>For companies searching for:</p>
-                                <div class="ve-amenities-list mt-30">
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <ul>
-                                                <li><i class="fa fa-check"></i> corporate car service</li>
-                                                <li><i class="fa fa-check"></i> executive transportation</li>
-                                            </ul>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <ul>
-                                                <li><i class="fa fa-check"></i> business travel solutions</li>
-                                                <li><i class="fa fa-check"></i> conference transportation</li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                                <p class="mt-20">Our luxury transportation services provide a professional and reliable solution.</p>
+                                <p>Corporate teams booking conferences, client shuttles, and multi-stop event days get one coordinated Sprinter plan instead of scattered rideshares. Share passenger count, luggage, and timing for a confirmed group rate.</p>
 
                                 <h2>Group Airport Transportation for <span>Stress-Free Travel</span></h2>
                                 <p>Airport travel becomes much easier when your entire group arrives together. Coordinating multiple rides can lead to delays, confusion, and additional expenses.</p>

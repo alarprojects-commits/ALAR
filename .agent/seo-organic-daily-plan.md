@@ -598,16 +598,16 @@ Support: Edison NJ → EWR, flight tracking, meet and greet, confirmed rate
 ## Day 11 — Chauffeur + group + corporate service pages
 
 ### Do
-- [ ] `/services/chauffeured-service` — executive / premium NJ intent; inclusions; link to airports
-- [ ] `/services/group-transportation` — Sprinter/group NJ; clear passenger/luggage framing; CTA
-- [ ] `/services/corporate-transportation` — Newark/Edison corporate + airport links
-- [ ] Confirm no three pages share the same H1/title pattern
-- [ ] Meta + deploy + Request indexing
+- [x] `/services/chauffeured-service` — executive / premium NJ intent; inclusions; link to airports
+- [x] `/services/group-transportation` — Sprinter/group NJ; clear passenger/luggage framing; CTA
+- [x] `/services/corporate-transportation` — Newark/Edison corporate + airport links
+- [x] Confirm no three pages share the same H1/title pattern
+- [x] Meta + deploy + Request indexing
 
 ### Day 11 log
 | Done? | Notes |
 |-------|-------|
-| | |
+| Yes | **Chauffeur:** H1 “Executive Chauffeur…”, inclusions + EWR/JFK/LGA links; meta `Book Executive Chauffeur Service NJ \| Edison NJ Desk` (52). **Group:** inclusions with passenger/luggage framing; keyword dump cut; meta `Group Transportation NJ \| Sprinters for Airport Days` (52). **Corporate:** Edison NAP + inclusions + linked EWR/JFK/LGA + new FAQ accordion; meta `Corporate Transportation NJ \| Edison & Newark Desk` (50). H1s/titles unique across three. Local 200s OK. GSC indexing requested for all three. |
 
 ---
 

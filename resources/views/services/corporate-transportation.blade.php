@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'Corporate Car Service NJ: Arrive Ready to Close | Alar')
-@section('meta_description', 'Your next meeting starts in the back seat. Executive chauffeurs, priority dispatch & monthly invoicing for NJ business travelers. Request a corporate rate.')
+@section('meta_title', 'Corporate Transportation NJ | Edison & Newark Desk')
+@section('meta_description', 'Corporate car service from Edison and Newark. Priority dispatch, EWR/JFK/LGA airport links, and confirmed business rates. Request a corporate quote.')
 
 @push('schema')
 <script type="application/ld+json">
@@ -125,8 +125,8 @@
     <div class="container">
         <div class="ve-hero-simple-content">
             <span class="ve-section-tag">Executive Service</span>
-            <h1>Corporate Car Service NJ Built for Busy Executives</h1>
-            <p>Reliable rides for meetings, airport runs and client events across New Jersey. Priority dispatch and monthly invoicing for business accounts.</p>
+            <h1>Corporate Transportation NJ From Our Edison Desk</h1>
+            <p>Meetings, Newark/EWR airport runs, and client events across New Jersey. Priority dispatch and confirmed business rates from Edison.</p>
             <div class="ve-hero-ctas">
                 <a href="{{ route('book-online') }}#booking-form" class="ve-btn-primary" data-engage="start_booking">Book Online</a>
                 <a href="{{ route('free-quote') }}" class="ve-btn-outline" data-engage="click_free_quote">Free Quote</a>
@@ -166,42 +166,40 @@
                     <div class="ve-detail-text wow fadeInUp" data-wow-delay="200ms">
                         <span class="ve-section-tag">Business Excellence</span>
                         <h2>
-                            Corporate Limo <span>Service in New Jersey</span>
+                            Corporate limo <span>service in New Jersey</span>
                         </h2>
                         <p class="ve-lead">
-                            In today’s fast moving business environment,
-                            dependable transportation plays an important role in
-                            maintaining productivity, professionalism, and time
-                            management. Whether attending executive meetings,
-                            <a href="{{
-                                    route('services.airport-transportation')
-                                }}" style="color: var(--ve-gold)"><b>traveling to the airport</b></a>, hosting
-                            corporate guests, or managing event
-                            schedules, having a reliable
-                            <a href="{{
-                                    route('services.chauffeured-service')
-                                }}" style="color: var(--ve-gold)"><b>chauffeur service</b></a>
-                            helps business travel remain smooth, organized, and
-                            stress free.
+                            Book <b>corporate transportation New Jersey</b> from
+                            <a href="{{ route('home') }}" style="color: var(--ve-gold)"><b>ALAR Chauffeur Service</b></a>
+                            at 10 Fairmount Ave, Edison. Reserved chauffeurs for
+                            executive meetings,
+                            <a href="{{ route('services.airport-transportation') }}" style="color: var(--ve-gold)"><b>airport transfers</b></a>,
+                            client hosting, and roadshows-with a confirmed business rate before dispatch.
                         </p>
 
                         <p>
-                            Our corporate limo service in New Jersey is
-                            designed for professionals who expect reliable
-                            scheduling, privacy, and luxury transportation
-                            during business travel.
-                            <a href="{{ route('home') }}" style="color: var(--ve-gold)"><b>Alar Chauffeur
-                                    Service</b></a>
-                            provides executive rides across New Jersey,
-                            nearby counties, and major airports with a focus on
-                            professionalism and comfort.
+                            Pair account travel with
+                            <a href="{{ route('services.chauffeured-service') }}" style="color: var(--ve-gold)"><b>chauffeur service NJ</b></a>
+                            for solo executives, or
+                            <a href="{{ route('services.group-transportation') }}" style="color: var(--ve-gold)"><b>group transportation NJ</b></a>
+                            when the team needs one Sprinter.
                         </p>
 
-                        <p>
-                            From daily business transportation to airport
-                            pickups for executives and clients, we help
-                            companies and professionals travel smoothly without
-                            unnecessary delays or stress.
+                        <h2 class="mt-40">Included in your <span>confirmed rate</span></h2>
+                        <p>We confirm what tolls and gratuity cover on your quote. Airport bookings include flight tracking when the flight number is on the reservation.</p>
+                        <div class="ve-amenities-list mt-20 mb-30">
+                            <ul>
+                                <li><i class="fa fa-check"></i> Priority dispatch for business itineraries</li>
+                                <li><i class="fa fa-check"></i> Professional chauffeurs and late-model sedans or SUVs</li>
+                                <li><i class="fa fa-check"></i> Flight tracking and meet-and-greet when arranged</li>
+                                <li><i class="fa fa-check"></i> Quiet cabin for calls between meetings</li>
+                                <li><i class="fa fa-check"></i> No surge-rate locked when you confirm the trip</li>
+                            </ul>
+                        </div>
+                        <p class="mb-30">Edison and Newark corridors often run to
+                            <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold)"><b>EWR</b></a>,
+                            <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold)"><b>JFK</b></a>, and
+                            <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold)"><b>LGA</b></a>.
                         </p>
 
                         <div class="row mt-40 mb-40">
@@ -367,17 +365,15 @@
                                             <ul>
                                                 <li>
                                                     <i class="fa fa-check"></i>
-                                                    Newark Liberty International
-                                                    Airport
+                                                    <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold)"><b>Newark Liberty (EWR)</b></a>
                                                 </li>
                                                 <li>
                                                     <i class="fa fa-check"></i>
-                                                    John F Kennedy International
-                                                    Airport
+                                                    <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold)"><b>JFK</b></a>
                                                 </li>
                                                 <li>
                                                     <i class="fa fa-check"></i>
-                                                    LaGuardia Airport
+                                                    <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold)"><b>LaGuardia (LGA)</b></a>
                                                 </li>
                                             </ul>
                                         </div>
@@ -604,6 +600,61 @@
                                         With
                                         <a href="{{ route('home') }}" style="color: var(--ve-gold)"><b>Alar Chauffeur Service</b></a>, every corporate limo booking in New Jersey-Edison, Jersey City, Newark, and Tri-State corridors-is handled with a confirmed rate, punctual dispatch, and attention to detail. <a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book Online</b></a> or <a href="{{ route('free-quote') }}" style="color: var(--ve-gold);"><b>request a corporate quote</b></a>.
                                     </p>
+                                </div>
+                            </div>
+
+                            <div class="mt-50 wow fadeInUp" data-wow-delay="150ms">
+                                <span class="ve-section-tag">FAQs</span>
+                                <h2>Corporate transportation <span>frequently asked questions</span></h2>
+                                <div id="corpFaqAccordion" class="accordion ve-faq-accordion mt-30">
+                                    <div class="card ve-faq-card">
+                                        <div class="card-header ve-faq-card-header">
+                                            <button class="btn ve-faq-toggle btn-block text-left px-4 py-3" type="button" data-toggle="collapse" data-target="#corpFaq1" aria-expanded="true">
+                                                Do you cover Newark and Edison corporate corridors?
+                                            </button>
+                                        </div>
+                                        <div id="corpFaq1" class="collapse show" data-parent="#corpFaqAccordion">
+                                            <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
+                                                Yes. We dispatch from 10 Fairmount Ave, Edison, and regularly run corporate transfers through Newark, Jersey City, and Central Jersey-including <a href="{{ route('airports.ewr') }}">EWR</a> airport days.
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="card ve-faq-card">
+                                        <div class="card-header ve-faq-card-header">
+                                            <button class="btn ve-faq-toggle btn-block text-left collapsed px-4 py-3" type="button" data-toggle="collapse" data-target="#corpFaq2">
+                                                Can we set a recurring corporate rate?
+                                            </button>
+                                        </div>
+                                        <div id="corpFaq2" class="collapse" data-parent="#corpFaqAccordion">
+                                            <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
+                                                Share typical routes, passenger counts, and frequency. We confirm business rates before dispatch and can discuss recurring itineraries with our Edison desk.
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="card ve-faq-card">
+                                        <div class="card-header ve-faq-card-header">
+                                            <button class="btn ve-faq-toggle btn-block text-left collapsed px-4 py-3" type="button" data-toggle="collapse" data-target="#corpFaq3">
+                                                Do corporate airport transfers include flight tracking?
+                                            </button>
+                                        </div>
+                                        <div id="corpFaq3" class="collapse" data-parent="#corpFaqAccordion">
+                                            <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
+                                                Yes, when the flight number is on the reservation. Use the primary guides for <a href="{{ route('airports.ewr') }}">EWR</a>, <a href="{{ route('airports.jfk') }}">JFK</a>, and <a href="{{ route('airports.lga') }}">LGA</a>.
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="card ve-faq-card">
+                                        <div class="card-header ve-faq-card-header">
+                                            <button class="btn ve-faq-toggle btn-block text-left collapsed px-4 py-3" type="button" data-toggle="collapse" data-target="#corpFaq4">
+                                                What if our team needs a Sprinter?
+                                            </button>
+                                        </div>
+                                        <div id="corpFaq4" class="collapse" data-parent="#corpFaqAccordion">
+                                            <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
+                                                Book <a href="{{ route('services.group-transportation') }}">group transportation NJ</a> for Sprinters and larger parties. Solo executives stay on this page or <a href="{{ route('services.chauffeured-service') }}">chauffeur service NJ</a>.
+                                            </div>
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
                         </div>
