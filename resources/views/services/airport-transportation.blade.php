@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'Airport Transfers NJ | Flight-Tracked JFK, LGA, EWR')
-@section('meta_description', 'Tri-State airport chauffeur hub from Edison, NJ. Compare JFK, LGA, and EWR guides, then book flight-tracked transfers with meet & greet and a confirmed rate.')
+@section('meta_title', 'Airport Chauffeur Service NJ | Tri-State by ALAR Desk')
+@section('meta_description', 'ALAR Tri-State airport chauffeur hub in Edison, NJ. Compare JFK, LGA & EWR guides, then book flight-tracked transfers with meet & greet. Reserve online.')
 
 @push('schema')
 <script type="application/ld+json">
@@ -12,8 +12,8 @@
       "@@type": "WebPage",
       "@@id": "https://alarchauffeurservice.com/services/airport-transportation/#webpage",
       "url": "https://alarchauffeurservice.com/services/airport-transportation",
-      "name": "Airport Transfers NJ | Flight-Tracked JFK, LGA, EWR",
-      "description": "Tri-State airport chauffeur hub from Edison, NJ. Compare primary JFK, LGA, and EWR guides, then book flight-tracked transfers.",
+      "name": "Airport Chauffeur Service NJ | Tri-State by ALAR Desk",
+      "description": "ALAR Tri-State airport chauffeur hub in Edison, NJ. Compare primary JFK, LGA, and EWR guides, then book flight-tracked transfers.",
       "isPartOf": {
         "@@id": "https://alarchauffeurservice.com/#website"
       },

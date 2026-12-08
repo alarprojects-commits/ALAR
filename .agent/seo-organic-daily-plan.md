@@ -616,7 +616,7 @@ Support: Edison NJ → EWR, flight tracking, meet and greet, confirmed rate
 **Objective:** Prepare CTR wins when positions enter 20–40.
 
 ### Do
-- [ ] For each primary below, rewrite title + description in Blade/`config/seo.php`:
+- [x] For each primary below, rewrite title + description in Blade/`config/seo.php`:
 
 | URL | Title must include | Avoid |
 |-----|--------------------|-------|
@@ -629,13 +629,13 @@ Support: Edison NJ → EWR, flight tracking, meet and greet, confirmed rate
 | `/services/group-transportation` | Group transportation NJ / Sprinter | Vague “travel” |
 | `/` | Brand-forward + Tri-State chauffeur | Keyword salad |
 
-- [ ] Check live `<title>` and meta description in View Source
-- [ ] Keep brand: ALAR Chauffeur Service
+- [x] Check live `<title>` and meta description in View Source
+- [x] Keep brand: ALAR Chauffeur Service
 
 ### Day 12 log
 | Done? | Pages updated count | Notes |
 |-------|---------------------|-------|
-| | | |
+| Yes | 8 primaries (Blade + seo.php) | Titles 50–60 / descs 140–160; unique ALAR CTR angles; local view-source verified; push + GSC inspect after deploy |
 
 ---
 

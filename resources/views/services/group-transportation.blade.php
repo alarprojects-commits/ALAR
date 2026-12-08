@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'Group Transportation NJ | Sprinters for Airport Days')
-@section('meta_description', 'NJ Sprinter and coach group transportation from Edison. Share passenger count and luggage for weddings, airports, and corporate shuttles. Get a group quote.')
+@section('meta_title', 'Group Transportation New Jersey | Sprinters by ALAR')
+@section('meta_description', 'ALAR group transportation NJ with Sprinters and coaches from Edison. Share passenger count and luggage for airports, weddings, and corporate shuttles.')
 
 @push('schema')
 <script type="application/ld+json">

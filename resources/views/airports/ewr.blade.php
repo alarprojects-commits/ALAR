@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'Newark Airport Car Service EWR | Terminals A–C Pickup')
-@section('meta_description', 'EWR Terminal A, B & C pickups from our Edison desk. Flight tracking, meet & greet, and a locked rate to Central NJ, Jersey City & NYC. Reserve online.')
+@section('meta_title', 'Newark Airport Car Service EWR NJ | ALAR Chauffeur')
+@section('meta_description', 'ALAR Newark Airport car service for Terminals A-C. Flight-tracked EWR pickups from Edison with meet & greet and a locked rate to NJ & NYC. Book online.')
 @section('og_image', asset('assets/img/airports/ewr.webp'))
 @section('og_type', 'website')
 

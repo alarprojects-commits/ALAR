@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'JFK Airport Car Service From NJ & CT | Edison Desk')
-@section('meta_description', 'NJ and Fairfield County transfers to JFK with terminal-specific staging. Flight tracking and a confirmed rate from Edison, Hoboken, Stamford & Greenwich.')
+@section('meta_title', 'JFK Airport Car Service From New Jersey | Book ALAR')
+@section('meta_description', 'ALAR JFK airport car service from NJ and Fairfield County. Terminal-specific staging, flight tracking, and a confirmed rate from the Edison desk.')
 @section('og_image', asset('assets/img/airports/jfk.webp'))
 @section('og_type', 'website')
 

@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'New Jersey Chauffeur Service From Edison | Airports')
-@section('meta_description', 'Reserved NJ chauffeur from 10 Fairmount Ave, Edison. Middlesex & Central NJ corridors to EWR, JFK, LGA & TEB with confirmed rates. Book online.')
+@section('meta_title', 'New Jersey Chauffeur & Black Car Service | ALAR Desk')
+@section('meta_description', 'ALAR New Jersey chauffeur and black car from 10 Fairmount Ave, Edison. Corridors to EWR, JFK, LGA & TEB with confirmed rates. Book your ride online.')
 @section('og_image', asset('assets/img/service-areas/new-jersey.webp'))
 @section('og_type', 'website')
 
@@ -13,8 +13,8 @@
       "@@type": "WebPage",
       "@@id": "https://alarchauffeurservice.com/service-areas/new-jersey/#webpage",
       "url": "https://alarchauffeurservice.com/service-areas/new-jersey",
-      "name": "New Jersey Chauffeur Service From Edison | Airports",
-      "description": "Reserved New Jersey chauffeur from Edison desk. Corridors to EWR, JFK, LGA, and TEB with confirmed rates.",
+      "name": "New Jersey Chauffeur & Black Car Service | ALAR Desk",
+      "description": "ALAR New Jersey chauffeur and black car from Edison. Corridors to EWR, JFK, LGA, and TEB with confirmed rates.",
       "breadcrumb": { "@@id": "https://alarchauffeurservice.com/service-areas/new-jersey/#breadcrumb" }
     },
     {

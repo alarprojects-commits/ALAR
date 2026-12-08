@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'Book Executive Chauffeur Service NJ | Edison NJ Desk')
-@section('meta_description', 'Hire an executive chauffeur in New Jersey for airports, hotels, and roadshow days. Reserved black car from Edison with a confirmed rate. Book online.')
+@section('meta_title', 'Hire an Executive Chauffeur Service NJ | ALAR Desk')
+@section('meta_description', 'ALAR executive chauffeur service in New Jersey for airports, hotels, and roadshow days. Reserved black car from Edison with a confirmed rate. Book now.')
 @section('content')
 
 <!-- ===== PAGE HERO ===== -->

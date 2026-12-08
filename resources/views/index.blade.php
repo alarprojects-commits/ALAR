@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'Airport Car Service NJ to JFK, LGA & EWR | No Surge | Alar')
-@section('meta_description', 'Tired of surge pricing? Lock your flat rate before you ride. Flight-tracked chauffeurs to JFK, LGA & Newark from Edison, NJ. Book online in minutes.')
+@section('meta_title', 'ALAR Chauffeur Service | Book Tri-State Black Car Now')
+@section('meta_description', 'ALAR Chauffeur Service in Edison, NJ. Reserved Tri-State chauffeurs for JFK, LGA & EWR with flight tracking and a confirmed rate. Book online today.')
 @section('og_image', asset('assets/img/slider/slider-1.webp'))
 @section('og_type', 'website')
 
