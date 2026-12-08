@@ -38,15 +38,15 @@
             <div class="col-12 col-sm-6 col-lg-3 mb-50">
                 <h5 class="ve-footer-title">Our Services</h5>
                 <ul class="ve-footer-links">
-                    <li><a href="{{ route('services.airport-transportation') }}">Airport Transportation</a></li>
-                    <li><a href="{{ route('services.corporate-transportation') }}">Corporate Transportation</a></li>
-                    <li><a href="{{ route('services.wedding-limo') }}">Wedding Limo</a></li>
-                    <li><a href="{{ route('services.hourly-limo') }}">Hourly Limo</a></li>
-                    <li><a href="{{ route('services.chauffeured-service') }}">Chauffeured Service</a></li>
-                    <li><a href="{{ route('services.cruise-port-transfers') }}">Cruise Port Transfers</a></li>
+                    <li><a href="{{ route('services.airport-transportation') }}">Airport Chauffeur Service NJ</a></li>
+                    <li><a href="{{ route('services.chauffeured-service') }}">Chauffeur Service NJ</a></li>
+                    <li><a href="{{ route('services.group-transportation') }}">Group Sprinter Transportation NJ</a></li>
+                    <li><a href="{{ route('service-area.new-jersey') }}">New Jersey Chauffeur &amp; Black Car</a></li>
                     <li><a href="{{ route('airports.ewr') }}">Newark Airport Car Service</a></li>
-                    <li><a href="{{ route('airports.jfk') }}">JFK Airport Car Service</a></li>
-                    <li><a href="{{ route('airports.lga') }}">LaGuardia Car Service</a></li>
+                    <li><a href="{{ route('airports.jfk') }}">JFK Chauffeur From New Jersey</a></li>
+                    <li><a href="{{ route('airports.lga') }}">LGA Airport Car Service</a></li>
+                    <li><a href="{{ route('services.corporate-transportation') }}">Corporate Transportation</a></li>
+                    <li><a href="{{ route('our-services') }}">All Services</a></li>
                 </ul>
             </div>
             <!-- Col 4: Contact -->

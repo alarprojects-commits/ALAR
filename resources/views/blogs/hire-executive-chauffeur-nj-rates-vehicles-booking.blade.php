@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'Hire Executive Chauffeur Service in New Jersey')
-@section('meta_description', 'Hire an executive chauffeur in New Jersey for airports, hotels, and business days. Vehicle options, confirmed rates, and booking tips from Alar in Edison.')
+@section('meta_title', 'Executive Chauffeur Tips NJ: Rates & Vehicles Guide')
+@section('meta_description', 'Support tips on rates and vehicles for NJ executive chauffeurs. For booking, use our primary chauffeur service NJ page, then reserve online.')
 @section('og_image', asset('assets/img/blogs/hire-executive-chauffeur-nj-rates-vehicles-booking.jpg'))
 @section('og_type', 'article')
 
@@ -13,8 +13,8 @@
       "@@type": "WebPage",
       "@@id": "https://alarchauffeurservice.com/blog/hire-executive-chauffeur-nj-rates-vehicles-booking/#webpage",
       "url": "https://alarchauffeurservice.com/blog/hire-executive-chauffeur-nj-rates-vehicles-booking",
-      "name": "Hire an Executive Chauffeur in NJ: Rates, Vehicles, and When to Book",
-      "description": "Guide to hiring an executive chauffeur in New Jersey including rates, vehicles, and booking timing.",
+      "name": "Executive Chauffeur Tips NJ: Rates & Vehicles Guide",
+      "description": "Support tips on rates and vehicles. Book through the primary chauffeur service NJ page.",
       "breadcrumb": { "@@id": "https://alarchauffeurservice.com/blog/hire-executive-chauffeur-nj-rates-vehicles-booking/#breadcrumb" }
     },
     {
@@ -29,8 +29,8 @@
     {
       "@@type": "BlogPosting",
       "@@id": "https://alarchauffeurservice.com/blog/hire-executive-chauffeur-nj-rates-vehicles-booking/#blogposting",
-      "headline": "Hire an Executive Chauffeur in NJ: Rates, Vehicles, and When to Book",
-      "description": "How to hire executive chauffeur service NJ with clear rates, the right vehicle, and smart booking windows.",
+      "headline": "Executive Chauffeur Tips NJ: Rates & Vehicles Guide",
+      "description": "Support tips on NJ executive chauffeur rates and vehicles. Primary booking: chauffeur service NJ.",
       "image": "https://alarchauffeurservice.com/assets/img/blogs/hire-executive-chauffeur-nj-rates-vehicles-booking.jpg",
       "datePublished": "2026-11-03T00:00:00-05:00",
       "dateModified": "2026-11-03T00:00:00-05:00",
@@ -55,11 +55,12 @@
     <div class="container">
         <div class="ve-hero-simple-content">
             <span class="ve-section-tag">Blog</span>
-            <h1>Hire an Executive Chauffeur in NJ: Rates, Vehicles &amp; <span>When to Book</span></h1>
-            <p>What premium chauffeur services include in New Jersey, how confirmed rates work, and which cabin fits your day.</p>
+            <h1>NJ Executive Chauffeur Tips: Rates, Vehicles &amp; <span>When to Book</span></h1>
+            <p>Support guide on rates and vehicles. Book through our primary
+                <a href="{{ route('services.chauffeured-service') }}" style="color: var(--ve-gold);"><b>chauffeur service NJ</b></a> page.</p>
             <div class="ve-hero-ctas">
-                <a href="{{ route('book-online') }}" class="ve-btn-primary">Book Online</a>
-                <a href="{{ route('free-quote') }}" class="ve-btn-outline">Free Quote</a>
+                <a href="{{ route('services.chauffeured-service') }}" class="ve-btn-primary">Chauffeur Service NJ</a>
+                <a href="{{ route('book-online') }}" class="ve-btn-outline">Book Online</a>
                 <a href="tel:{{ config('contact.phone_tel') }}" class="ve-btn-outline">{{ config('contact.phone_display') }}</a>
             </div>
         </div>

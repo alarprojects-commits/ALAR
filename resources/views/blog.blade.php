@@ -115,10 +115,13 @@
         <div class="ve-hero-simple-content">
             <span class="ve-section-tag">Blog</span>
             <h1>Airport Car Service Tips &amp; Tri-State Travel Guides</h1>
-            <p>Practical answers on JFK and Newark transfers, black car vs rideshare, and long-distance trips. Read up before you book.</p>
+            <p>Practical answers on JFK and Newark transfers, black car vs rideshare, and long-distance trips. Featured support post:
+                <a href="{{ route('blog.newark-airport-car-service-ewr') }}" style="color: var(--ve-gold);"><b>EWR booking tips</b></a>
+                — book on the primary
+                <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>Newark Airport car service</b></a> page.</p>
             <div class="ve-hero-ctas">
-                <a href="{{ route('book-online') }}" class="ve-btn-primary">Book Online</a>
-                <a href="{{ route('free-quote') }}" class="ve-btn-outline">Free Quote</a>
+                <a href="{{ route('airports.ewr') }}" class="ve-btn-primary">Newark Airport Car Service</a>
+                <a href="{{ route('book-online') }}" class="ve-btn-outline">Book Online</a>
                 <a href="tel:{{ config('contact.phone_tel') }}" class="ve-btn-outline">{{ config('contact.phone_display') }}</a>
             </div>
         </div>
@@ -134,8 +137,24 @@
             </div>
 
             <div class="row">
-                <!-- Group Transportation NJ Sprinters -->
+                <!-- Featured: Newark EWR support → primary money URL -->
                 <div class="col-12 col-md-6 col-lg-4 mb-4 wow fadeInUp" data-wow-delay="50ms">
+                    <div class="ve-insight-card">
+                        <div class="ve-insight-img bg-img"
+                            style="background-image:url({{ asset('assets/img/blogs/newark-airport-car-service-ewr.webp') }});">
+                        </div>
+                        <div class="ve-insight-body">
+                            <h5>Booking Tips for Newark Airport (EWR)</h5>
+                            <p>Support tips for EWR transfers. For terminals and booking, use our primary
+                                <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>Newark Airport car service</b></a> page.</p>
+                            @include('components.cta-buttons', ['variant' => 'compact'])
+                            <p class="mt-3 mb-0"><a href="{{ route('blog.newark-airport-car-service-ewr') }}" style="color: var(--ve-gold);"><b>Read booking tips</b></a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Group Transportation NJ Sprinters -->
+                <div class="col-12 col-md-6 col-lg-4 mb-4 wow fadeInUp" data-wow-delay="75ms">
                     <div class="ve-insight-card">
                         <div class="ve-insight-img bg-img"
                             style="background-image:url({{ asset('assets/img/blogs/group-transportation-nj-sprinters-companies-families.jpg') }});">
@@ -150,29 +169,31 @@
                 </div>
 
                 <!-- Car Service NJ to JFK -->
-                <div class="col-12 col-md-6 col-lg-4 mb-4 wow fadeInUp" data-wow-delay="75ms">
+                <div class="col-12 col-md-6 col-lg-4 mb-4 wow fadeInUp" data-wow-delay="100ms">
                     <div class="ve-insight-card">
                         <div class="ve-insight-img bg-img"
                             style="background-image:url({{ asset('assets/img/blogs/car-service-nj-to-jfk-edison-jersey-city-hoboken.jpg') }});">
                         </div>
                         <div class="ve-insight-body">
-                            <h5>Car Service NJ to JFK from Edison &amp; Hoboken</h5>
-                            <p>Door to door buffers from Edison, Jersey City, and Hoboken for reserved JFK transfers.</p>
+                            <h5>NJ to JFK Leave-Time Tips</h5>
+                            <p>Timing buffers from Edison, Jersey City, and Hoboken. Book via the primary
+                                <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK chauffeur from New Jersey</b></a> page.</p>
                             @include('components.cta-buttons', ['variant' => 'compact'])
-                            <p class="mt-3 mb-0"><a href="{{ route('blog.car-service-nj-to-jfk-edison-jersey-city-hoboken') }}" style="color: var(--ve-gold);"><b>Read More</b></a></p>
+                            <p class="mt-3 mb-0"><a href="{{ route('blog.car-service-nj-to-jfk-edison-jersey-city-hoboken') }}" style="color: var(--ve-gold);"><b>Read timing tips</b></a></p>
                         </div>
                     </div>
                 </div>
 
                 <!-- Hire Executive Chauffeur NJ -->
-                <div class="col-12 col-md-6 col-lg-4 mb-4 wow fadeInUp" data-wow-delay="100ms">
+                <div class="col-12 col-md-6 col-lg-4 mb-4 wow fadeInUp" data-wow-delay="125ms">
                     <div class="ve-insight-card">
                         <div class="ve-insight-img bg-img"
                             style="background-image:url({{ asset('assets/img/blogs/hire-executive-chauffeur-nj-rates-vehicles-booking.jpg') }});">
                         </div>
                         <div class="ve-insight-body">
                             <h5>Hire an Executive Chauffeur in NJ</h5>
-                            <p>Rates, vehicles, and when to book premium chauffeur service from Edison, NJ.</p>
+                            <p>Rates and vehicle tips. Primary booking lives on
+                                <a href="{{ route('services.chauffeured-service') }}" style="color: var(--ve-gold);"><b>chauffeur service NJ</b></a>.</p>
                             @include('components.cta-buttons', ['variant' => 'compact'])
                             <p class="mt-3 mb-0"><a href="{{ route('blog.hire-executive-chauffeur-nj-rates-vehicles-booking') }}" style="color: var(--ve-gold);"><b>Read More</b></a></p>
                         </div>
@@ -180,31 +201,17 @@
                 </div>
 
                 <!-- Car Service to JFK from Manhattan -->
-                <div class="col-12 col-md-6 col-lg-4 mb-4 wow fadeInUp" data-wow-delay="125ms">
+                <div class="col-12 col-md-6 col-lg-4 mb-4 wow fadeInUp" data-wow-delay="150ms">
                     <div class="ve-insight-card">
                         <div class="ve-insight-img bg-img"
                             style="background-image:url({{ asset('assets/img/blogs/car-service-to-jfk-from-manhattan.webp') }});">
                         </div>
                         <div class="ve-insight-body">
-                            <h5>Car Service to JFK from Manhattan</h5>
-                            <p>Fixed-rate JFK airport car service from Midtown and Downtown-what travelers search before every flight.</p>
+                            <h5>Manhattan to JFK Timing Tips</h5>
+                            <p>Midtown leave-time support. For terminals and booking, use
+                                <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK airport car service</b></a>.</p>
                             @include('components.cta-buttons', ['variant' => 'compact'])
-                            <p class="mt-3 mb-0"><a href="{{ route('blog.car-service-to-jfk-from-manhattan') }}" style="color: var(--ve-gold);"><b>Read More</b></a></p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Newark Airport Car Service -->
-                <div class="col-12 col-md-6 col-lg-4 mb-4 wow fadeInUp" data-wow-delay="100ms">
-                    <div class="ve-insight-card">
-                        <div class="ve-insight-img bg-img"
-                            style="background-image:url({{ asset('assets/img/blogs/newark-airport-car-service-ewr.webp') }});">
-                        </div>
-                        <div class="ve-insight-body">
-                            <h5>Newark Airport Car Service (EWR)</h5>
-                            <p>Car service to Newark Airport from NJ and NYC with flight tracking and meet-and-greet.</p>
-                            @include('components.cta-buttons', ['variant' => 'compact'])
-                            <p class="mt-3 mb-0"><a href="{{ route('blog.newark-airport-car-service-ewr') }}" style="color: var(--ve-gold);"><b>Read More</b></a></p>
+                            <p class="mt-3 mb-0"><a href="{{ route('blog.car-service-to-jfk-from-manhattan') }}" style="color: var(--ve-gold);"><b>Read timing tips</b></a></p>
                         </div>
                     </div>
                 </div>

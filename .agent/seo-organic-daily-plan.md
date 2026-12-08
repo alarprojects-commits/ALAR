@@ -644,12 +644,12 @@ Support: Edison NJ → EWR, flight tracking, meet and greet, confirmed rate
 **Objective:** Force Google to understand primary URLs.
 
 ### Do
-- [ ] Homepage: add/adjust links to EWR, JFK, NJ, chauffeur, group (descriptive anchors)
-- [ ] Footer / nav: confirm airport hub + services hub reachable in ≤2 clicks
-- [ ] California / LAX / SF pages: do **not** outrank Tri-State in global nav priority
-- [ ] Blog index: feature Newark EWR post with link to `/airports/ewr`
-- [ ] Soften competing H1/meta on support pages that share impressions with primaries (Day 6 notes)
-- [ ] Grep codebase for orphan money pages (linked from nowhere)
+- [x] Homepage: add/adjust links to EWR, JFK, NJ, chauffeur, group (descriptive anchors)
+- [x] Footer / nav: confirm airport hub + services hub reachable in ≤2 clicks
+- [x] California / LAX / SF pages: do **not** outrank Tri-State in global nav priority
+- [x] Blog index: feature Newark EWR post with link to `/airports/ewr`
+- [x] Soften competing H1/meta on support pages that share impressions with primaries (Day 6 notes)
+- [x] Grep codebase for orphan money pages (linked from nowhere)
 
 ### Anchor examples (good)
 - “Newark Airport car service”
@@ -664,7 +664,7 @@ Support: Edison NJ → EWR, flight tracking, meet and greet, confirmed rate
 ### Day 13 log
 | Done? | Orphans found | Notes |
 |-------|---------------|-------|
-| | | |
+| Yes | None among Tri-State primaries (all linked from header/footer/home + 25–47 blade files each) | Home plan list + airport intro use descriptive anchors to EWR/JFK/LGA/NJ/chauffeur/group. Nav: airport hub first; EWR before JFK/LGA; West Coast label below Tri-State. Footer money-page anchors. Blog index features Newark tips card → `/airports/ewr`. Softened Newark + hire-executive blog metas in Blade/`seo.php`. |
 
 ---
 

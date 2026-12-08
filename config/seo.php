@@ -527,12 +527,12 @@ return [
         ],
         'blog.newark-airport-car-service-ewr' => [
             'type' => 'Article',
-            'name' => 'Newark Airport Car Service (EWR) from NJ & NYC',
-            'description' => 'Book Newark Airport car service (EWR) with flight tracking, meet and greet, and confirmed rates from New Jersey, Manhattan, and Brooklyn.',
-            'keywords' => 'Newark Airport car service, EWR car service, professional chauffeur EWR, private car service to EWR, airport transportation New Jersey',
+            'name' => 'Booking Tips for Newark Airport (EWR) Transfers',
+            'description' => 'Traveler tips for EWR transfers from NJ and NYC. For terminals, wait time, and booking, use our primary Newark Airport car service guide, then reserve online.',
+            'keywords' => 'Newark Airport transfer tips, EWR booking guide, car service to Newark Airport, Newark Liberty transportation',
             'crumbs' => [
                 ['label' => 'Blog', 'url' => '/blog'],
-                ['label' => 'Newark EWR Guide'],
+                ['label' => 'Newark EWR Tips'],
             ],
         ],
         'blog.black-car-service-nyc-vs-uber-taxi' => [
@@ -567,12 +567,12 @@ return [
         ],
         'blog.hire-executive-chauffeur-nj-rates-vehicles-booking' => [
             'type' => 'Article',
-            'name' => 'Hire Executive Chauffeur Service in New Jersey',
-            'description' => 'Hire an executive chauffeur in New Jersey for airports, hotels, and business days. Vehicle options, confirmed rates, and booking tips from Alar in Edison.',
-            'keywords' => 'hire executive chauffeur NJ, executive chauffeur service NJ, premium chauffeur services, chauffeur service New Jersey, hotel transfers NJ',
+            'name' => 'Executive Chauffeur Tips NJ: Rates & Vehicles Guide',
+            'description' => 'Support tips on rates and vehicles for NJ executive chauffeurs. For booking, use our primary chauffeur service NJ page, then reserve online.',
+            'keywords' => 'executive chauffeur tips NJ, NJ chauffeur rates guide, vehicle options chauffeur NJ, hotel transfers NJ tips',
             'crumbs' => [
                 ['label' => 'Blog', 'url' => '/blog'],
-                ['label' => 'Hire Executive Chauffeur NJ'],
+                ['label' => 'Executive Chauffeur Tips NJ'],
             ],
         ],
     ],

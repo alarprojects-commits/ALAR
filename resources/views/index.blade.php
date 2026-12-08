@@ -269,21 +269,21 @@
                 <p>Start with the trip type clients book most, then reserve a confirmed-rate chauffeur.</p>
                 <ul class="ve-hero-plan-list">
                     <li>
-                        <a href="{{ route('services.chauffeured-service') }}">
-                            <span class="ve-hero-plan-icon"><i class="fa fa-diamond"></i></span>
+                        <a href="{{ route('airports.ewr') }}">
+                            <span class="ve-hero-plan-icon"><i class="fa fa-plane"></i></span>
                             <span class="ve-hero-plan-text">
-                                <strong>Executive Chauffeur</strong>
-                                <small>Private black car with a dedicated driver</small>
+                                <strong>Newark Airport car service</strong>
+                                <small>EWR terminals, flight tracking, Edison desk</small>
                             </span>
                             <i class="fa fa-angle-right"></i>
                         </a>
                     </li>
                     <li>
-                        <a href="{{ route('services.corporate-transportation') }}">
-                            <span class="ve-hero-plan-icon"><i class="fa fa-briefcase"></i></span>
+                        <a href="{{ route('airports.jfk') }}">
+                            <span class="ve-hero-plan-icon"><i class="fa fa-plane"></i></span>
                             <span class="ve-hero-plan-text">
-                                <strong>Corporate Transportation NJ</strong>
-                                <small>Executives, roadshows, Newark &amp; Tri-State</small>
+                                <strong>JFK chauffeur from New Jersey</strong>
+                                <small>NJ &amp; Fairfield County to JFK terminals</small>
                             </span>
                             <i class="fa fa-angle-right"></i>
                         </a>
@@ -299,21 +299,31 @@
                         </a>
                     </li>
                     <li>
-                        <a href="{{ route('our-fleet') }}">
-                            <span class="ve-hero-plan-icon"><i class="fa fa-car"></i></span>
+                        <a href="{{ route('services.group-transportation') }}">
+                            <span class="ve-hero-plan-icon"><i class="fa fa-road"></i></span>
                             <span class="ve-hero-plan-text">
-                                <strong>Luxury Fleet</strong>
-                                <small>Sedans, SUVs, Sprinters, and coaches</small>
+                                <strong>Group Sprinter transportation in NJ</strong>
+                                <small>Sprinters, shuttles, airport groups</small>
                             </span>
                             <i class="fa fa-angle-right"></i>
                         </a>
                     </li>
                     <li>
-                        <a href="{{ route('services.hourly-limo') }}">
-                            <span class="ve-hero-plan-icon"><i class="fa fa-clock-o"></i></span>
+                        <a href="{{ route('service-area.new-jersey') }}">
+                            <span class="ve-hero-plan-icon"><i class="fa fa-map-marker"></i></span>
                             <span class="ve-hero-plan-text">
-                                <strong>Hourly Chauffeur</strong>
-                                <small>Flexible multi-stop private days</small>
+                                <strong>New Jersey chauffeur &amp; black car</strong>
+                                <small>Statewide corridors from Edison HQ</small>
+                            </span>
+                            <i class="fa fa-angle-right"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="{{ route('services.corporate-transportation') }}">
+                            <span class="ve-hero-plan-icon"><i class="fa fa-briefcase"></i></span>
+                            <span class="ve-hero-plan-text">
+                                <strong>Corporate Transportation NJ</strong>
+                                <small>Executives, roadshows, Newark &amp; Tri-State</small>
                             </span>
                             <i class="fa fa-angle-right"></i>
                         </a>
@@ -324,16 +334,6 @@
                             <span class="ve-hero-plan-text">
                                 <strong>Wedding Limo</strong>
                                 <small>Ceremony timing and photo stops</small>
-                            </span>
-                            <i class="fa fa-angle-right"></i>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="{{ route('services.group-transportation') }}">
-                            <span class="ve-hero-plan-icon"><i class="fa fa-road"></i></span>
-                            <span class="ve-hero-plan-text">
-                                <strong>Group Transportation NJ</strong>
-                                <small>Sprinters, shuttles, airport groups</small>
                             </span>
                             <i class="fa fa-angle-right"></i>
                         </a>
@@ -410,9 +410,13 @@
         <div class="ve-section-header text-center">
             <span class="ve-section-tag">Tri-State Coverage</span>
             <h2>Major Airports <span>We Serve</span></h2>
-            <p>Airport chauffeur service NJ and Tri-State guides for JFK, LaGuardia, Newark, Westchester, Teterboro, Philadelphia, Bradley, and West Coast hubs.
-                <a href="{{ route('services.airport-transportation') }}" style="color: var(--ve-gold);"><b>Airport transfers</b></a>
-                · <a href="{{ route('airports.index') }}" style="color: var(--ve-gold);"><b>Browse all airport guides</b></a>
+            <p>Start with Tri-State primaries:
+                <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>Newark Airport car service</b></a>,
+                <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK chauffeur from New Jersey</b></a>,
+                and <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LGA airport car service</b></a>
+                — then open the
+                <a href="{{ route('services.airport-transportation') }}" style="color: var(--ve-gold);"><b>airport chauffeur service NJ</b></a>
+                hub or <a href="{{ route('airports.index') }}" style="color: var(--ve-gold);"><b>all airport guides</b></a>.
             </p>
         </div>
 
@@ -421,7 +425,7 @@
                 <div class="ve-airport-card-text">
                     <h3 style="font-size: 1.15rem;"><a href="{{ route('airports.jfk') }}" style="color: inherit;">JFK Airport Car Service</a></h3>
                     <p>Terminal pickups and Tri-State chauffeur transfers from John F. Kennedy International.</p>
-                    <p><a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>Open JFK guide</b></a></p>
+                    <p><a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK chauffeur from New Jersey</b></a></p>
                 </div>
             </div>
             <div class="col-lg-3 col-md-6 mb-30 wow fadeInUp" data-wow-delay="200ms">
@@ -433,7 +437,7 @@
                 <div class="ve-airport-card-text">
                     <h3 style="font-size: 1.15rem;"><a href="{{ route('airports.lga') }}" style="color: inherit;">LaGuardia (LGA) Car Service</a></h3>
                     <p>Flight-tracked LGA transfers across New York, New Jersey, Connecticut, and Pennsylvania.</p>
-                    <p><a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>Open LGA guide</b></a></p>
+                    <p><a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LGA airport car service from NJ</b></a></p>
                 </div>
             </div>
             <div class="col-lg-3 col-md-6 mb-30 wow fadeInUp" data-wow-delay="400ms">
@@ -451,7 +455,7 @@
                 <div class="ve-airport-card-text">
                     <h3 style="font-size: 1.15rem;"><a href="{{ route('airports.ewr') }}" style="color: inherit;">Newark Airport Car Service (EWR)</a></h3>
                     <p>Edison-based dispatch for Newark Liberty with meet points and flight tracking.</p>
-                    <p><a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>Newark airport car service guide</b></a></p>
+                    <p><a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>Newark Airport car service</b></a></p>
                 </div>
             </div>
             <div class="col-lg-3 col-md-6 mb-30 wow fadeInUp" data-wow-delay="300ms">

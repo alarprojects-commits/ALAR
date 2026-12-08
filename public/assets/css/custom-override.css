@@ -152,6 +152,17 @@ h6 {
     color: #fff;
     background: rgba(212, 160, 23, 0.12);
 }
+.ve-dropdown .ve-nav-label,
+.ve-mobile-dropdown .ve-nav-label {
+    display: block;
+    padding: 8px 20px 4px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.35);
+    pointer-events: none;
+}
 
 /* CTA button */
 .ve-nav-cta {

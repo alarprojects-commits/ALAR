@@ -35,6 +35,7 @@
                             <li><a href="{{ route('service-area.connecticut') }}">Connecticut</a></li>
                             <li><a href="{{ route('service-area.pennsylvania') }}">Pennsylvania</a></li>
                             <li><a href="{{ route('service-area.massachusetts') }}">Massachusetts</a></li>
+                            <li><span class="ve-nav-label">West Coast</span></li>
                             <li><a href="{{ route('service-area.california') }}">California</a></li>
                             <li><a href="{{ route('service-area.nevada') }}">Nevada</a></li>
                             <li><a href="{{ route('service-area.washington') }}">Washington</a></li>
@@ -43,15 +44,17 @@
                     <li class="has-drop {{ request()->routeIs('airports.*') ? 'active' : '' }}">
                         <a href="{{ route('airports.index') }}">Airports <i class="fa fa-angle-down"></i></a>
                         <ul class="ve-dropdown">
+                            <li><a href="{{ route('services.airport-transportation') }}">Airport Chauffeur Hub (NJ)</a></li>
                             <li><a href="{{ route('airports.index') }}">All Airports</a></li>
+                            <li><a href="{{ route('airports.ewr') }}">Newark (EWR)</a></li>
                             <li><a href="{{ route('airports.jfk') }}">JFK</a></li>
                             <li><a href="{{ route('airports.lga') }}">LaGuardia (LGA)</a></li>
-                            <li><a href="{{ route('airports.ewr') }}">Newark (EWR)</a></li>
                             <li><a href="{{ route('airports.hpn') }}">Westchester (HPN)</a></li>
                             <li><a href="{{ route('airports.teb') }}">Teterboro (TEB)</a></li>
                             <li><a href="{{ route('airports.phl') }}">Philadelphia (PHL)</a></li>
                             <li><a href="{{ route('airports.bdl') }}">Bradley (BDL)</a></li>
                             <li><a href="{{ route('airports.bos') }}">Boston (BOS)</a></li>
+                            <li><span class="ve-nav-label">West Coast</span></li>
                             <li><a href="{{ route('airports.lax') }}">Los Angeles (LAX)</a></li>
                             <li><a href="{{ route('airports.las') }}">Las Vegas (LAS)</a></li>
                             <li><a href="{{ route('airports.sea') }}">Seattle (SEA)</a></li>
@@ -100,6 +103,7 @@
                         <li><a href="{{ route('service-area.connecticut') }}">Connecticut</a></li>
                         <li><a href="{{ route('service-area.pennsylvania') }}">Pennsylvania</a></li>
                         <li><a href="{{ route('service-area.massachusetts') }}">Massachusetts</a></li>
+                        <li><span class="ve-nav-label">West Coast</span></li>
                         <li><a href="{{ route('service-area.california') }}">California</a></li>
                         <li><a href="{{ route('service-area.nevada') }}">Nevada</a></li>
                         <li><a href="{{ route('service-area.washington') }}">Washington</a></li>
@@ -111,15 +115,17 @@
                         <i class="fa fa-angle-down"></i>
                     </button>
                     <ul class="ve-mobile-dropdown">
+                        <li><a href="{{ route('services.airport-transportation') }}">Airport Chauffeur Hub (NJ)</a></li>
                         <li><a href="{{ route('airports.index') }}">All Airports</a></li>
+                        <li><a href="{{ route('airports.ewr') }}">Newark (EWR)</a></li>
                         <li><a href="{{ route('airports.jfk') }}">JFK</a></li>
                         <li><a href="{{ route('airports.lga') }}">LaGuardia (LGA)</a></li>
-                        <li><a href="{{ route('airports.ewr') }}">Newark (EWR)</a></li>
                         <li><a href="{{ route('airports.hpn') }}">Westchester (HPN)</a></li>
                         <li><a href="{{ route('airports.teb') }}">Teterboro (TEB)</a></li>
                         <li><a href="{{ route('airports.phl') }}">Philadelphia (PHL)</a></li>
                         <li><a href="{{ route('airports.bdl') }}">Bradley (BDL)</a></li>
                         <li><a href="{{ route('airports.bos') }}">Boston (BOS)</a></li>
+                        <li><span class="ve-nav-label">West Coast</span></li>
                         <li><a href="{{ route('airports.lax') }}">Los Angeles (LAX)</a></li>
                         <li><a href="{{ route('airports.las') }}">Las Vegas (LAS)</a></li>
                         <li><a href="{{ route('airports.sea') }}">Seattle (SEA)</a></li>
