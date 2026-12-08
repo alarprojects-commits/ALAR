@@ -635,7 +635,7 @@ Support: Edison NJ → EWR, flight tracking, meet and greet, confirmed rate
 ### Day 12 log
 | Done? | Pages updated count | Notes |
 |-------|---------------------|-------|
-| Yes | 8 primaries (Blade + seo.php) | Titles 50–60 / descs 140–160; unique ALAR CTR angles; local view-source verified; push + GSC inspect after deploy |
+| Yes | 8 primaries (Blade + seo.php) | Titles 50–60 / descs 140–160; unique ALAR CTR; local view-source OK; pushed `609100b`. GSC request indexing OK: `/`, EWR, JFK, NJ, airport hub, group. GSC error (retry later): LGA, chauffeured-service. Live host still serving prior metas (manual deploy lag). |
 
 ---
 
