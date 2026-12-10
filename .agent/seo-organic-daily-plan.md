@@ -706,21 +706,97 @@ Sitewide GSC 28d (2026-12-10): **10 clicks / 15.6K impr / 0.1% CTR / pos 71.1**.
 ## Day 15 — Blog plan from GSC + keyword bank
 
 ### Do
-- [ ] Open `/.agent/blog-keywords.md` + `/.agent/blog-keyword-usage.md`
-- [ ] Pick **3** blog topics (one cluster each), unused primaries preferred:
+- [x] Open `/.agent/blog-keywords.md` + `/.agent/blog-keyword-usage.md`
+- [x] Pick **3** blog topics (one cluster each), unused primaries preferred:
   1. EWR / Newark support (if gaps remain)
   2. JFK from NJ / Edison corridor
   3. Group transportation NJ **or** corporate Newark
-- [ ] For each: 1 primary + 3–4 secondary keywords from **same** cluster
-- [ ] Each blog must link to its **primary money URL** in the first third of the article
-- [ ] Write outline only today (H2s + FAQ + CTA)
+- [x] For each: 1 primary + 3–4 secondary keywords from **same** cluster
+- [x] Each blog must link to its **primary money URL** in the first third of the article
+- [x] Write outline only today (H2s + FAQ + CTA)
 
 ### Day 15 log
 | Blog topic | Primary URL it supports | Keywords |
 |------------|-------------------------|----------|
-| | | |
-| | | |
-| | | |
+| Jersey City to EWR timing & meet tips (support) | `/airports/ewr` | **P:** Jersey City to EWR car service · **S:** Edison to Newark Airport transfer, professional chauffeur EWR, private car service to EWR, EWR car service |
+| Edison to JFK leave-time & terminals (support) | `/airports/jfk` | **P:** Edison to JFK car service · **S:** JFK chauffeur service, car service JFK to NJ, JFK meet and greet car service, airport limo service JFK |
+| Corporate transportation Newark / Edison roadshows | `/services/corporate-transportation` | **P:** corporate transportation New Jersey · **S:** corporate transportation NJ, corporate car service NJ, professional executive transport NJ, business black car Tri-State |
+
+### Selection notes (unused vs ledger)
+- Avoided reused primaries: `Newark Airport car service`, `car service NJ to JFK`, `group transportation NJ`, `hire executive chauffeur NJ`
+- Blog 1 stays **support** so it does not re-compete with `/airports/ewr` (Day 14 cannibal note)
+- Blog 3 prefers **corporate** over another group post (group Sprinter blog already live)
+
+### Outline A — Jersey City to EWR car service (support)
+- **Planned slug:** `jersey-city-to-ewr-car-service-timing`
+- **Intent:** informational + commercial assist
+- **Money link (first third):** contextual anchor “Newark Airport car service” → `route('airports.ewr')`
+- **Sibling links:** NJ service area, LGA/JFK for airport choice, Book Online
+- **H1:** Jersey City to EWR Car Service: Leave Times, Terminals & Meet Tips
+- **H2s:**
+  1. Why Jersey City travelers often pick Newark Liberty
+  2. Realistic leave buffers (Holland / Lincoln / Turnpike days)
+  3. Terminal A, B, C meet notes for arrivals vs departures
+  4. Edison desk staging for Jersey City and Hudson pickups
+  5. When a private car service to EWR beats rideshare surge
+  6. How to book a professional chauffeur EWR transfer
+  7. FAQ
+  8. Next step: reserve on the primary EWR guide
+- **FAQ (draft):**
+  - How early should I leave Jersey City for an EWR departure?
+  - Do you track flights into Newark Liberty?
+  - Can you meet inside the terminal with a sign?
+  - Do you also cover Edison to Newark Airport transfer the same day?
+- **CTA:** Book Online + Free Quote + link back to `/airports/ewr`
+
+### Outline B — Edison to JFK car service (support)
+- **Planned slug:** `edison-to-jfk-car-service-leave-time`
+- **Intent:** informational + commercial assist (companion to existing NJ→JFK leave-time post; focus Edison / Middlesex terminals & return legs)
+- **Money link (first third):** “JFK chauffeur from New Jersey” / “JFK airport car service” → `route('airports.jfk')`
+- **Sibling links:** NJ→JFK timing blog (support), EWR for alternate hub, Book Online
+- **H1:** Edison to JFK Car Service: Parkway Buffers, Terminals & Return Trips
+- **H2s:**
+  1. Edison and Middlesex corridors to John F. Kennedy
+  2. Leave-time ranges for Terminals 1, 4, 5, 7, and 8
+  3. GSP vs Turnpike choices when traffic spikes
+  4. JFK meet and greet car service for international arrivals
+  5. Car service JFK to NJ: return evening and red-eye drops
+  6. What to send the Edison desk for a confirmed rate
+  7. FAQ
+  8. Reserve on the primary JFK page
+- **FAQ (draft):**
+  - How early should I leave Edison for a domestic JFK departure?
+  - Do you wait if my inbound flight is delayed?
+  - Can one chauffeur handle JFK arrival then a Midtown stop?
+  - Is airport limo service JFK the same as a reserved black car?
+- **CTA:** Book Online + Free Quote + `/airports/jfk`
+
+### Outline C — Corporate transportation New Jersey (money support)
+- **Planned slug:** `corporate-transportation-newark-nj-roadshows`
+- **Intent:** commercial
+- **Money link (first third):** “corporate transportation New Jersey” → `route('services.corporate-transportation')`
+- **Sibling links:** EWR primary, chauffeur service NJ, Book Online
+- **H1:** Corporate Transportation New Jersey: Newark Roadshows, Airports & Multi-Stop Days
+- **H2s:**
+  1. What corporate transportation NJ includes from the Edison desk
+  2. Newark and Edison roadshow day patterns that work
+  3. Airport blocks: EWR first, then JFK or LGA when needed
+  4. Corporate car service NJ vs booking rideshare for executives
+  5. Professional executive transport NJ: vehicles and passenger counts
+  6. How billing, flight tracking, and wait time are confirmed
+  7. FAQ
+  8. Request a corporate quote
+- **FAQ (draft):**
+  - Can you keep one chauffeur for a full Newark roadshow day?
+  - Do you invoice corporate accounts?
+  - How do you handle same-day EWR changes?
+  - What is business black car Tri-State coverage from Edison?
+- **CTA:** Corporate quote / Book Online + `/services/corporate-transportation`
+
+### Publish order (Days 16–18)
+1. Day 16 → Outline A (EWR support)
+2. Day 17 → Outline B (JFK / Edison)
+3. Day 18 → Outline C (corporate NJ)
 
 ---
 

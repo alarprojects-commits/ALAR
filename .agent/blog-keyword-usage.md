@@ -82,3 +82,29 @@
 - Secondary keywords: executive chauffeur service NJ, premium chauffeur services, chauffeur service New Jersey, hotel transfers NJ
 - Search intent: commercial
 - Notes: Rates, vehicle sizing, and booking windows for reserved executive chauffeur service.
+
+## Planned (Day 15 outlines — publish Days 16–18)
+
+- Date: 2026-12-10 (planned)
+- Blog slug: jersey-city-to-ewr-car-service-timing
+- Cluster: Newark Airport / EWR transfers
+- Primary keyword: Jersey City to EWR car service
+- Secondary keywords: Edison to Newark Airport transfer, professional chauffeur EWR, private car service to EWR, EWR car service
+- Search intent: informational support
+- Notes: Day 16 publish. Support for `/airports/ewr`; avoid competing with Newark Airport car service primary.
+
+- Date: 2026-12-10 (planned)
+- Blog slug: edison-to-jfk-car-service-leave-time
+- Cluster: JFK and Manhattan airport transfers
+- Primary keyword: Edison to JFK car service
+- Secondary keywords: JFK chauffeur service, car service JFK to NJ, JFK meet and greet car service, airport limo service JFK
+- Search intent: informational support
+- Notes: Day 17 publish. Companion to car-service-nj-to-jfk; money URL `/airports/jfk`.
+
+- Date: 2026-12-10 (planned)
+- Blog slug: corporate-transportation-newark-nj-roadshows
+- Cluster: Corporate and hourly chauffeur
+- Primary keyword: corporate transportation New Jersey
+- Secondary keywords: corporate transportation NJ, corporate car service NJ, professional executive transport NJ, business black car Tri-State
+- Search intent: commercial
+- Notes: Day 18 publish. Support for `/services/corporate-transportation`.
