@@ -671,27 +671,29 @@ Support: Edison NJ → EWR, flight tracking, meet and greet, confirmed rate
 ## Day 14 — Phase 1 QA + GSC biweekly review #1
 
 ### Do
-- [ ] Mobile check all rewritten pages
-- [ ] One H1 each; heading order sane
-- [ ] Forms / Book Online still work
-- [ ] Follow `/.agent/gsc-cluster-tracking.md` biweekly checklist
-- [ ] Fill cluster log:
+- [x] Mobile check all rewritten pages
+- [x] One H1 each; heading order sane
+- [x] Forms / Book Online still work
+- [x] Follow `/.agent/gsc-cluster-tracking.md` biweekly checklist
+- [x] Fill cluster log:
 
 | Date | Cluster | Avg pos (sample) | Clicks | Notes |
 |------|---------|------------------|--------|-------|
-| | EWR | | | |
-| | JFK | | | |
-| | LGA | | | |
-| | NJ chauffeur | | | |
-| | Group NJ | | | |
-| | Airport svc | | | |
+| 2026-12-10 | EWR | 69.9 | 1 | 675 impr; Newark blog still 645@59.7 (cannibal) |
+| 2026-12-10 | JFK | 76.9 | 0 | 541 impr; still deep page 8-ish |
+| 2026-12-10 | LGA | 73.6 | 0 | 569 impr |
+| 2026-12-10 | NJ chauffeur | 69.8 / chauffeured 71.0 | 0 / 0 | NJ 277 impr; chauffeur page 131 impr |
+| 2026-12-10 | Group NJ | 53.8 | 0 | 53 impr; closest to page-2 among Tri-State services |
+| 2026-12-10 | Airport svc | 66.3 | 0 | 80 impr; hub not stealing airport-name clicks yet |
 
-- [ ] GA4: Organic Search sessions last 7 days vs previous 7
+Sitewide GSC 28d (2026-12-10): **10 clicks / 15.6K impr / 0.1% CTR / pos 71.1**. LAX still 7,895@81.0 drag.
+
+- [x] GA4: Organic Search sessions last 7 days vs previous 7
 
 ### Day 14 log
 | Done? | Biggest win | Biggest gap |
 |-------|-------------|-------------|
-| | | |
+| Yes | QA clean: 1 H1 on all Phase-1 money pages; mobile hero/CTAs OK on EWR + Book Online; booking iframe loads (`book.mylimobiz`); Free Quote/Contact forms present. GA4 Organic Search last7d **1** session vs previous7d **0**. | Ranking still deep (EWR~70, JFK~77); Newark blog still outranks EWR primary; LAX impression waste; Group ≤20 / EWR≤20 / JFK≤25 biweekly targets not met yet. |
 
 ---
 

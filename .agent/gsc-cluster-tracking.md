@@ -44,4 +44,12 @@ For each money query, confirm one dominant URL. If two URLs share impressions, s
 
 | Date | Cluster | Avg pos (sample) | Clicks | Notes |
 |------|---------|------------------|--------|-------|
-| | | | | |
+| 2026-12-10 | EWR | 69.9 | 1 | Primary 675 impr; blog `/blog/newark-airport-car-service-ewr` 645@59.7 still better avg pos |
+| 2026-12-10 | JFK | 76.9 | 0 | 541 impr; ≤25 target not met |
+| 2026-12-10 | LGA | 73.6 | 0 | 569 impr |
+| 2026-12-10 | NJ chauffeur | NJ 69.8 / chauffeured 71.0 | 0 / 0 | NJ 277 impr; `/services/chauffeured-service` 131 impr |
+| 2026-12-10 | Group NJ | 53.8 | 0 | 53 impr; best Tri-State service avg pos but clicks=0 / ≤20 miss |
+| 2026-12-10 | Airport svc | 66.3 | 0 | Hub 80 impr |
+| 2026-12-10 | LAX (watch) | 81.0 | 0 | 7,895 impr — still Phase-3 waste, not Tri-State focus |
+
+**Biweekly checklist (2026-12-10):** Group NJ ≤20 ❌ · Chauffeur top-10/CTR ❌ · EWR ≤20 ❌ · JFK ≤25 ❌ · LAX 80s→40s ❌ (still ~81)
