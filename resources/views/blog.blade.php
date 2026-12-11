@@ -137,7 +137,25 @@
             </div>
 
             <div class="row">
-                <!-- Featured: Newark EWR support → primary money URL -->
+                <!-- Featured: Jersey City to EWR timing → primary money URL -->
+                <div class="col-12 col-md-6 col-lg-4 mb-4 wow fadeInUp" data-wow-delay="25ms">
+                    <div class="ve-insight-card">
+                        <div class="ve-insight-img bg-img"
+                            style="background-image:url({{ asset('assets/img/blogs/jersey-city-to-ewr-car-service-timing.webp') }});"
+                            role="img"
+                            aria-label="Jersey City to EWR car service timing tips">
+                        </div>
+                        <div class="ve-insight-body">
+                            <h5>Jersey City to EWR Timing Tips</h5>
+                            <p>Leave buffers and terminal meet notes for Hudson pickups. Book via the primary
+                                <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>Newark Airport car service</b></a> page.</p>
+                            @include('components.cta-buttons', ['variant' => 'compact'])
+                            <p class="mt-3 mb-0"><a href="{{ route('blog.jersey-city-to-ewr-car-service-timing') }}" style="color: var(--ve-gold);"><b>Read timing tips</b></a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Newark EWR support → primary money URL -->
                 <div class="col-12 col-md-6 col-lg-4 mb-4 wow fadeInUp" data-wow-delay="50ms">
                     <div class="ve-insight-card">
                         <div class="ve-insight-img bg-img"

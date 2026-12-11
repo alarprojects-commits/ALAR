@@ -225,6 +225,10 @@ Route::get('/blog/hire-executive-chauffeur-nj-rates-vehicles-booking', function 
     return view('blogs.hire-executive-chauffeur-nj-rates-vehicles-booking');
 })->name('blog.hire-executive-chauffeur-nj-rates-vehicles-booking');
 
+Route::get('/blog/jersey-city-to-ewr-car-service-timing', function () {
+    return view('blogs.jersey-city-to-ewr-car-service-timing');
+})->name('blog.jersey-city-to-ewr-car-service-timing');
+
 // Legacy WordPress / old slug 301s (Day 4 SEO) → current primary URLs only.
 $legacyRedirects = [
     '/newark-airport' => '/airports/ewr',

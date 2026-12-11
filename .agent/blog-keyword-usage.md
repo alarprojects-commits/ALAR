@@ -83,15 +83,15 @@
 - Search intent: commercial
 - Notes: Rates, vehicle sizing, and booking windows for reserved executive chauffeur service.
 
-## Planned (Day 15 outlines — publish Days 16–18)
-
-- Date: 2026-12-10 (planned)
+- Date: 2026-12-11
 - Blog slug: jersey-city-to-ewr-car-service-timing
 - Cluster: Newark Airport / EWR transfers
 - Primary keyword: Jersey City to EWR car service
 - Secondary keywords: Edison to Newark Airport transfer, professional chauffeur EWR, private car service to EWR, EWR car service
 - Search intent: informational support
-- Notes: Day 16 publish. Support for `/airports/ewr`; avoid competing with Newark Airport car service primary.
+- Notes: Day 16 publish. Support for `/airports/ewr`; money link early; bidirectional link from newark-airport-car-service-ewr.
+
+## Planned (Day 15 outlines — remaining Days 17–18)
 
 - Date: 2026-12-10 (planned)
 - Blog slug: edison-to-jfk-car-service-leave-time

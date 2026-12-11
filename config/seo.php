@@ -575,5 +575,15 @@ return [
                 ['label' => 'Executive Chauffeur Tips NJ'],
             ],
         ],
+        'blog.jersey-city-to-ewr-car-service-timing' => [
+            'type' => 'Article',
+            'name' => 'Jersey City to EWR Car Service Timing Tips',
+            'description' => 'Leave buffers, Terminal A B C meet tips, and Hudson pickups for Jersey City to EWR car service. Book via Alar’s primary Newark Airport guide.',
+            'keywords' => 'Jersey City to EWR car service, Edison to Newark Airport transfer, professional chauffeur EWR, private car service to EWR, EWR car service',
+            'crumbs' => [
+                ['label' => 'Blog', 'url' => '/blog'],
+                ['label' => 'Jersey City to EWR Timing'],
+            ],
+        ],
     ],
 ];

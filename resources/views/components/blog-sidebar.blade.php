@@ -4,6 +4,11 @@
     <div class="ve-sidebar-widget">
         <h4 class="ve-widget-title">Recent Blogs</h4>
         <ul class="ve-service-list">
+            <li class="{{ Request::is('blog/jersey-city-to-ewr-car-service-timing') ? 'active' : '' }}">
+                <a href="{{ route('blog.jersey-city-to-ewr-car-service-timing') }}">
+                    Jersey City to EWR Timing
+                </a>
+            </li>
             <li class="{{ Request::is('blog/group-transportation-nj-sprinters-companies-families') ? 'active' : '' }}">
                 <a href="{{ route('blog.group-transportation-nj-sprinters-companies-families') }}">
                     Group Transportation NJ Sprinters

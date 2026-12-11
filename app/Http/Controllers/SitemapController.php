@@ -59,6 +59,7 @@ class SitemapController extends Controller
                 'blogs.group-transportation-nj-sprinters-companies-families',
                 'blogs.car-service-nj-to-jfk-edison-jersey-city-hoboken',
                 'blogs.hire-executive-chauffeur-nj-rates-vehicles-booking',
+                'blogs.jersey-city-to-ewr-car-service-timing',
             ])],
         ];
 
@@ -153,6 +154,7 @@ class SitemapController extends Controller
             $this->page('blog.group-transportation-nj-sprinters-companies-families', 'blogs.group-transportation-nj-sprinters-companies-families', 'monthly', '0.7'),
             $this->page('blog.car-service-nj-to-jfk-edison-jersey-city-hoboken', 'blogs.car-service-nj-to-jfk-edison-jersey-city-hoboken', 'monthly', '0.7'),
             $this->page('blog.hire-executive-chauffeur-nj-rates-vehicles-booking', 'blogs.hire-executive-chauffeur-nj-rates-vehicles-booking', 'monthly', '0.7'),
+            $this->page('blog.jersey-city-to-ewr-car-service-timing', 'blogs.jersey-city-to-ewr-car-service-timing', 'monthly', '0.7'),
         ]);
     }
 

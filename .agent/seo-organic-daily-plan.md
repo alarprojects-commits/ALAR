@@ -803,18 +803,18 @@ Sitewide GSC 28d (2026-12-10): **10 clicks / 15.6K impr / 0.1% CTR / pos 71.1**.
 ## Day 16 — Publish blog #1 + update usage ledger
 
 ### Do
-- [ ] Write + publish blog #1
-- [ ] Meta title/description
-- [ ] Image alts
-- [ ] Internal links to primary + 2 siblings
-- [ ] Append usage to `/.agent/blog-keyword-usage.md`
-- [ ] Add to blog sitemap / confirm auto-inclusion
+- [x] Write + publish blog #1
+- [x] Meta title/description
+- [x] Image alts
+- [x] Internal links to primary + 2 siblings
+- [x] Append usage to `/.agent/blog-keyword-usage.md`
+- [x] Add to blog sitemap / confirm auto-inclusion
 - [ ] Request indexing
 
 ### Day 16 log
 | Done? | URL | Notes |
 |-------|-----|-------|
-| | | |
+| Yes | `/blog/jersey-city-to-ewr-car-service-timing` | Outline A. Primary: Jersey City to EWR car service. Money URL `/airports/ewr`. Wired route, `config/seo.php`, blog index, sidebar, sitemap. Bidirectional link from newark EWR tips. Indexing: request in GSC after live host deploy. |
 
 ---
 
