@@ -827,7 +827,7 @@ Sitewide GSC 28d (2026-12-10): **10 clicks / 15.6K impr / 0.1% CTR / pos 71.1**.
 ### Day 17 log
 | Done? | URL | Notes |
 |-------|-----|-------|
-| Yes | `/blog/edison-to-jfk-car-service-leave-time` | Outline B. Primary: Edison to JFK car service. Money URL `/airports/jfk` (JFK cluster; Day 16 was EWR). Wired route, `config/seo.php`, blog index, sidebar, sitemap, ledger. Bidirectional link from NJ→JFK tips. Indexing: request in GSC after live deploy. |
+| Yes | `/blog/edison-to-jfk-car-service-leave-time` | Outline B. Primary: Edison to JFK car service. Money URL `/airports/jfk` (JFK cluster; Day 16 was EWR). Wired route, `config/seo.php`, blog index, sidebar, sitemap, ledger. Bidirectional link from NJ→JFK tips. Live confirmed 2026-12-14. GSC: **Indexing requested**. |
 
 ---
 
@@ -840,13 +840,13 @@ Sitewide GSC 28d (2026-12-10): **10 clicks / 15.6K impr / 0.1% CTR / pos 71.1**.
 - [x] Internal links to primary + siblings
 - [x] Append usage to `/.agent/blog-keyword-usage.md`
 - [x] Add to blog sitemap
-- [ ] Request indexing (after live deploy)
+- [x] Request indexing (after live deploy)
 - [ ] CT corridors + cruise port (originally listed here) → defer to next open day / Day 19+ if needed
 
 ### Day 18 log
 | Done? | URL | Notes |
 |-------|-----|-------|
-| Yes | `/blog/corporate-transportation-newark-nj-roadshows` | Outline C per Day 15 publish order. Primary: corporate transportation New Jersey. Money URL `/services/corporate-transportation`. Wired route, SEO, index, sidebar, sitemap, ledger. Bidirectional link from executive chauffeur tips. CT/cruise work deferred. |
+| Yes | `/blog/corporate-transportation-newark-nj-roadshows` | Outline C per Day 15 publish order. Primary: corporate transportation New Jersey. Money URL `/services/corporate-transportation`. Live confirmed 2026-12-14. GSC: **Indexing requested**. CT/cruise work deferred. |
 
 ---
 
