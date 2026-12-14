@@ -137,7 +137,25 @@
             </div>
 
             <div class="row">
-                <!-- Featured: Edison to JFK timing → primary money URL -->
+                <!-- Featured: Corporate NJ roadshows → primary money URL -->
+                <div class="col-12 col-md-6 col-lg-4 mb-4 wow fadeInUp" data-wow-delay="10ms">
+                    <div class="ve-insight-card">
+                        <div class="ve-insight-img bg-img"
+                            style="background-image:url({{ asset('assets/img/blogs/corporate-transportation-newark-nj-roadshows.jpg') }});"
+                            role="img"
+                            aria-label="Corporate transportation New Jersey Newark roadshow tips">
+                        </div>
+                        <div class="ve-insight-body">
+                            <h5>Corporate NJ Roadshow Tips</h5>
+                            <p>Newark loops, airport blocks, multi-stop days. Book via the primary
+                                <a href="{{ route('services.corporate-transportation') }}" style="color: var(--ve-gold);"><b>corporate transportation New Jersey</b></a> page.</p>
+                            @include('components.cta-buttons', ['variant' => 'compact'])
+                            <p class="mt-3 mb-0"><a href="{{ route('blog.corporate-transportation-newark-nj-roadshows') }}" style="color: var(--ve-gold);"><b>Read roadshow tips</b></a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Edison to JFK timing → primary money URL -->
                 <div class="col-12 col-md-6 col-lg-4 mb-4 wow fadeInUp" data-wow-delay="15ms">
                     <div class="ve-insight-card">
                         <div class="ve-insight-img bg-img"

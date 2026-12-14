@@ -99,12 +99,10 @@
 - Search intent: informational support
 - Notes: Day 17 publish. Support for `/airports/jfk`; companion to car-service-nj-to-jfk; bidirectional link added.
 
-## Planned (Day 15 outlines — remaining)
-
-- Date: 2026-12-10 (planned)
+- Date: 2026-12-14
 - Blog slug: corporate-transportation-newark-nj-roadshows
 - Cluster: Corporate and hourly chauffeur
 - Primary keyword: corporate transportation New Jersey
 - Secondary keywords: corporate transportation NJ, corporate car service NJ, professional executive transport NJ, business black car Tri-State
 - Search intent: commercial
-- Notes: Day 15 Outline C. Publish when scheduled (plan Day 18 section currently lists CT corridors; keep this outline ready).
+- Notes: Day 18 publish (Day 15 Outline C). Support for `/services/corporate-transportation`; bidirectional link from hire-executive blog.

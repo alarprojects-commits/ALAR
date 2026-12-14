@@ -61,6 +61,7 @@ class SitemapController extends Controller
                 'blogs.hire-executive-chauffeur-nj-rates-vehicles-booking',
                 'blogs.jersey-city-to-ewr-car-service-timing',
                 'blogs.edison-to-jfk-car-service-leave-time',
+                'blogs.corporate-transportation-newark-nj-roadshows',
             ])],
         ];
 
@@ -157,6 +158,7 @@ class SitemapController extends Controller
             $this->page('blog.hire-executive-chauffeur-nj-rates-vehicles-booking', 'blogs.hire-executive-chauffeur-nj-rates-vehicles-booking', 'monthly', '0.7'),
             $this->page('blog.jersey-city-to-ewr-car-service-timing', 'blogs.jersey-city-to-ewr-car-service-timing', 'monthly', '0.7'),
             $this->page('blog.edison-to-jfk-car-service-leave-time', 'blogs.edison-to-jfk-car-service-leave-time', 'monthly', '0.7'),
+            $this->page('blog.corporate-transportation-newark-nj-roadshows', 'blogs.corporate-transportation-newark-nj-roadshows', 'monthly', '0.7'),
         ]);
     }
 

@@ -87,7 +87,7 @@
                                 <li><i class="fa fa-check"></i> Roadshow loops that mix New Jersey offices and Manhattan</li>
                             </ul>
                         </div>
-                        <p>If the day is mostly meetings and invoices, also compare <a href="{{ route('services.corporate-transportation') }}" style="color: var(--ve-gold);"><b>corporate transportation New Jersey</b></a>.</p>
+                        <p>If the day is mostly meetings and invoices, also compare <a href="{{ route('services.corporate-transportation') }}" style="color: var(--ve-gold);"><b>corporate transportation New Jersey</b></a> and our <a href="{{ route('blog.corporate-transportation-newark-nj-roadshows') }}" style="color: var(--ve-gold);"><b>Newark roadshow tips</b></a>.</p>
 
                         <h2>How Rates Are Built (Without the Surprise)</h2>
                         <p>We do not publish a fake “from” price that ignores tunnels. A confirmed rate reflects:</p>

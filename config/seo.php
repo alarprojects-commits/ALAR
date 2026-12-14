@@ -595,5 +595,15 @@ return [
                 ['label' => 'Edison to JFK Timing'],
             ],
         ],
+        'blog.corporate-transportation-newark-nj-roadshows' => [
+            'type' => 'Article',
+            'name' => 'Corporate Transportation NJ: Newark Roadshows',
+            'description' => 'Newark roadshows, airport blocks, and multi-stop days for corporate transportation New Jersey. Book via Alar’s Edison corporate guide.',
+            'keywords' => 'corporate transportation New Jersey, corporate transportation NJ, corporate car service NJ, professional executive transport NJ, business black car Tri-State',
+            'crumbs' => [
+                ['label' => 'Blog', 'url' => '/blog'],
+                ['label' => 'Corporate NJ Roadshows'],
+            ],
+        ],
     ],
 ];

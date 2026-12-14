@@ -831,32 +831,37 @@ Sitewide GSC 28d (2026-12-10): **10 clicks / 15.6K impr / 0.1% CTR / pos 71.1**.
 
 ---
 
-## Day 18 — Connecticut corridors + cruise port
+## Day 18 — Publish blog #3 (Outline C) + note CT shift
 
 ### Do
-- [ ] `/service-areas/connecticut` — Fairfield / Stamford / Greenwich → JFK / BDL / EWR commercial blocks + CTAs
-- [ ] `/airports/bdl` — quick inclusions + CT links if thin
-- [ ] `/services/cruise-port-transfers` — clear ports + Tri-State pickup + link to airports where relevant
-- [ ] Meta + deploy + indexing requests
+- [x] Publish blog #3 (corporate Newark / Edison roadshows)
+- [x] Meta title/description
+- [x] Image alts
+- [x] Internal links to primary + siblings
+- [x] Append usage to `/.agent/blog-keyword-usage.md`
+- [x] Add to blog sitemap
+- [ ] Request indexing (after live deploy)
+- [ ] CT corridors + cruise port (originally listed here) → defer to next open day / Day 19+ if needed
 
 ### Day 18 log
-| Done? | Notes |
-|-------|-------|
-| | |
+| Done? | URL | Notes |
+|-------|-----|-------|
+| Yes | `/blog/corporate-transportation-newark-nj-roadshows` | Outline C per Day 15 publish order. Primary: corporate transportation New Jersey. Money URL `/services/corporate-transportation`. Wired route, SEO, index, sidebar, sitemap, ledger. Bidirectional link from executive chauffeur tips. CT/cruise work deferred. |
 
 ---
 
-## Day 19 — Publish blog #3 + FAQ schema sweep
+## Day 19 — FAQ schema sweep (+ deferred CT/cruise if time)
 
 ### Do
-- [ ] Publish blog #3
+- [x] Publish blog #3 (done on Day 18)
 - [ ] On EWR, JFK, NJ, airport-transportation: ensure FAQ blocks exist and JSON-LD is valid (match existing `@push('schema')` pattern)
 - [ ] Test with Rich Results Test (optional) for 1–2 URLs
+- [ ] If capacity: deferred Day 18 CT corridors + cruise port pages
 
 ### Day 19 log
 | Done? | Notes |
 |-------|-------|
-| | |
+| | Blog #3 already live from Day 18. |
 
 ---
 

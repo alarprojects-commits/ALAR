@@ -233,6 +233,10 @@ Route::get('/blog/edison-to-jfk-car-service-leave-time', function () {
     return view('blogs.edison-to-jfk-car-service-leave-time');
 })->name('blog.edison-to-jfk-car-service-leave-time');
 
+Route::get('/blog/corporate-transportation-newark-nj-roadshows', function () {
+    return view('blogs.corporate-transportation-newark-nj-roadshows');
+})->name('blog.corporate-transportation-newark-nj-roadshows');
+
 // Legacy WordPress / old slug 301s (Day 4 SEO) → current primary URLs only.
 $legacyRedirects = [
     '/newark-airport' => '/airports/ewr',

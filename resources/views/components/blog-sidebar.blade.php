@@ -4,6 +4,11 @@
     <div class="ve-sidebar-widget">
         <h4 class="ve-widget-title">Recent Blogs</h4>
         <ul class="ve-service-list">
+            <li class="{{ Request::is('blog/corporate-transportation-newark-nj-roadshows') ? 'active' : '' }}">
+                <a href="{{ route('blog.corporate-transportation-newark-nj-roadshows') }}">
+                    Corporate NJ Roadshows
+                </a>
+            </li>
             <li class="{{ Request::is('blog/edison-to-jfk-car-service-leave-time') ? 'active' : '' }}">
                 <a href="{{ route('blog.edison-to-jfk-car-service-leave-time') }}">
                     Edison to JFK Timing
