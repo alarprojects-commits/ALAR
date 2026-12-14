@@ -585,5 +585,15 @@ return [
                 ['label' => 'Jersey City to EWR Timing'],
             ],
         ],
+        'blog.edison-to-jfk-car-service-leave-time' => [
+            'type' => 'Article',
+            'name' => 'Edison to JFK Car Service Leave-Time Tips',
+            'description' => 'Parkway buffers, terminal leave times, and JFK to NJ returns for Edison to JFK car service. Book via Alar’s primary JFK airport guide.',
+            'keywords' => 'Edison to JFK car service, JFK chauffeur service, car service JFK to NJ, JFK meet and greet car service, airport limo service JFK',
+            'crumbs' => [
+                ['label' => 'Blog', 'url' => '/blog'],
+                ['label' => 'Edison to JFK Timing'],
+            ],
+        ],
     ],
 ];

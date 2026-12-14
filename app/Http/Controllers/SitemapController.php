@@ -60,6 +60,7 @@ class SitemapController extends Controller
                 'blogs.car-service-nj-to-jfk-edison-jersey-city-hoboken',
                 'blogs.hire-executive-chauffeur-nj-rates-vehicles-booking',
                 'blogs.jersey-city-to-ewr-car-service-timing',
+                'blogs.edison-to-jfk-car-service-leave-time',
             ])],
         ];
 
@@ -155,6 +156,7 @@ class SitemapController extends Controller
             $this->page('blog.car-service-nj-to-jfk-edison-jersey-city-hoboken', 'blogs.car-service-nj-to-jfk-edison-jersey-city-hoboken', 'monthly', '0.7'),
             $this->page('blog.hire-executive-chauffeur-nj-rates-vehicles-booking', 'blogs.hire-executive-chauffeur-nj-rates-vehicles-booking', 'monthly', '0.7'),
             $this->page('blog.jersey-city-to-ewr-car-service-timing', 'blogs.jersey-city-to-ewr-car-service-timing', 'monthly', '0.7'),
+            $this->page('blog.edison-to-jfk-car-service-leave-time', 'blogs.edison-to-jfk-car-service-leave-time', 'monthly', '0.7'),
         ]);
     }
 

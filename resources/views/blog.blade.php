@@ -137,7 +137,25 @@
             </div>
 
             <div class="row">
-                <!-- Featured: Jersey City to EWR timing → primary money URL -->
+                <!-- Featured: Edison to JFK timing → primary money URL -->
+                <div class="col-12 col-md-6 col-lg-4 mb-4 wow fadeInUp" data-wow-delay="15ms">
+                    <div class="ve-insight-card">
+                        <div class="ve-insight-img bg-img"
+                            style="background-image:url({{ asset('assets/img/blogs/edison-to-jfk-car-service-leave-time.jpg') }});"
+                            role="img"
+                            aria-label="Edison to JFK car service leave-time tips">
+                        </div>
+                        <div class="ve-insight-body">
+                            <h5>Edison to JFK Leave-Time Tips</h5>
+                            <p>Parkway buffers, terminals, and return legs. Book via the primary
+                                <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK chauffeur from New Jersey</b></a> page.</p>
+                            @include('components.cta-buttons', ['variant' => 'compact'])
+                            <p class="mt-3 mb-0"><a href="{{ route('blog.edison-to-jfk-car-service-leave-time') }}" style="color: var(--ve-gold);"><b>Read timing tips</b></a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jersey City to EWR timing → primary money URL -->
                 <div class="col-12 col-md-6 col-lg-4 mb-4 wow fadeInUp" data-wow-delay="25ms">
                     <div class="ve-insight-card">
                         <div class="ve-insight-img bg-img"

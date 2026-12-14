@@ -821,13 +821,13 @@ Sitewide GSC 28d (2026-12-10): **10 clicks / 15.6K impr / 0.1% CTR / pos 71.1**.
 ## Day 17 — Publish blog #2
 
 ### Do
-- [ ] Same checklist as Day 16 for blog #2
-- [ ] Ensure it does not cannibalize Day 16 (different cluster)
+- [x] Same checklist as Day 16 for blog #2
+- [x] Ensure it does not cannibalize Day 16 (different cluster)
 
 ### Day 17 log
 | Done? | URL | Notes |
 |-------|-----|-------|
-| | | |
+| Yes | `/blog/edison-to-jfk-car-service-leave-time` | Outline B. Primary: Edison to JFK car service. Money URL `/airports/jfk` (JFK cluster; Day 16 was EWR). Wired route, `config/seo.php`, blog index, sidebar, sitemap, ledger. Bidirectional link from NJ→JFK tips. Indexing: request in GSC after live deploy. |
 
 ---
 

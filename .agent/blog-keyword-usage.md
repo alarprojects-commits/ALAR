@@ -91,15 +91,15 @@
 - Search intent: informational support
 - Notes: Day 16 publish. Support for `/airports/ewr`; money link early; bidirectional link from newark-airport-car-service-ewr.
 
-## Planned (Day 15 outlines — remaining Days 17–18)
-
-- Date: 2026-12-10 (planned)
+- Date: 2026-12-14
 - Blog slug: edison-to-jfk-car-service-leave-time
 - Cluster: JFK and Manhattan airport transfers
 - Primary keyword: Edison to JFK car service
 - Secondary keywords: JFK chauffeur service, car service JFK to NJ, JFK meet and greet car service, airport limo service JFK
 - Search intent: informational support
-- Notes: Day 17 publish. Companion to car-service-nj-to-jfk; money URL `/airports/jfk`.
+- Notes: Day 17 publish. Support for `/airports/jfk`; companion to car-service-nj-to-jfk; bidirectional link added.
+
+## Planned (Day 15 outlines — remaining)
 
 - Date: 2026-12-10 (planned)
 - Blog slug: corporate-transportation-newark-nj-roadshows
@@ -107,4 +107,4 @@
 - Primary keyword: corporate transportation New Jersey
 - Secondary keywords: corporate transportation NJ, corporate car service NJ, professional executive transport NJ, business black car Tri-State
 - Search intent: commercial
-- Notes: Day 18 publish. Support for `/services/corporate-transportation`.
+- Notes: Day 15 Outline C. Publish when scheduled (plan Day 18 section currently lists CT corridors; keep this outline ready).
