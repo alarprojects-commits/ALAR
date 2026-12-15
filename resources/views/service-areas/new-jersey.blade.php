@@ -41,52 +41,6 @@
       "description": "New Jersey chauffeur and airport car service from Edison covering EWR, JFK, LGA, TEB, and Tri-State corridors."
     },
     {
-      "@@type": "FAQPage",
-      "@@id": "https://alarchauffeurservice.com/service-areas/new-jersey/#faq",
-      "mainEntity": [
-        {
-          "@@type": "Question",
-          "name": "Where is the Alar dispatch desk in New Jersey?",
-          "acceptedAnswer": {
-            "@@type": "Answer",
-            "text": "Our desk is at 10 Fairmount Ave, Edison, NJ 08820. We dispatch reserved chauffeurs statewide and into the Tri-State."
-          }
-        },
-        {
-          "@@type": "Question",
-          "name": "Which airports do you cover from New Jersey?",
-          "acceptedAnswer": {
-            "@@type": "Answer",
-            "text": "Primary guides cover Newark (EWR), JFK, LaGuardia (LGA), and Teterboro (TEB), plus HPN and other Tri-State airports on request."
-          }
-        },
-        {
-          "@@type": "Question",
-          "name": "Do you serve Middlesex and Central Jersey?",
-          "acceptedAnswer": {
-            "@@type": "Answer",
-            "text": "Yes. Edison, Metuchen, Woodbridge, New Brunswick, Piscataway, and nearby Middlesex addresses are among our most booked corridors to EWR, JFK, and LGA."
-          }
-        },
-        {
-          "@@type": "Question",
-          "name": "Is the rate confirmed before dispatch?",
-          "acceptedAnswer": {
-            "@@type": "Answer",
-            "text": "Yes. Share addresses, passenger count, and flight details when relevant. We confirm the vehicle and rate before the chauffeur is dispatched."
-          }
-        },
-        {
-          "@@type": "Question",
-          "name": "Do you offer group or corporate transportation in NJ?",
-          "acceptedAnswer": {
-            "@@type": "Answer",
-            "text": "Yes. Book corporate transportation, chauffeur service, or group transportation Sprinters for meetings, airports, and events across New Jersey."
-          }
-        }
-      ]
-    },
-    {
       "@@type": "BreadcrumbList",
       "@@id": "https://alarchauffeurservice.com/service-areas/new-jersey/#breadcrumb",
       "itemListElement": [

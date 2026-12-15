@@ -11,6 +11,38 @@ $airportFaqs = [
     ['q' => 'Is this a rideshare?', 'a' => 'No. Every ride is a reserved chauffeur vehicle with a confirmed rate-not an on-demand taxi or street-hail pickup.'],
 ];
 
+// Visible on-page FAQ copy for Day 19 schema alignment (must match HTML FAQ blocks).
+$ewrFaqs = [
+    ['q' => 'Do you track flights into EWR?', 'a' => 'Yes. When the flight number is on the booking, dispatch follows the live arrival-including delays-so the chauffeur is staged for your terminal, not a generic airport pin.'],
+    ['q' => 'What should I send for an accurate quote?', 'a' => 'Date, door-to-door addresses, passenger and bag count, airline, flight number, and terminal. That is enough to price a real EWR transfer.'],
+    ['q' => 'Is this the same as a taxi or rideshare?', 'a' => 'No. Alar provides prearranged chauffeur and airport shuttle-style transfers with a confirmed rate-aligned with chauffeur service and airport shuttle service, not metered taxi or self-drive van rental.'],
+    ['q' => 'Do you offer Newark Airport car service for groups?', 'a' => 'Yes. Families and teams can book group transportation NJ with Sprinters or larger vehicles for EWR arrivals and departures.'],
+];
+
+$jfkFaqs = [
+    ['q' => 'Do you track flights into JFK?', 'a' => 'Yes. When the flight number is on the booking, dispatch follows the live arrival-including delays-so the chauffeur is staged for your terminal, not a generic airport pin.'],
+    ['q' => 'What should I send for an accurate quote?', 'a' => 'Date, door-to-door addresses, passenger and bag count, airline, flight number, and terminal. That is enough to price a real JFK transfer.'],
+    ['q' => 'Is this the same as a taxi or rideshare?', 'a' => 'No. Alar provides prearranged chauffeur and airport shuttle-style transfers with a confirmed rate-aligned with chauffeur service and airport shuttle service, not metered taxi or self-drive van rental.'],
+    ['q' => 'Do you offer limo service from JFK to New Jersey?', 'a' => 'Yes. Limo service from JFK and car service JFK to NJ are core routes. Confirm the drop-off city or hotel so we price tunnels, tolls, and vehicle size correctly.'],
+    ['q' => 'Do you run Stamford or Greenwich to JFK?', 'a' => 'Yes. Fairfield County pickups-including Stamford and Greenwich-are common for international JFK banks. Share the door address and flight details for a confirmed rate.'],
+];
+
+$airportHubFaqs = [
+    ['q' => 'What airport transportation services does ALAR Chauffeur Service offer in New Jersey and New York?', 'a' => 'ALAR Chauffeur Service offers luxury airport transfers, corporate limo rides, and group transportation across NJ, NY, and nearby states.'],
+    ['q' => 'How can I book an airport limo service with ALAR Chauffeur Service near me?', 'a' => 'You can quickly book an airport limo online, by phone, or through our website for pickups in New Jersey and New York.'],
+    ['q' => 'What happens if my flight is delayed or arrives early for my airport transfer?', 'a' => 'Our chauffeurs track your flight in real-time to adjust pickup times for delays or early arrivals.'],
+    ['q' => 'Which luxury vehicles are available for airport limo and corporate transfers?', 'a' => 'Choose from Mercedes S-Class, SUVs, Sprinter vans, sedans, and party buses for airport or corporate travel.'],
+    ['q' => 'Are ALAR Chauffeur Service’s airport transfers and limo services available 24/7?', 'a' => 'Yes, our luxury airport transfers and limo services are available 24/7 across New Jersey, New York, and the nearby states.'],
+];
+
+$njFaqs = [
+    ['q' => 'Where is the Alar desk in New Jersey?', 'a' => '10 Fairmount Ave, Edison, NJ 08820. We dispatch reserved chauffeurs statewide and into the Tri-State from this desk.'],
+    ['q' => 'Which airports do you cover from NJ?', 'a' => 'Primary guides cover EWR, JFK, LGA, and TEB, plus HPN and other Tri-State airports on request.'],
+    ['q' => 'Do you serve Middlesex and Central Jersey?', 'a' => 'Yes. Edison, Metuchen, Woodbridge, New Brunswick, Piscataway, and nearby Middlesex addresses are among our most booked corridors to the airports above.'],
+    ['q' => 'Is the rate confirmed before dispatch?', 'a' => 'Yes. Share addresses, passenger count, and flight details when relevant. We confirm the vehicle and rate before the chauffeur is dispatched.'],
+    ['q' => 'Do you offer group or corporate rides in NJ?', 'a' => 'Yes. See corporate transportation, chauffeur service NJ, and group transportation NJ.'],
+];
+
 $stateFaqs = [
     ['q' => 'Which airports do you cover from this state?', 'a' => 'We cover the Tri-State airports (JFK, LGA, EWR, HPN, TEB) plus PHL, BDL, and Boston Logan (BOS) where relevant, and LAX, LAS, or SEA for our West Coast state pages.'],
     ['q' => 'How do I get a quote?', 'a' => 'Send your date, pickup address, destination, and passenger count through Book Online or the contact form. We reply with the vehicle and rate.'],
@@ -55,7 +87,7 @@ return [
             'keywords' => 'New Jersey car service, chauffeur service New Jersey, airport car service NJ, Edison NJ chauffeur, Middlesex County car service, car service NJ to JFK, Newark Airport car service NJ, central jersey transportation',
             'service_type' => 'Chauffeur service',
             'area_served' => ['New Jersey'],
-            'faqs' => $stateFaqs,
+            'faqs' => $njFaqs,
             'crumbs' => [
                 ['label' => 'Service Areas', 'url' => '/service-areas'],
                 ['label' => 'New Jersey'],
@@ -168,7 +200,7 @@ return [
             'keywords' => 'JFK airport car service, limo service to JFK, car service NJ to JFK, car service JFK to NJ, Hoboken to JFK car service, JFK chauffeur service, Jersey City airport limo, Stamford to JFK car service, Greenwich to JFK car service',
             'service_type' => 'Airport shuttle service',
             'area_served' => $triState,
-            'faqs' => $airportFaqs,
+            'faqs' => $jfkFaqs,
             'crumbs' => [
                 ['label' => 'Airports', 'url' => '/airports'],
                 ['label' => 'JFK'],
@@ -194,7 +226,7 @@ return [
             'keywords' => 'Newark Airport car service, EWR car service, professional chauffeur EWR, private car service to EWR, Newark Airport limo, chauffeur services Newark NJ, Jersey City to EWR car service',
             'service_type' => 'Airport shuttle service',
             'area_served' => $triState,
-            'faqs' => $airportFaqs,
+            'faqs' => $ewrFaqs,
             'crumbs' => [
                 ['label' => 'Airports', 'url' => '/airports'],
                 ['label' => 'Newark EWR'],
@@ -311,7 +343,7 @@ return [
             'keywords' => 'airport chauffeur service NJ, airport transfers New Jersey, private airport transfer NJ, flight tracking limo service NJ, book airport car service NJ, Tri-State airport transportation hub',
             'service_type' => 'Airport shuttle service',
             'area_served' => $allAreas,
-            'faqs' => $airportFaqs,
+            'faqs' => $airportHubFaqs,
             'crumbs' => [
                 ['label' => 'Services', 'url' => '/our-services'],
                 ['label' => 'Airport Transportation'],

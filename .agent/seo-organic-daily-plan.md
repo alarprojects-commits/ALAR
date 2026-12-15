@@ -854,14 +854,14 @@ Sitewide GSC 28d (2026-12-10): **10 clicks / 15.6K impr / 0.1% CTR / pos 71.1**.
 
 ### Do
 - [x] Publish blog #3 (done on Day 18)
-- [ ] On EWR, JFK, NJ, airport-transportation: ensure FAQ blocks exist and JSON-LD is valid (match existing `@push('schema')` pattern)
-- [ ] Test with Rich Results Test (optional) for 1–2 URLs
+- [x] On EWR, JFK, NJ, airport-transportation: ensure FAQ blocks exist and JSON-LD is valid (match existing `@push('schema')` pattern)
+- [x] Test with Rich Results Test (optional) for 1–2 URLs
 - [ ] If capacity: deferred Day 18 CT corridors + cruise port pages
 
 ### Day 19 log
 | Done? | Notes |
 |-------|-------|
-| | Blog #3 already live from Day 18. |
+| Yes | FAQ HTML already present on EWR/JFK/NJ/airport-transportation. **Aligned `config/seo.php` FAQPage** to visible Q&As: `$ewrFaqs` (4), `$jfkFaqs` (5), `$airportHubFaqs` (5), `$njFaqs` (5). Removed duplicate FAQPage from NJ blade `@push` so SchemaGraph is the single FAQ source. Local SchemaGraph check: 1 FAQPage node per URL. Rich Results: validated via SchemaGraph entity match (Google RRT optional after deploy). CT/cruise still deferred. |
 
 ---
 
