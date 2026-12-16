@@ -58,8 +58,8 @@ return [
     'pages' => [
         'home' => [
             'type' => 'WebPage',
-            'name' => 'ALAR Chauffeur Service | Book Tri-State Black Car Now',
-            'description' => 'ALAR Chauffeur Service in Edison, NJ. Reserved Tri-State chauffeurs for JFK, LGA & EWR with flight tracking and a confirmed rate. Book online today.',
+            'name' => 'ALAR Chauffeur Service Edison NJ | Book or Call',
+            'description' => 'Official ALAR Chauffeur Service desk in Edison, NJ. Reserved black car for JFK, LGA & EWR—confirmed rate, flight tracking. Book online or call (201) 431-4275.',
             'keywords' => 'chauffeur service, chauffeur service New Jersey, luxury chauffeur service, black car service NJ, private chauffeur NJ, hourly chauffeur, Alar Chauffeur Service',
             'service_type' => 'Chauffeur service',
             'area_served' => $allAreas,
@@ -82,8 +82,8 @@ return [
         ],
         'service-area.new-jersey' => [
             'type' => 'Service',
-            'name' => 'New Jersey Chauffeur & Black Car Service | ALAR Desk',
-            'description' => 'ALAR New Jersey chauffeur and black car from 10 Fairmount Ave, Edison. Corridors to EWR, JFK, LGA & TEB with confirmed rates. Book your ride online.',
+            'name' => 'NJ Black Car & Airport Chauffeur | ALAR Edison',
+            'description' => 'Book NJ black car from Edison: EWR, JFK, LGA & TEB corridors with a confirmed rate—reserved chauffeur, not rideshare. Get a quote or reserve online today.',
             'keywords' => 'New Jersey car service, chauffeur service New Jersey, airport car service NJ, Edison NJ chauffeur, Middlesex County car service, car service NJ to JFK, Newark Airport car service NJ, central jersey transportation',
             'service_type' => 'Chauffeur service',
             'area_served' => ['New Jersey'],
@@ -195,8 +195,8 @@ return [
         ],
         'airports.jfk' => [
             'type' => 'Service',
-            'name' => 'JFK Airport Car Service From New Jersey | Book ALAR',
-            'description' => 'ALAR JFK airport car service from NJ and Fairfield County. Terminal-specific staging, flight tracking, and a confirmed rate from the Edison desk.',
+            'name' => 'JFK Car Service From NJ — Confirmed Rate | ALAR',
+            'description' => 'Book JFK car service from NJ & Fairfield County. Terminal staging, flight tracking, meet & greet, confirmed rate—no surge. Reserve from the Edison desk.',
             'keywords' => 'JFK airport car service, limo service to JFK, car service NJ to JFK, car service JFK to NJ, Hoboken to JFK car service, JFK chauffeur service, Jersey City airport limo, Stamford to JFK car service, Greenwich to JFK car service',
             'service_type' => 'Airport shuttle service',
             'area_served' => $triState,
@@ -208,8 +208,8 @@ return [
         ],
         'airports.lga' => [
             'type' => 'Service',
-            'name' => 'LGA Airport Car Service From New Jersey | Book ALAR',
-            'description' => 'ALAR LaGuardia car service from Hudson, Bergen & Edison. Named LGA terminal staging, flight tracking, and a confirmed rate into Queens & Manhattan.',
+            'name' => 'LGA Car Service From NJ — Confirmed Rate | ALAR',
+            'description' => 'Book LGA car service from Hudson, Bergen & Edison. Named terminal staging, flight tracking, confirmed rate into Queens & Manhattan. Reserve online now.',
             'keywords' => 'car service NJ to LGA, LGA airport car service, LaGuardia car service, LaGuardia airport transfer, car service to LaGuardia, Edison to LGA car service',
             'service_type' => 'Airport shuttle service',
             'area_served' => $triState,
@@ -221,8 +221,8 @@ return [
         ],
         'airports.ewr' => [
             'type' => 'Service',
-            'name' => 'Newark Airport Car Service EWR NJ | ALAR Chauffeur',
-            'description' => 'ALAR Newark Airport car service for Terminals A-C. Flight-tracked EWR pickups from Edison with meet & greet and a locked rate to NJ & NYC. Book online.',
+            'name' => 'EWR Car Service NJ — Confirmed Rate | Book ALAR',
+            'description' => 'Book Newark EWR car service for Terminals A–C. Flight-tracked meet & greet from Edison, locked rate to NJ & NYC—reserved chauffeur, not Uber. Book now.',
             'keywords' => 'Newark Airport car service, EWR car service, professional chauffeur EWR, private car service to EWR, Newark Airport limo, chauffeur services Newark NJ, Jersey City to EWR car service',
             'service_type' => 'Airport shuttle service',
             'area_served' => $triState,
@@ -338,8 +338,8 @@ return [
         ],
         'services.airport-transportation' => [
             'type' => 'Service',
-            'name' => 'Airport Chauffeur Service NJ | Tri-State by ALAR Desk',
-            'description' => 'ALAR Tri-State airport chauffeur hub in Edison, NJ. Compare JFK, LGA & EWR guides, then book flight-tracked transfers with meet & greet. Reserve online.',
+            'name' => 'Airport Car Service NJ: JFK LGA EWR | Book ALAR',
+            'description' => 'Airport car service NJ hub: compare JFK, LGA & EWR, then book flight-tracked meet & greet with a confirmed rate from Edison. Reserve your transfer online.',
             'keywords' => 'airport chauffeur service NJ, airport transfers New Jersey, private airport transfer NJ, flight tracking limo service NJ, book airport car service NJ, Tri-State airport transportation hub',
             'service_type' => 'Airport shuttle service',
             'area_served' => $allAreas,
@@ -399,8 +399,8 @@ return [
         ],
         'services.group-transportation' => [
             'type' => 'Service',
-            'name' => 'Group Transportation New Jersey | Sprinters by ALAR',
-            'description' => 'ALAR group transportation NJ with Sprinters and coaches from Edison. Share passenger count and luggage for airports, weddings, and corporate shuttles.',
+            'name' => 'Group Transportation NJ Sprinters | Book ALAR Now',
+            'description' => 'Group transportation NJ with Sprinters & coaches from Edison. Airports, weddings, corporate shuttles—share headcount & bags for a confirmed group rate.',
             'keywords' => 'group transportation NJ, Sprinter group transportation NJ, private group transportation NJ, airport group transportation NJ, new jersey group transportation, group transportation company nj',
             'service_type' => 'Chauffeur service',
             'area_served' => $triState,
@@ -447,8 +447,8 @@ return [
         ],
         'services.chauffeured-service' => [
             'type' => 'Service',
-            'name' => 'Hire an Executive Chauffeur Service NJ | ALAR Desk',
-            'description' => 'ALAR executive chauffeur service in New Jersey for airports, hotels, and roadshow days. Reserved black car from Edison with a confirmed rate. Book now.',
+            'name' => 'Chauffeur Service NJ — Reserved Black Car | ALAR',
+            'description' => 'Chauffeur service New Jersey for airports, hotels & roadshow days. Reserved black car from Edison with a confirmed rate—not rideshare. Book or get a quote.',
             'keywords' => 'chauffeur service, chauffeur service New Jersey, executive chauffeur service NJ, hire executive chauffeur NJ, premium chauffeur services, hotel transfers NJ',
             'service_type' => 'Chauffeur service',
             'area_served' => $allAreas,

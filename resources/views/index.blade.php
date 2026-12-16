@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'ALAR Chauffeur Service | Book Tri-State Black Car Now')
-@section('meta_description', 'ALAR Chauffeur Service in Edison, NJ. Reserved Tri-State chauffeurs for JFK, LGA & EWR with flight tracking and a confirmed rate. Book online today.')
+@section('meta_title', 'ALAR Chauffeur Service Edison NJ | Book or Call')
+@section('meta_description', 'Official ALAR Chauffeur Service desk in Edison, NJ. Reserved black car for JFK, LGA & EWR—confirmed rate, flight tracking. Book online or call (201) 431-4275.')
 @section('og_image', asset('assets/img/slider/slider-1.webp'))
 @section('og_type', 'website')
 

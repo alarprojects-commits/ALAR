@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'Airport Chauffeur Service NJ | Tri-State by ALAR Desk')
-@section('meta_description', 'ALAR Tri-State airport chauffeur hub in Edison, NJ. Compare JFK, LGA & EWR guides, then book flight-tracked transfers with meet & greet. Reserve online.')
+@section('meta_title', 'Airport Car Service NJ: JFK LGA EWR | Book ALAR')
+@section('meta_description', 'Airport car service NJ hub: compare JFK, LGA & EWR, then book flight-tracked meet & greet with a confirmed rate from Edison. Reserve your transfer online.')
 
 @push('schema')
 <script type="application/ld+json">

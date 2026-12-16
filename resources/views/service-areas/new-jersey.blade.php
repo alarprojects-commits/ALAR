@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'New Jersey Chauffeur & Black Car Service | ALAR Desk')
-@section('meta_description', 'ALAR New Jersey chauffeur and black car from 10 Fairmount Ave, Edison. Corridors to EWR, JFK, LGA & TEB with confirmed rates. Book your ride online.')
+@section('meta_title', 'NJ Black Car & Airport Chauffeur | ALAR Edison')
+@section('meta_description', 'Book NJ black car from Edison: EWR, JFK, LGA & TEB corridors with a confirmed rate—reserved chauffeur, not rideshare. Get a quote or reserve online today.')
 @section('og_image', asset('assets/img/service-areas/new-jersey.webp'))
 @section('og_type', 'website')
 

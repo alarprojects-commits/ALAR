@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'LGA Airport Car Service From New Jersey | Book ALAR')
-@section('meta_description', 'ALAR LaGuardia car service from Hudson, Bergen & Edison. Named LGA terminal staging, flight tracking, and a confirmed rate into Queens & Manhattan.')
+@section('meta_title', 'LGA Car Service From NJ — Confirmed Rate | ALAR')
+@section('meta_description', 'Book LGA car service from Hudson, Bergen & Edison. Named terminal staging, flight tracking, confirmed rate into Queens & Manhattan. Reserve online now.')
 @section('og_image', asset('assets/img/airports/lga.webp'))
 @section('og_type', 'website')
 

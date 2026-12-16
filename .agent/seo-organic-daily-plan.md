@@ -900,26 +900,32 @@ Sitewide GSC 28d (2026-12-10): **10 clicks / 15.6K impr / 0.1% CTR / pos 71.1**.
 
 ---
 
-# PHASE 3 — LAX / West Coast recovery (Days 22–26)
+# PHASE 3 — Business sprint + LAX (Days 22–26)
 
-> Goal: Turn `/airports/lax` from 6K impressions @ pos 82 into a click-producing page — **after** Tri-State foundations.
+> **Pivot (2026-12-16):** Client needs **bookings**, not West Coast impression graphs. Day 22–23 run as **Tri-State CTR / snippet sprint** first. LAX rewrite deferred until Tri-State CTR moves or paid covers near-term demand.
 
 ---
 
-## Day 22 — LAX page full rewrite
+## Day 22 — Business sprint: Tri-State CTR + SERP polish (LAX deferred)
 
 ### Do
-- [ ] Rewrite `resources/views/airports/lax.blade.php` with money-page checklist
-- [ ] CA positioning as secondary market (honest coverage — don’t fake “based in LA” if desk is Edison)
-- [ ] Inclusions + terminals framing + Book CTA
-- [ ] California service area links **to** LAX as primary for LAX queries
-- [ ] Meta targeting: LAX car service / LAX airport chauffeur (not NJ terms)
-- [ ] Deploy + Request indexing
+- [x] Skip LAX rewrite for this slot (deferred — Edison desk converts Tri-State first)
+- [x] GSC: brand `alar` (~693 impr @ ~3.1, 0% CTR) + Newark/EWR/JFK money queries with 0% CTR
+- [x] Rewrite titles/descriptions for: `/`, `/airports/ewr`, `/airports/jfk`, `/airports/lga`, `/services/chauffeured-service`, `/service-areas/new-jersey`, `/services/airport-transportation`, `/services/group-transportation`
+- [x] Sync `config/seo.php` + Blade `@section` metas
+- [x] Deploy + Request indexing on changed primaries
 
 ### Day 22 log
-| Done? | Notes |
-|-------|-------|
-| | |
+| Query / page | New title | Notes |
+|--------------|-----------|-------|
+| Brand `alar` → `/` | ALAR Chauffeur Service Edison NJ \| Book or Call | Phone in meta; official desk framing |
+| newark / EWR → `/airports/ewr` | EWR Car Service NJ — Confirmed Rate \| Book ALAR | Confirmed rate + not Uber |
+| jfk car service → `/airports/jfk` | JFK Car Service From NJ — Confirmed Rate \| ALAR | No-surge CTA |
+| LGA cluster → `/airports/lga` | LGA Car Service From NJ — Confirmed Rate \| ALAR | Match JFK pattern |
+| chauffeur NJ → `/services/chauffeured-service` | Chauffeur Service NJ — Reserved Black Car \| ALAR | Win vs `/our-services` |
+| NJ area → `/service-areas/new-jersey` | NJ Black Car & Airport Chauffeur \| ALAR Edison | Airport corridors |
+| Airport hub | Airport Car Service NJ: JFK LGA EWR \| Book ALAR | Hub CTR |
+| Group NJ | Group Transportation NJ Sprinters \| Book ALAR Now | Best Tri-State pos cluster |
 
 ---
 
