@@ -927,6 +927,8 @@ Sitewide GSC 28d (2026-12-10): **10 clicks / 15.6K impr / 0.1% CTR / pos 71.1**.
 | Airport hub | Airport Car Service NJ: JFK LGA EWR \| Book ALAR | Hub CTR |
 | Group NJ | Group Transportation NJ Sprinters \| Book ALAR Now | Best Tri-State pos cluster |
 
+**Indexing (GSC):** Requested `/` + `/airports/ewr` (+ attempt JFK / chauffeured / NJ / LGA / airport hub / group / our-services). Live deploy may lag GitHub — confirm new titles on production before expecting SERP refresh.
+
 ---
 
 ## Day 23 — California + SF support pages
