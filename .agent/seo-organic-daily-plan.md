@@ -884,15 +884,19 @@ Sitewide GSC 28d (2026-12-10): **10 clicks / 15.6K impr / 0.1% CTR / pos 71.1**.
 ## Day 21 — Phase 2 review + cannibalization recheck
 
 ### Do
-- [ ] GSC Pages tab: for `car service ewr`, `newark airport car service`, `jfk car service`, `chauffeur service new jersey` — which URL wins impressions?
-- [ ] If wrong URL wins: strengthen internal links to primary; soften support title
-- [ ] Update biweekly cluster log
-- [ ] Confirm California page impression drop (earlier −89%) — decide whether to schedule LAX work next (yes if Tri-State pages are updated)
+- [x] GSC Pages tab: for `car service ewr`, `newark airport car service`, `jfk car service`, `chauffeur service new jersey` — which URL wins impressions?
+- [x] If wrong URL wins: strengthen internal links to primary; soften support title
+- [x] Update biweekly cluster log
+- [x] Confirm California page impression drop (earlier −89%) — decide whether to schedule LAX work next (yes if Tri-State pages are updated)
 
 ### Day 21 log
 | Query | Winning URL | Correct primary? | Action |
 |-------|-------------|------------------|--------|
-| | | | |
+| car service ewr (28d) | `/airports/ewr` 1c/7impr@82.6 (blog 0/1@162) | Yes | No code change |
+| newark airport car service | `/airports/ewr` 0/66@68.3 vs blog 0/18@**29.4** | Volume yes; pos no | Softened blog keywords/schema; keep links → EWR |
+| jfk car service | `/airports/jfk` 0/48@71.6 | Yes | No code change |
+| chauffeur service new jersey | `/our-services` 0/13@60.5 beats primary `/services/chauffeured-service` 0/8@80.9 | **No** | Softened hub title/H1/meta; hero CTA → chauffeured-service |
+| CA page | `/service-areas/california` 0/98@71.3 (was ~487@53.4 Day 1) | ~−80% still | **Yes schedule LAX** — Tri-State Days 7–20 done → Day 22 |
 
 ---
 

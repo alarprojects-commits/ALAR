@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'Chauffeur Service NJ: Airport, Weddings & Events | Alar')
-@section('meta_description', 'One chauffeur company for every occasion: airport rides, weddings, proms, party buses, cruise ports & corporate travel across NJ and NYC. Get a quote.')
+@section('meta_title', 'ALAR Services Hub: Airport, Events & Corporate | Edison')
+@section('meta_description', 'Browse ALAR transportation options from Edison NJ: airport transfers, weddings, proms, party buses, cruise ports, and corporate travel. Pick a service, then book.')
 @section('og_image', asset('assets/img/banner/our-services.webp'))
 @section('og_type', 'website')
 
@@ -53,8 +53,8 @@
       "@@type": "WebPage",
       "@@id": "https://alarchauffeurservice.com/our-services#webpage",
       "url": "https://alarchauffeurservice.com/our-services",
-      "name": "Our Chauffeur Services | Alar Chauffeur Service NJ",
-      "description": "Explore Alar's luxury transport services: airport transfers, corporate travel, weddings, proms, cruise transfers & group travel across New Jersey.",
+      "name": "ALAR Services Hub: Airport, Events & Corporate | Edison",
+      "description": "Browse ALAR transportation options from Edison NJ: airport transfers, weddings, proms, party buses, cruise ports, and corporate travel. Pick a service, then book.",
       "image": "https://alarchauffeurservice.com/assets/img/banner/our-services.webp",
 
       "isPartOf": {
@@ -178,11 +178,11 @@
     <div class="container">
         <div class="ve-hero-simple-content">
             <span class="ve-section-tag">What We Offer</span>
-            <h1>Chauffeur Services for Every Trip, From Airport to Altar</h1>
-            <p>Airport transfers, corporate travel, weddings, proms, party buses, cruise ports and more. Booked with professional chauffeurs across the Tri-State.</p>
+            <h1>ALAR Transportation Menu: Pick the Trip Type You Need</h1>
+            <p>Airport transfers, corporate travel, weddings, proms, party buses, cruise ports and more from our Edison, NJ desk. For executive black car, start on <a href="{{ route('services.chauffeured-service') }}" style="color: var(--ve-gold);"><b>chauffeur service NJ</b></a>.</p>
             <div class="ve-hero-ctas">
-                <a href="{{ route('book-online') }}" class="ve-btn-primary">Book Online</a>
-                <a href="{{ route('free-quote') }}" class="ve-btn-outline">Free Quote</a>
+                <a href="{{ route('services.chauffeured-service') }}" class="ve-btn-primary">Chauffeur Service NJ</a>
+                <a href="{{ route('book-online') }}" class="ve-btn-outline">Book Online</a>
                 <a href="tel:{{ config('contact.phone_tel') }}" class="ve-btn-outline">{{ config('contact.phone_display') }}</a>
             </div>
         </div>

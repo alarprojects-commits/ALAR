@@ -51,5 +51,15 @@ For each money query, confirm one dominant URL. If two URLs share impressions, s
 | 2026-12-10 | Group NJ | 53.8 | 0 | 53 impr; best Tri-State service avg pos but clicks=0 / ≤20 miss |
 | 2026-12-10 | Airport svc | 66.3 | 0 | Hub 80 impr |
 | 2026-12-10 | LAX (watch) | 81.0 | 0 | 7,895 impr — still Phase-3 waste, not Tri-State focus |
+| 2026-12-16 | EWR | 71.0 | 1 | Primary 541 impr; blog 188@34.3 (impr down vs 645; pos still better — Day 21 soft keywords) |
+| 2026-12-16 | JFK | 75.9 | 0 | 462 impr; ≤25 miss |
+| 2026-12-16 | LGA | 72.8 | 0 | 563 impr |
+| 2026-12-16 | NJ chauffeur | NJ 70.9 / chauffeured 70.7 | 0 / 0 | NJ 215; chauffeured 157; `/our-services` 110@53.3 cannibal on exact query — hub softened |
+| 2026-12-16 | Group NJ | 58.5 | 0 | 48 impr; ≤20 miss |
+| 2026-12-16 | Airport svc | 67.7 | 0 | 107 impr |
+| 2026-12-16 | CA support | 71.3 | 0 | 98 impr (Day 1 was 487@53.4 ≈ −80%) |
+| 2026-12-16 | LAX (watch) | 80.9 | 0 | 8,273 impr — Phase 3 next (Day 22) |
 
 **Biweekly checklist (2026-12-10):** Group NJ ≤20 ❌ · Chauffeur top-10/CTR ❌ · EWR ≤20 ❌ · JFK ≤25 ❌ · LAX 80s→40s ❌ (still ~81)
+
+**Biweekly checklist (2026-12-16):** Group NJ ≤20 ❌ · Chauffeur top-10/CTR ❌ · EWR ≤20 ❌ · JFK ≤25 ❌ · LAX 80s→40s ❌ (~80.9) · CA drop confirmed → proceed Phase 3

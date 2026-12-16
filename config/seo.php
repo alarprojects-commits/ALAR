@@ -500,9 +500,9 @@ return [
         ],
         'our-services' => [
             'type' => 'CollectionPage',
-            'name' => 'Chauffeur Service NJ: Airport, Weddings & Events | Alar',
-            'description' => 'One chauffeur company for every occasion: airport rides, weddings, proms, party buses, cruise ports & corporate travel across NJ and NYC. Get a quote.',
-            'keywords' => 'chauffeur service New Jersey, airport chauffeur service NJ, chauffeur services NJ, chauffeur service, airport limo services New Jersey',
+            'name' => 'ALAR Services Hub: Airport, Events & Corporate | Edison',
+            'description' => 'Browse ALAR transportation options from Edison NJ: airport transfers, weddings, proms, party buses, cruise ports, and corporate travel. Pick a service, then book.',
+            'keywords' => 'ALAR services hub, airport transfers NJ catalog, wedding limo options, corporate travel menu, cruise port transfers list',
             'crumbs' => [['label' => 'Our Services']],
         ],
         'our-fleet' => [
@@ -561,7 +561,7 @@ return [
             'type' => 'Article',
             'name' => 'Booking Tips for Newark Airport (EWR) Transfers',
             'description' => 'Traveler tips for EWR transfers from NJ and NYC. For terminals, wait time, and booking, use our primary Newark Airport car service guide, then reserve online.',
-            'keywords' => 'Newark Airport transfer tips, EWR booking guide, car service to Newark Airport, Newark Liberty transportation',
+            'keywords' => 'Newark Airport transfer tips, EWR booking tips, EWR traveler checklist, Newark Liberty leave-time tips',
             'crumbs' => [
                 ['label' => 'Blog', 'url' => '/blog'],
                 ['label' => 'Newark EWR Tips'],
