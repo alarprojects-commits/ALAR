@@ -160,7 +160,7 @@
                                 asset(
                                     'assets/img/our-services/corporate-limo/1.webp'
                                 )
-                            }}" alt="Corporate Transportation" class="img-fluid rounded-12 shadow-sm" />
+                            }}" alt="Corporate transportation New Jersey chauffeur from ALAR Edison desk" class="img-fluid rounded-12 shadow-sm" width="800" height="500" />
                     </div>
 
                     <div class="ve-detail-text wow fadeInUp" data-wow-delay="200ms">
@@ -335,7 +335,7 @@
                                             asset(
                                                 'assets/img/about-us/excellence-and-discretion-2.webp'
                                             )
-                                        }}" alt="Executive Meeting" class="img-fluid rounded-12 shadow-sm" />
+                                        }}" alt="Executive meeting day with reserved corporate black car in New Jersey" class="img-fluid rounded-12 shadow-sm" loading="lazy" width="800" height="500" />
                                 </div>
                                 <div class="col-md-6 mb-30 wow fadeInRight" data-wow-delay="200ms">
                                     <h2>
@@ -492,7 +492,7 @@
                                             asset(
                                                 'assets/img/our-services/corporate-limo/serving-businesses-across-new-jersey.webp'
                                             )
-                                        }}" alt="Serving Businesses Across New Jersey" class="img-fluid rounded-12 shadow-sm" />
+                                        }}" alt="ALAR corporate car service serving businesses across New Jersey" class="img-fluid rounded-12 shadow-sm" loading="lazy" width="800" height="500" />
                                 </div>
                             </div>
 

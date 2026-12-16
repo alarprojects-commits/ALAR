@@ -101,7 +101,7 @@
                         <p>Name the airline and terminal when you know them. Dispatch uses that for curb choice and bag help, not a generic “JFK drop.” Airport limo service JFK language online usually means the same reserved black car product when the rate is confirmed before the wheels move.</p>
 
                         <div class="ve-detail-main-img mb-40 wow fadeIn" data-wow-delay="100ms">
-                            <img src="{{ asset('assets/img/blogs/edison-to-jfk-car-service-leave-time/edison-to-jfk-car-service-leave-time-1.jpg') }}" alt="Edison to JFK car service chauffeur ready for terminal drop from Middlesex County" class="img-fluid rounded-12 shadow-sm w-100" style="max-height: 320px; object-fit: cover">
+                            <img src="{{ asset('assets/img/blogs/edison-to-jfk-car-service-leave-time/edison-to-jfk-car-service-leave-time-1.jpg') }}" alt="Edison to JFK car service chauffeur ready for terminal drop from Middlesex County" class="img-fluid rounded-12 shadow-sm w-100" style="max-height: 320px; object-fit: cover" loading="lazy" width="1200" height="320">
                         </div>
 
                         <h2>GSP vs Turnpike Choices When Traffic <span>Spikes</span></h2>

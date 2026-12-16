@@ -102,7 +102,7 @@
                         <p>Guests who add “just one more Midtown stop” at lunch without telling dispatch burn the buffer they asked us to protect. Corporate car service NJ works when the itinerary is honest on the first call.</p>
 
                         <div class="ve-detail-main-img mb-40 wow fadeIn" data-wow-delay="100ms">
-                            <img src="{{ asset('assets/img/blogs/corporate-transportation-newark-nj-roadshows/corporate-transportation-newark-nj-roadshows-1.jpg') }}" alt="Corporate transportation New Jersey chauffeur ready for Newark and Edison roadshow day" class="img-fluid rounded-12 shadow-sm w-100" style="max-height: 320px; object-fit: cover">
+                            <img src="{{ asset('assets/img/blogs/corporate-transportation-newark-nj-roadshows/corporate-transportation-newark-nj-roadshows-1.jpg') }}" alt="Corporate transportation New Jersey chauffeur ready for Newark and Edison roadshow day" class="img-fluid rounded-12 shadow-sm w-100" style="max-height: 320px; object-fit: cover" loading="lazy" width="1200" height="320">
                         </div>
 
                         <h2>Airport Blocks: EWR First, Then JFK or LGA When <span>Needed</span></h2>

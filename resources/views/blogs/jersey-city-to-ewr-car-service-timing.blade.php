@@ -102,7 +102,7 @@
                         <p>Outbound leave time is one plan. Inbound is another. Arrivals need flight tracking and patience at baggage claim. Departures need curb space and a calm drop. Mixing those expectations is how travelers miss both.</p>
 
                         <div class="ve-detail-main-img mb-40 wow fadeIn" data-wow-delay="100ms">
-                            <img src="{{ asset('assets/img/blogs/jersey-city-to-ewr-car-service-timing/jersey-city-to-ewr-car-service-timing-1.webp') }}" alt="Jersey City to EWR car service chauffeur meet near Newark Liberty terminals" class="img-fluid rounded-12 shadow-sm w-100" style="max-height: 320px; object-fit: cover">
+                            <img src="{{ asset('assets/img/blogs/jersey-city-to-ewr-car-service-timing/jersey-city-to-ewr-car-service-timing-1.webp') }}" alt="Jersey City to EWR car service chauffeur meet near Newark Liberty terminals" class="img-fluid rounded-12 shadow-sm w-100" style="max-height: 320px; object-fit: cover" loading="lazy" width="1200" height="320">
                         </div>
 
                         <h2>Terminal A, B, and C Meet Notes for Arrivals vs <span>Departures</span></h2>

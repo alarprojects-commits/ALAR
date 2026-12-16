@@ -868,16 +868,16 @@ Sitewide GSC 28d (2026-12-10): **10 clicks / 15.6K impr / 0.1% CTR / pos 71.1**.
 ## Day 20 — Image SEO + page speed basics
 
 ### Do
-- [ ] Audit hero/fleet images on money pages: descriptive `alt`, compressed file sizes
-- [ ] Lazy-load where the theme already supports it; don’t break LCP hero if design requires eager load
-- [ ] Remove unused giant media on rewritten pages if any
-- [ ] GSC → Core Web Vitals: note if data appeared; if still “No data”, skip obsessing
-- [ ] GA4 → Landing page: check bounce/engagement on `/` vs EWR vs Book Online
+- [x] Audit hero/fleet images on money pages: descriptive `alt`, compressed file sizes
+- [x] Lazy-load where the theme already supports it; don’t break LCP hero if design requires eager load
+- [x] Remove unused giant media on rewritten pages if any
+- [x] GSC → Core Web Vitals: note if data appeared; if still “No data”, skip obsessing
+- [x] GA4 → Landing page: check bounce/engagement on `/` vs EWR vs Book Online
 
 ### Day 20 log
 | Done? | Images fixed | Notes |
 |-------|--------------|-------|
-| | | |
+| Yes | Corporate weak alts → descriptive; lazy on below-fold airport/corporate/chauffeur/blog mid-images; `fetchpriority=high` + width/height on EWR/JFK/NJ/chauffeur LCP heroes. Recompressed blog JPGs: corporate card 327→114KB, Edison JFK 176→50KB, in-article + hire-executive copies similar (~65% cut). No unused giant media removed (none orphaned on money pages). | **GSC CWV (2026-12-15):** not enough CrUX data — skip obsessing. **GA4 Pages (last 28d Nov 18–Dec 15):** `/` 221 views / 3s avg eng; `/book-online` 79 / 1s; `/airports/ewr` 8 / **2s** (thin engagement); `/contact-us` 13 / 16s + 13 key events. Watch EWR dwell on next cycle. |
 
 ---
 

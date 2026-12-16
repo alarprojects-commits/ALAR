@@ -64,7 +64,7 @@
                 <div class="ve-service-detail-content">
                     <div class="ve-detail-main-img mb-40 wow fadeIn" data-wow-delay="100ms">
                         <img src="{{ asset('assets/img/our-services/chauffeured-service/luxury-chauffeur-service-in-new-jersey-and-nyc.webp') }}"
-                            alt="Luxury chauffeur service in New Jersey and New York City by Alar" class="img-fluid rounded-12 shadow-sm">
+                            alt="Luxury chauffeur service in New Jersey and New York City by Alar" class="img-fluid rounded-12 shadow-sm" width="800" height="500" fetchpriority="high">
                     </div>
 
                     <div class="ve-detail-text wow fadeInUp" data-wow-delay="200ms">
@@ -163,7 +163,7 @@
                             <div class="row align-items-center">
                                 <div class="col-md-6 mb-30 wow fadeInLeft" data-wow-delay="100ms">
                                     <img src="{{ asset('assets/img/our-services/chauffeured-service/chauffeur-service-from-new-jersey-to-new-york.webp') }}" alt="Executive chauffeur service from New Jersey to New York"
-                                        class="img-fluid rounded-12 shadow-sm">
+                                        class="img-fluid rounded-12 shadow-sm" loading="lazy" width="800" height="500">
                                 </div>
                                 <div class="col-md-6 mb-30 wow fadeInRight" data-wow-delay="200ms">
                                     <h2>Chauffeur Service from New Jersey to New York</h2>

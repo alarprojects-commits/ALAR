@@ -26,7 +26,7 @@
                 <div class="col-12 col-lg-8">
                     <div class="ve-service-area-detail">
                         <div class="mb-30">
-                            <img src="{{ asset('assets/img/airports/jfk.webp') }}" alt="John F. Kennedy International Airport (JFK) car service by Alar Chauffeur Service" class="img-fluid rounded-12 shadow-sm w-100" style="max-height: 380px; object-fit: cover;">
+                            <img src="{{ asset('assets/img/airports/jfk.webp') }}" alt="John F. Kennedy International Airport (JFK) car service by Alar Chauffeur Service" class="img-fluid rounded-12 shadow-sm w-100" style="max-height: 380px; object-fit: cover;" width="1200" height="380" fetchpriority="high">
                         </div>
 
                         <div class="ve-area-intro mb-50">
