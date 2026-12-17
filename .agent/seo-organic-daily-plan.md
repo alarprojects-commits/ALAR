@@ -1011,13 +1011,11 @@ Sitewide GSC 28d (2026-12-10): **10 clicks / 15.6K impr / 0.1% CTR / pos 71.1**.
 ### Citations submitted / status (Day 26)
 | # | Platform | Status | Notes |
 |---|----------|--------|-------|
-| 1 | Edison Chamber (edisonchamber.com/contact) | Form filled — **reCAPTCHA blocks auto-submit** | Full NAP + membership/directory ask. Owner: solve captcha + Submit |
-| 2 | Brownbook | Step 1 NAP submitted → Step 2 **needs account** | Category: Limousine Service. Complete CREATE ACCOUNT + T&C |
-| 3 | Cybo | Existing listing found | https://www.cybo.com/US-biz/alar-chauffeur-service — **wrong phone (877) 677-7252**; claim + update to (201) 431-4275 |
-| 4 | Bing Places | Opened — **Microsoft sign-in required** | Owner: claim with MS account |
-| 5 | Hotfrog | Cookie accepted; Add flow login-walled | Owner: listing account |
-| — | ShowMeLocal | Page blank/unstable | Retry later |
-| — | chamberofcommerce.com | Edison directory open | Add Your Business next (account likely) |
+| 1 | Edison Chamber (edisonchamber.com/contact) | **Done** (owner) | Membership/directory ask submitted |
+| 2 | Brownbook | **Done** (owner) | Limousine Service listing completed |
+| 3 | Cybo | **Done** (owner) | Claim/update; phone corrected to (201) 431-4275 |
+| 4 | Bing Places | **Deferred** | Skip for now (owner) |
+| 5 | Hotfrog | NAP filled — **ALTCHA submit pending** | Logged in as Alar Chauffeur Service. Category: Limousines & Shuttle Services. Form ready at hotfrog.com/admin/add — click “I’m not a robot” + Add Your Business |
 
 ### NAP (canonical)
 - **Name:** ALAR Chauffeur Service
@@ -1039,7 +1037,7 @@ Sitewide GSC 28d (2026-12-10): **10 clicks / 15.6K impr / 0.1% CTR / pos 71.1**.
 ### 20-target outreach list (genuine — no blasts)
 | # | Target | Type | Why / angle | Contact path |
 |---|--------|------|-------------|--------------|
-| 1 | Edison Chamber of Commerce | Chamber | HQ city directory + membership | edisonchamber.com/contact (form filled; reCAPTCHA blocked auto-submit) |
+| 1 | Edison Chamber of Commerce | Chamber | HQ city directory + membership | edisonchamber.com/contact — **submitted** |
 | 2 | Middlesex County Regional Chamber (MCRCC) | Chamber | County reach + hotel directory peers | mcrcc.org |
 | 3 | Metuchen Chamber of Commerce | Chamber | Adjacent town / Metropark corridor | metuchenchamber.com |
 | 4 | Woodbridge Chamber / Township biz | Chamber | Iselin–Woodbridge hotel belt | woodbridgechamber.org / township site |
@@ -1085,7 +1083,7 @@ ALAR Desk
 ### Day 26 log
 | Done? | Citations submitted | Outreach emails sent |
 |-------|---------------------|----------------------|
-| Yes | 5-platform pipeline: Edison Chamber (NAP form + captcha), Brownbook (step 1 Limousine Service), Cybo claim (fix phone fix), Bing Places (MS login), Hotfrog (account). Disavow skipped. | Pitch template + 20 targets logged. Edison Chamber form prepared (no blast). Owner completes captcha/accounts. |
+| Yes | Edison Chamber **Done**; Brownbook **Done**; Cybo **Done** (phone fixed); Bing Places **deferred**; Hotfrog NAP filled (Limousines & Shuttle Services) — owner ALTCHA + submit. Disavow skipped. | Pitch + 20 targets logged. No mass emails. |
 
 ---
 
