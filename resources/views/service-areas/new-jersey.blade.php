@@ -82,7 +82,7 @@
 
                         <div class="ve-area-intro mb-50">
                             <h2>Reserved chauffeur across <span>New Jersey</span></h2>
-                            <p class="ve-lead"><a href="{{ route('home') }}" style="color: var(--ve-gold);"><b>ALAR Chauffeur Service</b></a> runs <b>New Jersey car service</b> from our Edison desk at <b>10 Fairmount Ave, Edison, NJ 08820</b>. We arrange reserved black car and Sprinter transfers with a confirmed rate before dispatch-not a curb rideshare queue.</p>
+                            <p class="ve-lead"><a href="{{ route('home') }}" style="color: var(--ve-gold);"><b>ALAR Chauffeur Service</b></a> runs <b>New Jersey car service</b>, luxury car service New Jersey, and limo service NJ from our Edison desk at <b>10 Fairmount Ave, Edison, NJ 08820</b>. We arrange reserved black car and Sprinter transfers with a confirmed rate before dispatch-not a curb rideshare queue.</p>
                             <p>Share pickup ZIP, passenger count, and flight details when you need an airport. Start here for statewide coverage, then open the airport or service primary that matches the trip and <a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book Online</b></a> or request a <a href="{{ route('free-quote') }}" style="color: var(--ve-gold);"><b>Free Quote</b></a>.</p>
                         </div>
 

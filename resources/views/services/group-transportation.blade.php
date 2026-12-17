@@ -152,7 +152,7 @@
                     <div class="ve-detail-text wow fadeInUp" data-wow-delay="200ms">
                         <span class="ve-section-tag">Logistics Perfected</span>
                         <h2>Reliable Group Transportation in New Jersey for <span>Every Occasion</span></h2>
-                        <p class="ve-lead">Stop herding five cars. Book <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>group transportation in New Jersey</b></a> with one Sprinter or coach, one chauffeur, and a confirmed rate from our Edison desk-weddings, corporate shuttles, airport parties, and events.</p>
+                        <p class="ve-lead">Stop herding five cars. Book <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>group transportation in New Jersey</b></a> or Sprinter van limo service with one Sprinter or coach, one chauffeur, and a confirmed rate from our Edison desk-weddings, corporate shuttles, airport parties, and events.</p>
 
                         <p><a href="{{ route('home') }}" style="color: var(--ve-gold);"><b>Alar Chauffeur Service</b></a> keeps your party together with punctual pickup plans. <a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book Online</b></a> or get a <a href="{{ route('free-quote') }}" style="color: var(--ve-gold);"><b>group quote</b></a> with passenger count, luggage, and stops.</p>
 

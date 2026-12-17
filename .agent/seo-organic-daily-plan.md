@@ -992,7 +992,7 @@ Sitewide GSC 28d (2026-12-10): **10 clicks / 15.6K impr / 0.1% CTR / pos 71.1**.
 ### Day 25 log
 | Done? | Tool used | Gaps listed |
 |-------|-----------|-------------|
-| Yes | Semrush Keyword Gap via Azad (Semrush 3) — ALAR vs affordablelimo.com, ewr-limo.com, lsblackcars.com (US organic). Missing 6 all EWR↔NYC; Untapped ~1.4K (filtered ewr/jfk). Ahrefs Guru login blank in Cursor browser — Semrush alone completed deliverable. | 15. Applied H2/FAQ on `/airports/ewr` + `/airports/jfk`; synced `config/seo.php` FAQ schema arrays. |
+| Yes | **Semrush Keyword Gap** (Azad Semrush 3) + **Ahrefs Content Gap** (Chrome Azad Ahrefs 2 Guru) — ALAR vs affordablelimo.com, ewr-limo.com, lsblackcars.com. Semrush: Missing 6 EWR↔NYC; Untapped ~1.4K. Ahrefs: Content Gap **170** keywords (target pos “No”; comps top 10); Site Explorer ALAR DR **4.2**, organic kw **0**, RD **725** / BL **756**. Link Intersect: **1,769** domains link comps not ALAR (many spam `.shop` — quality-filter for Day 26). | 15 Semrush + Ahrefs reinforce. Applied H2/FAQ on `/airports/ewr` + `/airports/jfk`; Ahrefs phrases on EWR (`newark airport limo`, `car service newark`, `newark to times square`), NJ (`luxury car service NJ` / `limo service NJ`), group (`sprinter van limo service`). |
 
 ---
 

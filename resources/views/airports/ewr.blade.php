@@ -63,12 +63,12 @@
                             <p>EWR is often the fastest Tri-State choice for Central and North Jersey addresses-and a strong option into Manhattan when tunnels cooperate.</p>
 
                             <h2>Car service from EWR to Manhattan &amp; NYC</h2>
-                            <p>Travelers searching for car service from EWR, car service EWR to Manhattan, or EWR to NYC book a reserved chauffeur from Terminal A, B, or C to Midtown, Downtown, Times Square hotels, and outer boroughs. Share the door address so we price tunnels, tolls, and traffic for a confirmed rate-not a metered curb quote.</p>
+                            <p>Travelers searching for car service from EWR, car service EWR to Manhattan, EWR to NYC, or Newark to Times Square book a reserved chauffeur from Terminal A, B, or C to Midtown, Downtown, Times Square hotels, and outer boroughs. Share the door address so we price tunnels, tolls, and traffic for a confirmed rate-not a metered curb quote.</p>
                             <p>Common New York drops include Manhattan hotels and offices, plus door-to-door runs labeled car service Newark to NYC or car service Newark to Manhattan. For New York State coverage beyond the airport meet, open our <a href="{{ route('service-area.new-york') }}" style="color: var(--ve-gold);"><b>New York car service</b></a> guide.</p>
 
                             <h2>Car service to EWR from NYC &amp; New Jersey</h2>
                             <p>Outbound guests book car service to EWR and limo service to EWR from Manhattan, Brooklyn, Jersey City, Edison, and Central NJ when they want a timed departure instead of a rideshare surge. We also cover car service from NYC to Newark Airport for early banks into Terminal A, B, or C.</p>
-                            <p>EWR car service and EWR limo service from our Edison desk means a confirmed vehicle and flight-aware staging-not a street-hail taxi. Statewide NJ routing sits on <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>New Jersey car service</b></a>.</p>
+                            <p>EWR car service, EWR limo service, and Newark Airport limo service from our Edison desk means a confirmed vehicle and flight-aware staging-not a street-hail taxi. Guests searching car service Newark or limousine service Newark NJ get the same reserved chauffeur for Terminal A, B, or C. Statewide NJ routing sits on <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>New Jersey car service</b></a>.</p>
 
                             <h2>Where we drive from <span>EWR</span></h2>
                             <p>We regularly run transfers between EWR and the states below. Open a state guide for counties and related airports.</p>
