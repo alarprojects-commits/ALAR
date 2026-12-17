@@ -963,22 +963,36 @@ Sitewide GSC 28d (2026-12-10): **10 clicks / 15.6K impr / 0.1% CTR / pos 71.1**.
 ## Day 25 — Azad SEO: keyword gap (Ahrefs or Semrush)
 
 ### Do
-- [ ] Azad → Ahrefs or Semrush → Site Explorer / Organic Research for:
+- [x] Azad → Ahrefs or Semrush → Site Explorer / Organic Research for:
   - `alarchauffeurservice.com`
   - 2–3 competitors from `/.agent/competitors.md` (e.g. affordablelimo.com, ewr-limo.com, lsblackcars.com)
-- [ ] Export top competitor organic keywords for EWR / JFK / NJ chauffeur
-- [ ] List **15 gaps** ALAR should target on existing primaries (not 15 new thin pages)
-- [ ] Add gaps as H2/FAQ candidates on existing Day 7–11 pages (edit, don’t spawn duplicates)
+- [x] Export top competitor organic keywords for EWR / JFK / NJ chauffeur
+- [x] List **15 gaps** ALAR should target on existing primaries (not 15 new thin pages)
+- [x] Add gaps as H2/FAQ candidates on existing Day 7–11 pages (edit, don’t spawn duplicates)
 
 ### Deliverable table
 | Keyword | Competitor ranking | ALAR primary URL | On-page action |
 |---------|--------------------|------------------|----------------|
-| | | | |
+| car service from ewr (vol 170) | affordablelimo #10 · ewr-limo #35 · lsblackcars #54 | `/airports/ewr` | H2 + FAQ |
+| car service from nyc to newark airport (140) | #22 · #73 · #66 | `/airports/ewr` | H2 outbound + FAQ |
+| car service newark to nyc (110) | #17 · #36 · #54 | `/airports/ewr` | H2 NYC corridor |
+| car service newark to manhattan (70) | #18 · #27 · #51 | `/airports/ewr` | H2 Manhattan |
+| car service ewr to manhattan (50) | #23 · #19 · #49 | `/airports/ewr` | H2 + FAQ |
+| car service new york newark airport (50) | #13 · #21 · #54 | `/airports/ewr` | Destination bullet |
+| ewr to manhattan (3.6K untapped) | ewr-limo #21 | `/airports/ewr` | H2 phrase |
+| ewr to nyc (3.6K untapped) | ewr-limo #30 | `/airports/ewr` | H2 phrase |
+| ewr car service / ewr limo service | Untapped (competitors rank) | `/airports/ewr` | Body + FAQ |
+| car service to ewr / limo service to ewr | Untapped | `/airports/ewr` | H2 outbound |
+| ewr to times square (1.3K) | ewr-limo #22 | `/airports/ewr` | Destinations list |
+| jfk to new jersey (170) | ewr-limo #21 | `/airports/jfk` | New H2 |
+| chauffeur service jfk (210) | lsblackcars #38 | `/airports/jfk` | H2 + FAQ |
+| limo to jfk (140) | affordablelimo #45 | `/airports/jfk` | FAQ expand |
+| limo service from JFK to NJ (existing FAQ strengthen) | Competitors own NJ↔JFK phrasing | `/airports/jfk` | FAQ + H2 |
 
 ### Day 25 log
 | Done? | Tool used | Gaps listed |
 |-------|-----------|-------------|
-| | | |
+| Yes | Semrush Keyword Gap via Azad (Semrush 3) — ALAR vs affordablelimo.com, ewr-limo.com, lsblackcars.com (US organic). Missing 6 all EWR↔NYC; Untapped ~1.4K (filtered ewr/jfk). Ahrefs Guru login blank in Cursor browser — Semrush alone completed deliverable. | 15. Applied H2/FAQ on `/airports/ewr` + `/airports/jfk`; synced `config/seo.php` FAQ schema arrays. |
 
 ---
 

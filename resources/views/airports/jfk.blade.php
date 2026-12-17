@@ -54,6 +54,10 @@
                             <p>Edison, Jersey City, Hoboken, Princeton, and nearby Central and North Jersey addresses are among our most booked corridors to JFK. Guests book reserved car service NJ to JFK when they want a confirmed vehicle instead of Turnpike-plus-Van Wyck uncertainty.</p>
                             <p>Share pickup ZIP, airline, flight number, and terminal so we price the real drive and stage at the right door. Statewide coverage sits on our <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>New Jersey car service</b></a> page. For leave-time buffers by town, see our support guide on <a href="{{ route('blog.car-service-nj-to-jfk-edison-jersey-city-hoboken') }}" style="color: var(--ve-gold);"><b>NJ to JFK timing</b></a>. Corporate itineraries often pair JFK with <a href="{{ route('services.corporate-transportation') }}" style="color: var(--ve-gold);"><b>corporate transportation New Jersey</b></a>; solo executives use <a href="{{ route('services.chauffeured-service') }}" style="color: var(--ve-gold);"><b>chauffeur service NJ</b></a>.</p>
 
+                            <h2>JFK to New Jersey &amp; chauffeur service JFK</h2>
+                            <p>Arrivals booking JFK to New Jersey get a reserved transfer from your terminal into Edison, Jersey City, Hoboken, Princeton, and Middlesex addresses. Chauffeur service JFK and limo to JFK for outbound trips from ALAR mean a confirmed rate and flight tracking-not a curb queue or metered taxi.</p>
+                            <p>Share the NJ drop-off city or hotel so we price tunnels, tolls, and vehicle size correctly. Private executive rides also fit <a href="{{ route('services.chauffeured-service') }}" style="color: var(--ve-gold);"><b>chauffeur service NJ</b></a>.</p>
+
                             <h2>Connecticut (Stamford, Greenwich, Fairfield) to <span>JFK</span></h2>
                             <p>Fairfield County travelers from Greenwich, Stamford, Norwalk, Westport, and nearby towns regularly book reserved transfers to JFK for international banks. Share the door address and flight details so we time I-95 / Whitestone or Throgs Neck corridors for a confirmed rate.</p>
                             <p>Statewide CT coverage sits on our <a href="{{ route('service-area.connecticut') }}" style="color: var(--ve-gold);"><b>Connecticut car service</b></a> page. For Hartford-area commercial flights, open <a href="{{ route('airports.bdl') }}" style="color: var(--ve-gold);"><b>Bradley (BDL) car service</b></a>.</p>
@@ -160,7 +164,19 @@
                                         </div>
                                         <div id="jfkFaq4" class="collapse" data-parent="#jfkFaq">
                                             <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
-                                                <p>Yes. Limo service from JFK and car service JFK to NJ are core routes. Confirm the drop-off city or hotel so we price tunnels, tolls, and vehicle size correctly.</p>
+                                                <p>Yes. Limo service from JFK, limo to JFK for departures, and car service JFK to NJ are core routes. Confirm the drop-off city or hotel so we price tunnels, tolls, and vehicle size correctly.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="card ve-faq-card">
+                                        <div class="card-header ve-faq-card-header">
+                                            <button class="btn ve-faq-toggle btn-block text-left collapsed px-4 py-3" type="button" data-toggle="collapse" data-target="#jfkFaq6">
+                                                <h3 class="m-0" style="font-size: 1.2rem; color: inherit; font-weight: 700;">Do you provide chauffeur service JFK for NJ and Tri-State guests?</h3>
+                                            </button>
+                                        </div>
+                                        <div id="jfkFaq6" class="collapse" data-parent="#jfkFaq">
+                                            <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
+                                                <p>Yes. Chauffeur service JFK and JFK to New Jersey transfers dispatch from our Edison desk with flight tracking and a confirmed rate. Share passenger count and the door address for an accurate quote.</p>
                                             </div>
                                         </div>
                                     </div>

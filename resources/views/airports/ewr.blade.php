@@ -62,6 +62,14 @@
                             <h3>NJ and NYC corridors</h3>
                             <p>EWR is often the fastest Tri-State choice for Central and North Jersey addresses-and a strong option into Manhattan when tunnels cooperate.</p>
 
+                            <h2>Car service from EWR to Manhattan &amp; NYC</h2>
+                            <p>Travelers searching for car service from EWR, car service EWR to Manhattan, or EWR to NYC book a reserved chauffeur from Terminal A, B, or C to Midtown, Downtown, Times Square hotels, and outer boroughs. Share the door address so we price tunnels, tolls, and traffic for a confirmed rate-not a metered curb quote.</p>
+                            <p>Common New York drops include Manhattan hotels and offices, plus door-to-door runs labeled car service Newark to NYC or car service Newark to Manhattan. For New York State coverage beyond the airport meet, open our <a href="{{ route('service-area.new-york') }}" style="color: var(--ve-gold);"><b>New York car service</b></a> guide.</p>
+
+                            <h2>Car service to EWR from NYC &amp; New Jersey</h2>
+                            <p>Outbound guests book car service to EWR and limo service to EWR from Manhattan, Brooklyn, Jersey City, Edison, and Central NJ when they want a timed departure instead of a rideshare surge. We also cover car service from NYC to Newark Airport for early banks into Terminal A, B, or C.</p>
+                            <p>EWR car service and EWR limo service from our Edison desk means a confirmed vehicle and flight-aware staging-not a street-hail taxi. Statewide NJ routing sits on <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>New Jersey car service</b></a>.</p>
+
                             <h2>Where we drive from <span>EWR</span></h2>
                             <p>We regularly run transfers between EWR and the states below. Open a state guide for counties and related airports.</p>
                             <div class="ve-amenities-list">
@@ -78,7 +86,8 @@
                                 <ul>
                                     <li><i class="fa fa-check"></i> Middlesex, Union, Essex, Hudson, Bergen</li>
                                     <li><i class="fa fa-check"></i> Princeton and Central Jersey</li>
-                                    <li><i class="fa fa-check"></i> Manhattan and outer boroughs</li>
+                                    <li><i class="fa fa-check"></i> Manhattan, Times Square, Midtown, and outer boroughs</li>
+                                    <li><i class="fa fa-check"></i> New York–Newark Airport door-to-door corridors</li>
                                     <li><i class="fa fa-check"></i> Pennsylvania and Connecticut connections</li>
                                 </ul>
                             </div>
@@ -160,6 +169,30 @@
                                         <div id="ewrFaq4" class="collapse" data-parent="#ewrFaq">
                                             <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
                                                 <p>Yes. Families and teams can book <a href="{{ route('services.group-transportation') }}">group transportation NJ</a> with Sprinters or larger vehicles for EWR arrivals and departures.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="card ve-faq-card">
+                                        <div class="card-header ve-faq-card-header">
+                                            <button class="btn ve-faq-toggle btn-block text-left collapsed px-4 py-3" type="button" data-toggle="collapse" data-target="#ewrFaq5">
+                                                <h3 class="m-0" style="font-size: 1.2rem; color: inherit; font-weight: 700;">Do you run car service from EWR to Manhattan or NYC?</h3>
+                                            </button>
+                                        </div>
+                                        <div id="ewrFaq5" class="collapse" data-parent="#ewrFaq">
+                                            <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
+                                                <p>Yes. Car service from EWR, car service EWR to Manhattan, and car service Newark to NYC are core routes from our Edison desk. Share the hotel or office address so we confirm the rate before dispatch.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="card ve-faq-card">
+                                        <div class="card-header ve-faq-card-header">
+                                            <button class="btn ve-faq-toggle btn-block text-left collapsed px-4 py-3" type="button" data-toggle="collapse" data-target="#ewrFaq6">
+                                                <h3 class="m-0" style="font-size: 1.2rem; color: inherit; font-weight: 700;">Can I book car service from NYC to Newark Airport?</h3>
+                                            </button>
+                                        </div>
+                                        <div id="ewrFaq6" class="collapse" data-parent="#ewrFaq">
+                                            <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
+                                                <p>Yes. Car service from NYC to Newark Airport, car service to EWR, and EWR limo service for departures are available door-to-door. Include airline, flight number, and terminal so we time the pickup for your bank.</p>
                                             </div>
                                         </div>
                                     </div>

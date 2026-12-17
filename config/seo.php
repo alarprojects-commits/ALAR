@@ -17,14 +17,17 @@ $ewrFaqs = [
     ['q' => 'What should I send for an accurate quote?', 'a' => 'Date, door-to-door addresses, passenger and bag count, airline, flight number, and terminal. That is enough to price a real EWR transfer.'],
     ['q' => 'Is this the same as a taxi or rideshare?', 'a' => 'No. Alar provides prearranged chauffeur and airport shuttle-style transfers with a confirmed rate-aligned with chauffeur service and airport shuttle service, not metered taxi or self-drive van rental.'],
     ['q' => 'Do you offer Newark Airport car service for groups?', 'a' => 'Yes. Families and teams can book group transportation NJ with Sprinters or larger vehicles for EWR arrivals and departures.'],
+    ['q' => 'Do you run car service from EWR to Manhattan or NYC?', 'a' => 'Yes. Car service from EWR, car service EWR to Manhattan, and car service Newark to NYC are core routes from our Edison desk. Share the hotel or office address so we confirm the rate before dispatch.'],
+    ['q' => 'Can I book car service from NYC to Newark Airport?', 'a' => 'Yes. Car service from NYC to Newark Airport, car service to EWR, and EWR limo service for departures are available door-to-door. Include airline, flight number, and terminal so we time the pickup for your bank.'],
 ];
 
 $jfkFaqs = [
     ['q' => 'Do you track flights into JFK?', 'a' => 'Yes. When the flight number is on the booking, dispatch follows the live arrival-including delays-so the chauffeur is staged for your terminal, not a generic airport pin.'],
     ['q' => 'What should I send for an accurate quote?', 'a' => 'Date, door-to-door addresses, passenger and bag count, airline, flight number, and terminal. That is enough to price a real JFK transfer.'],
     ['q' => 'Is this the same as a taxi or rideshare?', 'a' => 'No. Alar provides prearranged chauffeur and airport shuttle-style transfers with a confirmed rate-aligned with chauffeur service and airport shuttle service, not metered taxi or self-drive van rental.'],
-    ['q' => 'Do you offer limo service from JFK to New Jersey?', 'a' => 'Yes. Limo service from JFK and car service JFK to NJ are core routes. Confirm the drop-off city or hotel so we price tunnels, tolls, and vehicle size correctly.'],
+    ['q' => 'Do you offer limo service from JFK to New Jersey?', 'a' => 'Yes. Limo service from JFK, limo to JFK for departures, and car service JFK to NJ are core routes. Confirm the drop-off city or hotel so we price tunnels, tolls, and vehicle size correctly.'],
     ['q' => 'Do you run Stamford or Greenwich to JFK?', 'a' => 'Yes. Fairfield County pickups-including Stamford and Greenwich-are common for international JFK banks. Share the door address and flight details for a confirmed rate.'],
+    ['q' => 'Do you provide chauffeur service JFK for NJ and Tri-State guests?', 'a' => 'Yes. Chauffeur service JFK and JFK to New Jersey transfers dispatch from our Edison desk with flight tracking and a confirmed rate. Share passenger count and the door address for an accurate quote.'],
 ];
 
 $airportHubFaqs = [
