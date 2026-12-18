@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'LGA Car Service From NJ — Confirmed Rate | ALAR')
-@section('meta_description', 'Book LGA car service from Hudson, Bergen & Edison. Named terminal staging, flight tracking, confirmed rate into Queens & Manhattan. Reserve online now.')
+@section('meta_title', 'LGA Airport Transportation NJ — Confirmed Rate | ALAR')
+@section('meta_description', 'Airport transportation LGA from Hudson, Bergen & Edison. Named terminal staging, flight tracking, confirmed rate into Queens & Manhattan. Book online.')
 @section('og_image', asset('assets/img/airports/lga.webp'))
 @section('og_type', 'website')
 

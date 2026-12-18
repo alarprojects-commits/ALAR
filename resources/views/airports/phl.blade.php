@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'Philadelphia Airport Car Service (PHL) | Book Alar')
-@section('meta_description', 'Book Philadelphia airport car service (PHL) with a confirmed rate. Chauffeur transfers across Pennsylvania into New Jersey and NYC with flight tracking.')
+@section('meta_title', 'PHL Airport Transportation — Confirmed Rate | ALAR')
+@section('meta_description', 'Airport transportation Philadelphia (PHL) with a confirmed rate. Flight-tracked chauffeur across PA into New Jersey and NYC. Reserve from ALAR today.')
 @section('og_image', asset('assets/img/airports/phl.webp'))
 @section('og_type', 'website')
 

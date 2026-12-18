@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'EWR Car Service NJ — Confirmed Rate | Book ALAR')
-@section('meta_description', 'Book Newark EWR car service for Terminals A–C. Flight-tracked meet & greet from Edison, locked rate to NJ & NYC—reserved chauffeur, not Uber. Book now.')
+@section('meta_title', 'Newark Airport Car Service EWR — Confirmed Rate | ALAR')
+@section('meta_description', 'Newark Airport (EWR) car service from Edison NJ. Terminals A–C, flight tracking, meet & greet, locked rate to NJ & NYC—reserved chauffeur, not Uber. Book now.')
 @section('og_image', asset('assets/img/airports/ewr.webp'))
 @section('og_type', 'website')
 

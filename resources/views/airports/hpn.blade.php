@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'Westchester Airport Car Service (HPN): Skip the Taxi Line')
-@section('meta_description', 'Flying into White Plains? Pre-book a chauffeur at HPN with a confirmed rate. Serving Westchester, Fairfield County, Manhattan & North Jersey.')
+@section('meta_title', 'HPN Airport Car Service — White Plains | Book ALAR')
+@section('meta_description', 'Westchester (HPN) airport car service for White Plains. Flight-tracked chauffeur to Fairfield County, Manhattan & North Jersey—confirmed rate. Book now.')
 @section('og_image', asset('assets/img/airports/hpn.webp'))
 @section('og_type', 'website')
 

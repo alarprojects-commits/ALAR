@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'Wedding Limo NJ: Arrive Like the Main Event | Alar')
-@section('meta_description', 'Your big day deserves a perfect arrival. Wedding limos & guest shuttles across NJ, with elegant chauffeurs. Book online and get 10% off. Dates fill fast!')
+@section('meta_title', 'Wedding Limo Service NJ — Elegant Arrival | ALAR')
+@section('meta_description', 'Wedding limo service NJ from Edison. Ceremony timing, photo stops & guest Sprinters—elegant chauffeurs with a confirmed rate. Book your date online.')
 
 @push('schema')
 <script type="application/ld+json">

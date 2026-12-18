@@ -1094,15 +1094,66 @@ ALAR Desk
 ## Day 27 — CTR + SERP snippet polish
 
 ### Do
-- [ ] GSC → Queries with impressions > 50 and CTR = 0% → list top 20
-- [ ] Map each to a primary URL; improve title/description only on that URL
-- [ ] Brand query `alar` (high impressions / low clicks historically): ensure homepage title clearly says **ALAR Chauffeur Service** + Edison/NJ chauffeur
-- [ ] Check Google live SERP for brand + “EWR car service” (incognito)
+- [x] GSC → Queries with impressions > 50 and CTR = 0% → list top 20
+- [x] Map each to a primary URL; improve title/description only on that URL
+- [x] Brand query `alar` (high impressions / low clicks historically): ensure homepage title clearly says **ALAR Chauffeur Service** + Edison/NJ chauffeur
+- [x] Check Google live SERP for brand + “EWR car service” (incognito)
+
+### GSC baseline (28d, 2026-12-18)
+Sitewide: **7 clicks / 14.9K impr / ~0% CTR / pos 71.5**
+
+### Top 20 zero-CTR queries (impr > 50, 28d)
+| # | Query | Impr | Pos | Primary | Action |
+|---|-------|------|-----|---------|--------|
+| 1 | alar | 731 | 3.1 | `/` | Title/desc polish (brand + Edison + phone) |
+| 2 | lax car service | 248 | 87.8 | `/airports/lax` | **Deferred** (LAX rewrite later) |
+| 3 | la car service | 205 | 63.8 | `/airports/lax` | Deferred |
+| 4 | car services from lax | 161 | 91.8 | `/airports/lax` | Deferred |
+| 5 | los angeles airport car service | 157 | 88.5 | `/airports/lax` | Deferred |
+| 6 | car service to lax | 148 | 85.8 | `/airports/lax` | Deferred |
+| 7 | lax airport car service | 137 | 87.0 | `/airports/lax` | Deferred |
+| 8 | car service to lax airport | 133 | 88.5 | `/airports/lax` | Deferred |
+| 9 | car service lax | 129 | 91.1 | `/airports/lax` | Deferred |
+| 10 | lax airport pickup service | 126 | 78.0 | `/airports/lax` | Deferred |
+| 11 | lax airport car shuttle service | 122 | 78.8 | `/airports/lax` | Deferred |
+| 12 | lax pick up service | 120 | 86.0 | `/airports/lax` | Deferred |
+| 13 | car service lax to hotel | 118 | 78.7 | `/airports/lax` | Deferred |
+| 14 | lax town car service | 113 | 69.7 | `/airports/lax` | Deferred |
+| 15 | town car service from lax | 111 | 88.6 | `/airports/lax` | Deferred |
+| 16 | los angeles airport limo service | 104 | 90.4 | `/airports/lax` | Deferred |
+| 17 | lax private car service | 103 | 87.8 | `/airports/lax` | Deferred |
+| 18 | flat rate lax car service | 100 | 53.8 | `/airports/lax` | Deferred |
+| 19 | la airport limo service | 100 | 88.2 | `/airports/lax` | Deferred |
+| 20 | lax airport car service facebook | 99 | 52.9 | n/a | Skip (noise) |
+
+### Tri-State zero-CTR (28d, impr ≥ 50) — polished
+| Query | Impr | Pos | URL | New title |
+|-------|------|-----|-----|-----------|
+| alar | 731 | 3.1 | `/` | ALAR Chauffeur Service — Edison NJ \| (201) 431-4275 |
+| newark airport car service | 80 | 59.7 | `/airports/ewr` | Newark Airport Car Service EWR — Confirmed Rate \| ALAR |
+| airport transportation hpn / white plains / North Salem cluster | 61–74 | ~76 | `/airports/hpn` | HPN Airport Car Service — White Plains \| Book ALAR |
+| airport transportation philadelphia | 62 | 83.2 | `/airports/phl` | PHL Airport Transportation — Confirmed Rate \| ALAR |
+| wedding limo service nj (+ southern NJ variant) | 51–55 | ~66–72 | `/services/wedding-limo` | Wedding Limo Service NJ — Elegant Arrival \| ALAR |
+| airport transportation lga | 55 | 82.5 | `/airports/lga` | LGA Airport Transportation NJ — Confirmed Rate \| ALAR |
+| jfk car service | 51 | 70.3 | `/airports/jfk` | JFK Car Service From NJ — Flight Tracked \| Book ALAR |
+
+Also refreshed Day-22 money URLs for CTR consistency: chauffeured-service, group, airport hub, NJ service-area (Blade + `config/seo.php`).
+
+### SERP notes (2026-12-18)
+- **Brand `alar` (bare):** polluted by pesticide/stock results — not a clean brand SERP. **`alar chauffeur service`:** ALAR homepage ranks #1 but Google still shows **stale** title (`Book Tri-State Black Car Now`); live HTML already had Day-22 title — Day-27 phone title should help after reindex.
+- **`EWR car service`:** ALAR not in top organic; competitors lead with from-$ / flat-rate / meet & greet (RoolDrive, RideSoHo, GO Shuttle, SIXT, ewr-limo). EWR title now leads with **Newark Airport Car Service** + confirmed rate.
 
 ### Day 27 log
 | Query | URL | New title |
 |-------|-----|-----------|
-| | | |
+| alar | `/` | ALAR Chauffeur Service — Edison NJ \| (201) 431-4275 |
+| newark airport car service | `/airports/ewr` | Newark Airport Car Service EWR — Confirmed Rate \| ALAR |
+| jfk car service | `/airports/jfk` | JFK Car Service From NJ — Flight Tracked \| Book ALAR |
+| airport transportation lga | `/airports/lga` | LGA Airport Transportation NJ — Confirmed Rate \| ALAR |
+| airport transportation hpn / white plains | `/airports/hpn` | HPN Airport Car Service — White Plains \| Book ALAR |
+| airport transportation philadelphia | `/airports/phl` | PHL Airport Transportation — Confirmed Rate \| ALAR |
+| wedding limo service nj | `/services/wedding-limo` | Wedding Limo Service NJ — Elegant Arrival \| ALAR |
+| chauffeur / group / NJ / airport hub | primaries | Synced second-pass CTR titles (see blades) |
 
 ---
 

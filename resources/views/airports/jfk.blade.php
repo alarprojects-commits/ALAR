@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'JFK Car Service From NJ — Confirmed Rate | ALAR')
-@section('meta_description', 'Book JFK car service from NJ & Fairfield County. Terminal staging, flight tracking, meet & greet, confirmed rate—no surge. Reserve from the Edison desk.')
+@section('meta_title', 'JFK Car Service From NJ — Flight Tracked | Book ALAR')
+@section('meta_description', 'JFK car service from New Jersey & Fairfield County. Named terminal staging, flight tracking, meet & greet—confirmed rate, no surge. Reserve from Edison.')
 @section('og_image', asset('assets/img/airports/jfk.webp'))
 @section('og_type', 'website')
 

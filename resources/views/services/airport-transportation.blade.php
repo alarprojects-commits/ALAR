@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'Airport Car Service NJ: JFK LGA EWR | Book ALAR')
-@section('meta_description', 'Airport car service NJ hub: compare JFK, LGA & EWR, then book flight-tracked meet & greet with a confirmed rate from Edison. Reserve your transfer online.')
+@section('meta_title', 'Airport Chauffeur Service NJ — JFK LGA EWR | ALAR')
+@section('meta_description', 'Airport chauffeur service NJ: compare JFK, LGA & EWR, then book flight-tracked meet & greet at a confirmed rate from Edison. Reserve your transfer online.')
 
 @push('schema')
 <script type="application/ld+json">

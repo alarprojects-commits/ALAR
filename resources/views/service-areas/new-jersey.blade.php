@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'NJ Black Car & Airport Chauffeur | ALAR Edison')
-@section('meta_description', 'Book NJ black car from Edison: EWR, JFK, LGA & TEB corridors with a confirmed rate—reserved chauffeur, not rideshare. Get a quote or reserve online today.')
+@section('meta_title', 'NJ Chauffeur & Black Car — Airports | ALAR Edison')
+@section('meta_description', 'New Jersey chauffeur & black car from Edison: EWR, JFK, LGA & TEB corridors with a confirmed rate—reserved chauffeur, not rideshare. Quote or book today.')
 @section('og_image', asset('assets/img/service-areas/new-jersey.webp'))
 @section('og_type', 'website')
 

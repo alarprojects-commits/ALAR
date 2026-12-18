@@ -1,6 +1,6 @@
 @extends('main')
-@section('meta_title', 'Chauffeur Service NJ — Reserved Black Car | ALAR')
-@section('meta_description', 'Chauffeur service New Jersey for airports, hotels & roadshow days. Reserved black car from Edison with a confirmed rate—not rideshare. Book or get a quote.')
+@section('meta_title', 'Chauffeur Service NJ — Black Car From Edison | ALAR')
+@section('meta_description', 'Chauffeur service NJ for airports, hotels & roadshows. Reserved black car from Edison with a confirmed rate—private chauffeur, not rideshare. Get a quote.')
 @section('content')
 
 <!-- ===== PAGE HERO ===== -->
