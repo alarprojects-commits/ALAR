@@ -1160,15 +1160,23 @@ Also refreshed Day-22 money URLs for CTR consistency: chauffeured-service, group
 ## Day 28 — GA4 cleanup for SEO decisions
 
 ### Do
-- [ ] Confirm Organic Search key events (quote/book) fire
-- [ ] Mark important events if not already (generate_lead / form submit)
-- [ ] Create a simple Explore or note: Landing page × Session source = Organic Search
-- [ ] Compare engagement: Organic Search vs Direct (Organic should stay higher quality)
+- [x] Confirm Organic Search key events (quote/book) fire
+- [x] Mark important events if not already (generate_lead / form submit)
+- [x] Create a simple Explore or note: Landing page × Session source = Organic Search
+- [x] Compare engagement: Organic Search vs Direct (Organic should stay higher quality)
 
 ### Day 28 log
+**GA4 Last 28 days (Nov 20–Dec 17, 2026):** Traffic acquisition 524 sess. Organic Search **15** sess (2.86%; Day 1 baseline was 23). Direct 488 (93%). Organic Social 17. Referral 2. Cross-network 1. Unassigned 1.
+
+**Key events:** `generate_lead` already a key event (stream data). Other marked keys with no stream: `close_convert_lead`, `purchase`, `qualify_lead`. All **13** 28d key events = `generate_lead`, and **100%** of those fired on `/contact-us` (12 users). Organic Search: **1** `generate_lead` on `/contact-us`. Quote and book **do not** fire key events: `/free-quote` 11 page_views / 0 `generate_lead`; `/book-online` 78 page_views / 0 `generate_lead`. `start_booking` 4 (click intent, not a key event; 0 Organic Search). `form_submit` 1 on `/contact-us` (0 Organic Search) — **not** a key event. Viewer rights: Create event disabled; key-event stars `aria-disabled`. Could not mark `form_submit`. Live HTML/repo have no `generate_lead` snippet; GTM only has the standard event-name constant. Booking stays inside the mylimobiz iframe, so completed bookings are untracked in GA4.
+
+**Organic Search landings (note; Explore save not required):** 15 sess / 8 users / 6 new / 3s / 1 key / 6.67% key rate. `/` 12 (80%) / 1 key; `/book-online` 1 / 0 key / 15s; `(not set)` 1 / 0; `/airports/ewr` 1 / 0s / 0. Zero organic landings on `/free-quote`, `/contact-us`, `/airports/bos`, `/airports/teb`, `/blog`. All-users landings: `/` 231 / 5 key; `/book-online` 71 / 0 / 0s; `/free-quote` 8 / 0; `/contact-us` 7 / 8 key / 23s; `/airports/ewr` 8 / 0 / 2s.
+
+**Engagement:** Organic Search **26.67%** engaged (4/15) vs Direct **5.94%**. Organic quality holds. Avg engagement time Organic 3s vs site 4s. Organic sessions still low (15 vs Day 1 baseline 23). Direct share is inflated (likely bots/dev).
+
 | Done? | Key events working? | Notes |
 |-------|---------------------|-------|
-| | | |
+| Yes | Partial — contact `generate_lead` only; quote/book key events do **not** fire | Organic 15 sess / 26.67% eng vs Direct 5.94%. Organic landings mostly `/`. Viewer cannot star `form_submit`. Next tracking gap: fire `generate_lead` on quote/contact success + booking iframe. |
 
 ---
 
