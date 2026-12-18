@@ -1183,30 +1183,34 @@ Also refreshed Day-22 money URLs for CTR consistency: chauffeured-service, group
 ## Day 29 — Full QA crawl of money URLs
 
 ### Do
-- [ ] Click every primary URL live — 200 OK, no noindex by mistake
-- [ ] Canonical = self
-- [ ] Sitemap contains them
-- [ ] No duplicate title tags across primaries
-- [ ] Robots.txt still clean
-- [ ] Fix anything broken from earlier days
+- [x] Click every primary URL live — 200 OK, no noindex by mistake
+- [x] Canonical = self
+- [x] Sitemap contains them
+- [x] No duplicate title tags across primaries
+- [x] Robots.txt still clean
+- [x] Fix anything broken from earlier days
 
 ### Day 29 checklist table
 | URL | 200 | Indexed (GSC) | Unique title | Canonical OK |
 |-----|-----|---------------|--------------|--------------|
-| `/` | | | | |
-| `/airports/ewr` | | | | |
-| `/airports/jfk` | | | | |
-| `/airports/lga` | | | | |
-| `/airports/lax` | | | | |
-| `/service-areas/new-jersey` | | | | |
-| `/services/airport-transportation` | | | | |
-| `/services/chauffeured-service` | | | | |
-| `/services/group-transportation` | | | | |
+| `/` | Yes | Yes | Yes — `ALAR Chauffeur Service Edison NJ \| Book or Call` | Yes — `https://alarchauffeurservice.com` |
+| `/airports/ewr` | Yes | Yes | Yes — `EWR Car Service NJ — Confirmed Rate \| Book ALAR` | Yes |
+| `/airports/jfk` | Yes | Yes | Yes — `JFK Car Service From NJ — Confirmed Rate \| ALAR` | Yes |
+| `/airports/lga` | Yes | Yes | Yes — `LGA Car Service From NJ — Confirmed Rate \| ALAR` | Yes |
+| `/airports/lax` | Yes | Yes | Yes — `LAX Airport Car Service - Flat-Rate Los Angeles \| Alar` | Yes |
+| `/service-areas/new-jersey` | Yes | Yes | Yes — `NJ Black Car & Airport Chauffeur \| ALAR Edison` | Yes |
+| `/services/airport-transportation` | Yes | Yes | Yes — `Airport Car Service NJ: JFK LGA EWR \| Book ALAR` | Yes |
+| `/services/chauffeured-service` | Yes | Yes | Yes — `Chauffeur Service NJ — Reserved Black Car \| ALAR` | Yes |
+| `/services/group-transportation` | Yes | Yes | Yes — `Group Transportation NJ Sprinters \| Book ALAR Now` | Yes |
 
 ### Day 29 log
+**Live crawl (2026-12-18):** All 9 primaries returned **200**, `index, follow`, one `<h1>`, canonical = self. Homepage canonical and sitemap `<loc>` are `https://alarchauffeurservice.com` (no trailing slash). Sitemap index + child maps 200; all 9 locs present (`lastmod` 2026-12-16). Live `robots.txt` matches repo: Allow `/`; Disallow wp/spam/tag/category/author/search/`?item`; Sitemap listed. GSC URL Inspection: **URL is on Google / Page is indexed** for all 9. Live titles are unique (9/9).
+
+**Earlier-day notes:** No crawl/canonical/noindex/sitemap/robots defect to patch in code. Live HTML still serves **Day 22** titles; repo Day 27 titles (`96ede26`) are not on production — cPanel pull/deploy still required. Days 23–24 West Coast/LAS-SEA remain deferred after the Tri-State bookings pivot. Day 28 GA4 quote/book `generate_lead` gap unchanged.
+
 | Done? | Issues fixed | Notes |
 |-------|--------------|-------|
-| | | |
+| Yes | None on live 200 / canonical / sitemap / robots / duplicate titles / GSC index | Deploy lag: Day 27 titles not live. Pull cPanel after this log, then re-check titles. Days 23–24 still deferred. |
 
 ---
 
