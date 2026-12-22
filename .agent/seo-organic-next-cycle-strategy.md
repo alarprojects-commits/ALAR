@@ -217,32 +217,60 @@ Also:
 
 ## Cycle B baseline (fill on Week 1 from Day 30)
 
+Filled **2026-12-19** from Day 30 scorecard. Cycle B Week 1 started **2026-12-22**.
+
 | KPI | Day 30 / Cycle B start | Date |
 |-----|------------------------|------|
-| GSC clicks (28d) | | |
-| GSC impressions (28d) | | |
-| GSC CTR | | |
-| GSC avg position (context only) | | |
-| GA Organic Search sessions (28d) | | |
-| Indexed / Not indexed | | |
-| EWR sample pos | | |
-| JFK sample pos | | |
-| LGA sample pos | | |
-| LAX sample pos | | |
-| Ahrefs DR | | |
-| Ahrefs organic keywords | | |
-| Ahrefs referring domains | | |
+| GSC clicks (28d) | 7 | 2026-12-19 (GSC Nov 19–Dec 16) |
+| GSC impressions (28d) | 14.9K | 2026-12-19 |
+| GSC CTR | ~0% (7 / 14.9K) | 2026-12-19 |
+| GSC avg position (context only) | 71.5 | 2026-12-19 |
+| GA Organic Search sessions (28d) | 12 (2.51% of 479) | 2026-12-19 (GA Nov 21–Dec 18) |
+| Indexed / Not indexed | 50 / 2.12K | 2026-12-19 (GSC Pages last update 12/14) |
+| EWR sample pos | 70.9 (539 impr / 1 click) | 2026-12-19 |
+| JFK sample pos | 75.7 (446 impr / 0 click) | 2026-12-19 |
+| LGA sample pos | 72.6 (574 impr / 0 click) | 2026-12-19 |
+| LAX sample pos | 80.7 (8,373 impr / 0 click) | 2026-12-19 |
+| Ahrefs DR | not refreshed this session (Dec snapshot ≈ 6) | — |
+| Ahrefs organic keywords | not refreshed this session (Dec snapshot ≈ 0) | — |
+| Ahrefs referring domains | not refreshed this session (Dec snapshot ≈ 722) | — |
 
 ### Top 20 impression→click gaps (Week 1)
 
+**GSC window 2026-12-22:** Last 28 days **Nov 23–Dec 20, 2026**. Sitewide **6 clicks / 13.1K impr / 0% CTR / pos 70.9**. Day 30 lock stays the Cycle B baseline; this table is the Week 1 work queue. Sitewide top 50 queries are almost all LAX + brand `alar` (762 impr @3.2). Tri-State rows below come from primary-URL query filters. LAX stays deferred.
+
 | # | Query / page | Impr | Clicks | Pos | Primary URL | Action |
 |---|--------------|------|--------|-----|-------------|--------|
-| 1 | | | | | | |
-| 2 | | | | | | |
-| 3 | | | | | | |
-| 4 | | | | | | |
-| 5 | | | | | | |
-| … | | | | | | |
+| 1 | alar | 762 | 0 | 3.2 | `/` | Day 27 phone title is live; wait recrawl. Do not chase pesticide/stock SERP noise. |
+| 2 | airport transportation hpn | 83 | 0 | 76.3 | `/airports/hpn` | Deepen HPN/White Plains coverage on the existing page after EWR/JFK/LGA. Skip `hpn taxi`. |
+| 3 | newark airport car service | 62 | 0 | 67.8 | `/airports/ewr` | Weeks 3–5: H2/FAQ + Edison/NJ corridors. Keep Newark blog as support. |
+| 4 | pleasantville, ny airport transportation | 61 | 0 | 60.4 | `/airports/hpn` | Add Westchester corridor copy on HPN; no new town URL. |
+| 5 | airport transportation north salem | 60 | 0 | 75.8 | `/airports/hpn` | Same HPN corridor block. |
+| 6 | airport transportation lga | 54 | 0 | 82.3 | `/airports/lga` | Weeks 3–5: NJ pickup + inclusions. Do not let airport-transportation hub steal this query. |
+| 7 | airport car service white plains | 54 | 0 | 80.6 | `/airports/hpn` | White Plains block + confirmed-rate framing. |
+| 8 | jfk car service | 44 | 0 | 72.3 | `/airports/jfk` | Weeks 3–5: NJ↔JFK intent, flight tracking, meet & greet. |
+| 9 | laguardia car service | 40 | 0 | 70.0 | `/airports/lga` | Match LGA / LaGuardia naming in H2/FAQ. Skip cab/taxi variants. |
+| 10 | westchester airport car service | 36 | 0 | 70.7 | `/airports/hpn` | Cover Westchester synonym on HPN. |
+| 11 | laguardia airport car service | 33 | 0 | 67.5 | `/airports/lga` | Same LGA primary. |
+| 12 | ewr car service | 29 | 0 | 65.9 | `/airports/ewr` | Keep EWR code + Newark naming; Day 27 title already live. |
+| 13 | jfk airport car service | 26 | 0 | 88.2 | `/airports/jfk` | Same JFK primary; still page 8+. |
+| 14 | lga car service | 25 | 0 | 69.6 | `/airports/lga` | Same LGA primary. |
+| 15 | car service to jfk airport | 24 | 0 | 84.5 | `/airports/jfk` | Pickup-to-JFK copy on JFK page. |
+| 16 | `/services/wedding-limo` | 210 | 0 | 60.7 | `/services/wedding-limo` | Day 27 title live; wait recrawl before another rewrite. |
+| 17 | `/airports/phl` | 527 | 0 | 68.9 | `/airports/phl` | Watch only until Tri-State hubs move. |
+| 18 | `/service-areas/new-jersey` | 168 | 0 | 69.3 | `/service-areas/new-jersey` | Support hub: stronger links into EWR/JFK/LGA + chauffeur/group. |
+| 19 | lax car service | 207 | 0 | 87.7 | `/airports/lax` | **Deferred** Phase 3. Do not expand LAX while Tri-State CTR is 0. |
+| 20 | la car service | 188 | 0 | 63.5 | `/airports/lax` | **Deferred**. |
+
+### Week 1 log (2026-12-22)
+- Cycle B baseline remains Day 30 lock (2026-12-19).
+- Fresh GSC 28d (Nov 23–Dec 20): 6 clicks / 13.1K impr / 0% / pos 70.9. Homepage 5 clicks / 895 impr @5.2. `/book-online` 2 / 60 @35.2. EWR 0 / 456 @70.4 (the Day 30 EWR click dropped out of this window).
+- Top pages: LAX 7,400 @80.3; HPN 829 @74.4; PHL 527 @68.9; LGA 505 @72.2; JFK 366 @74.5; wedding 210 @60.7; NJ 168 @69.3; chauffeured 127 @71.1; airport hub 76 @72.4; group 45 @54.3.
+- Indexing last update **12/18/26**: Indexed **50**, not indexed **1.62K**. 404 **128** (Day 30 was 187); robots **1,450** (was 1,872); crawled-not-indexed **3**; 5xx 0; 403 0. No crawl regression.
+- Live crawl: robots + sitemap index/child maps 200; 9 primaries still 200 / `index, follow` / Day 27 titles. `/wp-admin`, `/shop`, `/xmlrpc.php` return 410. `/wp-login.php` was 404 because the spam regex missed the `.php` suffix — regex updated in `routes/web.php` (needs live deploy).
+- Ahrefs: MCP unavailable this session. DR/KW/RD stay at the December snapshot.
+- GSC Request indexing completed for remaining Day 27 primaries: airport hub, chauffeured-service, group-transportation.
+- **Next:** Weeks 3–5 primary reinforcement. Do not start new blogs or LAX rewrite yet.
 
 ---
 

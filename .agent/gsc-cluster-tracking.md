@@ -59,7 +59,19 @@ For each money query, confirm one dominant URL. If two URLs share impressions, s
 | 2026-12-16 | Airport svc | 67.7 | 0 | 107 impr |
 | 2026-12-16 | CA support | 71.3 | 0 | 98 impr (Day 1 was 487@53.4 ≈ −80%) |
 | 2026-12-16 | LAX (watch) | 80.9 | 0 | 8,273 impr — Phase 3 next (Day 22) |
+| 2026-12-19 | EWR | 70.9 | 1 | Primary 539 impr; `newark airport car service` EWR 68@68.1 vs blog 16@28.1 — primary owns volume, blog still better pos |
+| 2026-12-19 | JFK | 75.7 | 0 | 446 impr; `jfk car service` primary 50@71.5; ≤25 miss |
+| 2026-12-19 | LGA | 72.6 | 0 | 574 impr |
+| 2026-12-19 | NJ chauffeur | NJ 71.0 / chauffeured 70.7 | 0 / 0 | NJ 210; chauffeured 157 |
+| 2026-12-19 | Group NJ | 59.1 | 0 | 47 impr; ≤20 miss |
+| 2026-12-19 | Airport svc | 68.0 | 0 | Hub 109 impr |
+| 2026-12-19 | CA support | 70.4 | 0 | 98 impr (Day 1 was 487@53.4) |
+| 2026-12-19 | LAX (watch) | 80.7 | 0 | 8,373 impr — Phase 3 still deferred until Tri-State moves |
 
 **Biweekly checklist (2026-12-10):** Group NJ ≤20 ❌ · Chauffeur top-10/CTR ❌ · EWR ≤20 ❌ · JFK ≤25 ❌ · LAX 80s→40s ❌ (still ~81)
 
 **Biweekly checklist (2026-12-16):** Group NJ ≤20 ❌ · Chauffeur top-10/CTR ❌ · EWR ≤20 ❌ · JFK ≤25 ❌ · LAX 80s→40s ❌ (~80.9) · CA drop confirmed → proceed Phase 3
+
+**Day 30 cluster check (2026-12-19):** Group NJ ≤20 ❌ · Chauffeur top-10/CTR ❌ · EWR ≤20 ❌ · JFK ≤25 ❌ · LAX 80s→40s ❌ (~80.7)
+
+**Week 1 refresh (2026-12-22, GSC Nov 23–Dec 20):** EWR 456@70.4 / 0 clicks · JFK 366@74.5 / 0 · LGA 505@72.2 / 0 · NJ 168@69.3 / chauffeured 127@71.1 · Group 45@54.3 · Airport hub 76@72.4 · LAX 7,400@80.3. Gates still missed. Top 20 queue lives in `seo-organic-next-cycle-strategy.md`.

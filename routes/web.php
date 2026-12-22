@@ -280,7 +280,7 @@ Route::fallback(function () {
     // Bot / legacy CMS probes - never real Alar pages. 410 helps Google drop them faster than 404.
     $spam = [
         '#^/shop(/|$)#i',
-        '#^/wp-(admin|content|includes|json|login|v2)(/|$)#i',
+        '#^/wp-(admin|content|includes|json|login|v2)(/|$|\\.php$)#i',
         '#^/wordpress(/|$)#i',
         '#^/wp(/|$)#i',
         '#\\.aspx$#i',

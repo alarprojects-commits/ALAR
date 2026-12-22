@@ -1193,54 +1193,89 @@ Also refreshed Day-22 money URLs for CTR consistency: chauffeured-service, group
 ### Day 29 checklist table
 | URL | 200 | Indexed (GSC) | Unique title | Canonical OK |
 |-----|-----|---------------|--------------|--------------|
-| `/` | Yes | Yes | Yes — `ALAR Chauffeur Service Edison NJ \| Book or Call` | Yes — `https://alarchauffeurservice.com` |
-| `/airports/ewr` | Yes | Yes | Yes — `EWR Car Service NJ — Confirmed Rate \| Book ALAR` | Yes |
-| `/airports/jfk` | Yes | Yes | Yes — `JFK Car Service From NJ — Confirmed Rate \| ALAR` | Yes |
-| `/airports/lga` | Yes | Yes | Yes — `LGA Car Service From NJ — Confirmed Rate \| ALAR` | Yes |
+| `/` | Yes | Yes | Yes — `ALAR Chauffeur Service — Edison NJ \| (201) 431-4275` | Yes — `https://alarchauffeurservice.com` |
+| `/airports/ewr` | Yes | Yes | Yes — `Newark Airport Car Service EWR — Confirmed Rate \| ALAR` | Yes |
+| `/airports/jfk` | Yes | Yes | Yes — `JFK Car Service From NJ — Flight Tracked \| Book ALAR` | Yes |
+| `/airports/lga` | Yes | Yes | Yes — `LGA Airport Transportation NJ — Confirmed Rate \| ALAR` | Yes |
 | `/airports/lax` | Yes | Yes | Yes — `LAX Airport Car Service - Flat-Rate Los Angeles \| Alar` | Yes |
-| `/service-areas/new-jersey` | Yes | Yes | Yes — `NJ Black Car & Airport Chauffeur \| ALAR Edison` | Yes |
-| `/services/airport-transportation` | Yes | Yes | Yes — `Airport Car Service NJ: JFK LGA EWR \| Book ALAR` | Yes |
-| `/services/chauffeured-service` | Yes | Yes | Yes — `Chauffeur Service NJ — Reserved Black Car \| ALAR` | Yes |
-| `/services/group-transportation` | Yes | Yes | Yes — `Group Transportation NJ Sprinters \| Book ALAR Now` | Yes |
+| `/service-areas/new-jersey` | Yes | Yes | Yes — `NJ Chauffeur & Black Car — Airports \| ALAR Edison` | Yes |
+| `/services/airport-transportation` | Yes | Yes | Yes — `Airport Chauffeur Service NJ — JFK LGA EWR \| ALAR` | Yes |
+| `/services/chauffeured-service` | Yes | Yes | Yes — `Chauffeur Service NJ — Black Car From Edison \| ALAR` | Yes |
+| `/services/group-transportation` | Yes | Yes | Yes — `Group Transportation NJ Sprinters — Confirmed Rate` | Yes |
 
 ### Day 29 log
-**Live crawl (2026-12-18):** All 9 primaries returned **200**, `index, follow`, one `<h1>`, canonical = self. Homepage canonical and sitemap `<loc>` are `https://alarchauffeurservice.com` (no trailing slash). Sitemap index + child maps 200; all 9 locs present (`lastmod` 2026-12-16). Live `robots.txt` matches repo: Allow `/`; Disallow wp/spam/tag/category/author/search/`?item`; Sitemap listed. GSC URL Inspection: **URL is on Google / Page is indexed** for all 9. Live titles are unique (9/9).
+**Live crawl (2026-12-18):** All 9 primaries returned **200**, `index, follow`, one `<h1>`, canonical = self. Homepage canonical and sitemap `<loc>` are `https://alarchauffeurservice.com` (no trailing slash). Sitemap index + child maps 200; all 9 locs present (`lastmod` 2026-12-16). Live `robots.txt` matches repo: Allow `/`; Disallow wp/spam/tag/category/author/search/`?item`; Sitemap listed. GSC URL Inspection: **URL is on Google / Page is indexed** for all 9. Live titles were unique (9/9) but still Day 22 copy.
 
-**Earlier-day notes:** No crawl/canonical/noindex/sitemap/robots defect to patch in code. Live HTML still serves **Day 22** titles; repo Day 27 titles (`96ede26`) are not on production — cPanel pull/deploy still required. Days 23–24 West Coast/LAS-SEA remain deferred after the Tri-State bookings pivot. Day 28 GA4 quote/book `generate_lead` gap unchanged.
+**Live re-check after cPanel pull (2026-12-19):** All 9 primaries still **200**, `index, follow`, canonical = self. Day 27 titles (`96ede26`) now match live HTML 9/9. Extra Day 27 pages HPN / PHL / wedding titles also match. Live `robots.txt` still clean.
+
+**GSC Request indexing (2026-12-19 / 2026-12-22):** `/`, EWR, JFK, LGA, NJ requested 2026-12-19. Airport hub, chauffeured-service, and group-transportation requested 2026-12-22. All nine remained **Page is indexed**.
+
+**Earlier-day notes:** No crawl/canonical/noindex/sitemap/robots defect to patch in code. Days 23–24 West Coast/LAS-SEA remain deferred after the Tri-State bookings pivot. Day 28 GA4 quote/book `generate_lead` gap unchanged.
 
 | Done? | Issues fixed | Notes |
 |-------|--------------|-------|
-| Yes | None on live 200 / canonical / sitemap / robots / duplicate titles / GSC index | Deploy lag: Day 27 titles not live. Pull cPanel after this log, then re-check titles. Days 23–24 still deferred. |
+| Yes | Day 27 titles now live after cPanel pull | Crawl/canonical/sitemap/robots still clean. Remaining: Google SERP titles lag until recrawl. Days 23–24 still deferred. |
 
 ---
 
 ## Day 30 — Month scorecard + next 30-day plan seed
 
 ### Do
-- [ ] GSC 28d vs Day 1 baseline (clicks, impressions, CTR)
-- [ ] Per-cluster positions (EWR, JFK, LGA, NJ, LAX)
-- [ ] GA Organic Search sessions 28d vs baseline
-- [ ] Indexed count vs not indexed (404/robots should trend down over weeks — not overnight)
-- [ ] Write **Top 5 wins** and **Top 5 remaining gaps**
-- [ ] Seed next month priorities (example): more CT town corridors, PHL/BOS depth, digital PR, more group NJ content
-- [ ] Hand off to **Cycle B**: open `/.agent/seo-organic-next-cycle-strategy.md` and paste this scorecard into Cycle B baseline (do not start Cycle B until Day 30 is done)
+- [x] GSC 28d vs Day 1 baseline (clicks, impressions, CTR)
+- [x] Per-cluster positions (EWR, JFK, LGA, NJ, LAX)
+- [x] GA Organic Search sessions 28d vs baseline
+- [x] Indexed count vs not indexed (404/robots should trend down over weeks — not overnight)
+- [x] Write **Top 5 wins** and **Top 5 remaining gaps**
+- [x] Seed next month priorities (example): more CT town corridors, PHL/BOS depth, digital PR, more group NJ content
+- [x] Hand off to **Cycle B**: open `/.agent/seo-organic-next-cycle-strategy.md` and paste this scorecard into Cycle B baseline (do not start Cycle B until Day 30 is done)
 
 ### Month scorecard
+**Windows (2026-12-19):** GSC Performance Last 28 days **Nov 19–Dec 16, 2026**. GA4 Traffic acquisition Last 28 days **Nov 21–Dec 18, 2026**. GSC Pages last update **12/14/26**. Day 1 lock was GSC Oct 26–Nov 22 / GA Oct 28–Nov 24.
+
 | KPI | Day 1 | Day 30 | Δ |
 |-----|-------|--------|---|
-| GSC clicks (28d) | | | |
-| GSC impressions (28d) | | | |
-| GSC CTR | | | |
-| GA Organic sessions (28d) | | | |
-| Indexed pages | | | |
-| EWR sample pos | | | |
-| JFK sample pos | | | |
-| LAX sample pos | | | |
+| GSC clicks (28d) | 11 | 7 | −4 |
+| GSC impressions (28d) | 12.5K | 14.9K | +2.4K |
+| GSC CTR | 0.1% | ~0% (7 / 14.9K) | down |
+| GA Organic sessions (28d) | 23 (5.04% of 456) | 12 (2.51% of 479) | −11 |
+| Indexed pages | 42 / not indexed 8.92K | 50 / not indexed 2.12K | +8 indexed; −6.80K not indexed |
+| EWR sample pos | 68.3 (455 impr / 1 click) | 70.9 (539 impr / 1 click) | +2.6 worse |
+| JFK sample pos | 76.8 (490 impr / 0 click) | 75.7 (446 impr / 0 click) | −1.1 better |
+| LAX sample pos | 82.3 (5,761 impr / 0 click) | 80.7 (8,373 impr / 0 click) | −1.6 better; impr still waste |
+
+**Cluster / page positions (GSC 28d, Day 30):** LGA **72.6** (574 impr / 0); NJ service-area **71.0** (210 / 0); chauffeured **70.7** (157 / 0); group **59.1** (47 / 0); airport hub **68.0** (109 / 0); `/` **5.7** (863 / 5); HPN **74.3** (958 / 0); PHL **69.6** (585 / 0); CA support **70.4** (98 / 0).
+
+**Query samples:** `car service ewr` 1 click / 6 impr @75 on `/airports/ewr`. `newark airport car service` 0 / 80 @59.7 — EWR primary 68 impr @68.1 vs Newark blog 16 @28.1 (blog still better pos; primary now owns volume). `jfk car service` 0 / 51 @70.3 — JFK primary 50 @71.5.
+
+**Indexing reasons (not indexed 2.12K):** robots 1,872; 404 **187** (Day 1 was 6,763); redirect 24; alternate canonical 13; noindex 1; crawled-not-indexed 19; 5xx 0; 403 0.
+
+**GA4 channels (Nov 21–Dec 18):** Organic Search **12** (google/organic 11 + search.google.com/referral 1) / Direct 446 (93.11%) / Organic Social 17 / Referral 2 / Cross-network 1 / Unassigned 1. Organic engaged 2 of 12 google/organic sessions. Direct share still inflated.
+
+### Top 5 wins
+1. Crawl waste collapsed: not indexed **8.92K → 2.12K**; 404 **6,763 → 187**; indexed **42 → 50**.
+2. All 9 money URLs live-clean: 200, `index, follow`, canonical self, unique titles; Day 27 CTR titles now on production after cPanel pull.
+3. Newark blog cannibal eased: Day 1 blog 635 impr @59.6 → Day 30 blog **104 impr**; `newark airport car service` volume now sits on `/airports/ewr`.
+4. California support impressions **487 → 98**; West Coast waste is lower on the CA hub even while LAX primary impressions grew.
+5. Homepage still converts the few organic clicks: `/` 5 clicks / 863 impr @5.7; `car service ewr` still produces the only Tri-State click.
+
+### Top 5 remaining gaps
+1. Clicks **11 → 7** and CTR **0.1% → ~0%**. Brand `alar` still ~731 impr near pos 3 with 0 clicks; SERP title lag until recrawl.
+2. Page-2 targets missed: EWR **70.9**, JFK **75.7**, LGA **72.6**, NJ **71.0**, group **59.1**. None of the biweekly cluster gates passed.
+3. LAX still Phase-3 waste: **8,373 impr / 0 clicks / pos 80.7** (Day 1 was 5,761 @82.3).
+4. GA Organic Search **23 → 12**. Direct is 93% of 479 sessions. Quote/book still do not fire `generate_lead`.
+5. Ahrefs footprint unrefreshed this session (baseline DR ≈ 6 / organic KW ≈ 0). Days 23–24 West Coast/LAS-SEA remain deferred.
+
+### Next-month seed (Cycle B, do not start until this scorecard is closed)
+- Weeks 1–2: impression→click harvest on Tri-State primaries after Day 27 titles recrawl; GSC top 50 queries; Ahrefs refresh.
+- Weeks 3–5: reinforce `/airports/ewr`, `/airports/jfk`, `/airports/lga`, NJ airport/chauffeur/group hubs. Hold LAX CTR/meta until Tri-State moves.
+- Weeks 6–7: 2–3 support blogs that link up; CT corridor + cruise depth if hubs are not cannibalizing.
+- Weeks 8–9: digital PR / high-trust citations / GBP hygiene; ignore RD count.
+- Tracking: fire `generate_lead` on quote/contact success + booking iframe. Keep Days 23–24 LAS/SEA deferred.
 
 ### Day 30 log
 | Done? | Next month focus |
 |-------|------------------|
-| | |
+| Yes | Cycle B baseline pasted. Start Week 1 impression harvest on EWR/JFK/LGA/NJ after SERP recrawl of Day 27 titles. Clicks and organic sessions are down vs Day 1; crawl hygiene and live titles are the month’s real wins. |
 
 ---
 
