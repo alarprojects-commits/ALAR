@@ -267,7 +267,7 @@ Filled **2026-12-19** from Day 30 scorecard. Cycle B Week 1 started **2026-12-22
 - Fresh GSC 28d (Nov 23–Dec 20): 6 clicks / 13.1K impr / 0% / pos 70.9. Homepage 5 clicks / 895 impr @5.2. `/book-online` 2 / 60 @35.2. EWR 0 / 456 @70.4 (the Day 30 EWR click dropped out of this window).
 - Top pages: LAX 7,400 @80.3; HPN 829 @74.4; PHL 527 @68.9; LGA 505 @72.2; JFK 366 @74.5; wedding 210 @60.7; NJ 168 @69.3; chauffeured 127 @71.1; airport hub 76 @72.4; group 45 @54.3.
 - Indexing last update **12/18/26**: Indexed **50**, not indexed **1.62K**. 404 **128** (Day 30 was 187); robots **1,450** (was 1,872); crawled-not-indexed **3**; 5xx 0; 403 0. No crawl regression.
-- Live crawl: robots + sitemap index/child maps 200; 9 primaries still 200 / `index, follow` / Day 27 titles. `/wp-admin`, `/shop`, `/xmlrpc.php` return 410. `/wp-login.php` was 404 because the spam regex missed the `.php` suffix — regex updated in `routes/web.php` (needs live deploy).
+- Live crawl: robots + sitemap index/child maps 200; 9 primaries still 200 / `index, follow` / Day 27 titles. `/wp-admin`, `/shop`, `/xmlrpc.php` return 410. `/wp-login.php` was 404 because the spam regex missed the `.php` suffix — regex updated in `routes/web.php`. **Live re-check 2026-12-22 after cPanel pull:** `/wp-login.php` returns **410 Gone**.
 - Ahrefs: MCP unavailable this session. DR/KW/RD stay at the December snapshot.
 - GSC Request indexing completed for remaining Day 27 primaries: airport hub, chauffeured-service, group-transportation.
 - **Next:** Weeks 3–5 primary reinforcement. Do not start new blogs or LAX rewrite yet.
