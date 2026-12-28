@@ -212,9 +212,9 @@
                                     <div class="row">
                                         <div class="col-md-6">
                                             <ul>
-                                                <li><i class="fa fa-check"></i> <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>Newark Liberty (EWR)</b></a></li>
-                                                <li><i class="fa fa-check"></i> <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>John F. Kennedy (JFK)</b></a></li>
-                                                <li><i class="fa fa-check"></i> <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LaGuardia (LGA)</b></a></li>
+                                                <li><i class="fa fa-check"></i> <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>Newark Airport car service (EWR)</b></a></li>
+                                                <li><i class="fa fa-check"></i> <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK car service from NJ</b></a></li>
+                                                <li><i class="fa fa-check"></i> <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LGA airport transportation</b></a></li>
                                             </ul>
                                         </div>
                                         <div class="col-md-6">

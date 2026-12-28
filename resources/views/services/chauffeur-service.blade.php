@@ -86,7 +86,7 @@
                                 <li><i class="fa fa-check"></i> No surge-rate locked when you confirm the trip</li>
                             </ul>
                         </div>
-                        <p class="mb-30">Airport primaries: <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>EWR</b></a>, <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK</b></a>, <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LGA</b></a>. Or open the <a href="{{ route('services.airport-transportation') }}" style="color: var(--ve-gold);"><b>airport transportation</b></a> hub.</p>
+                        <p class="mb-30">Airport primaries: <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>Newark Airport car service</b></a>, <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK car service from NJ</b></a>, <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LGA airport transportation</b></a>. Or open the <a href="{{ route('services.airport-transportation') }}" style="color: var(--ve-gold);"><b>airport transportation</b></a> hub.</p>
 
                         <div class="row mt-40 mb-40">
                             <div class="col-md-6 mb-30">
@@ -211,9 +211,9 @@
                                 <div class="ve-amenities-list mt-30 wow fadeInUp" data-wow-delay="300ms">
                                     <div class="row">
                                         <ul>
-                                            <li><i class="fa fa-check"></i> <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK airport car service</b></a> to NJ and NYC</li>
-                                            <li><i class="fa fa-check"></i> <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>Newark Airport (EWR) car service</b></a></li>
-                                            <li><i class="fa fa-check"></i> <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LaGuardia (LGA) car service</b></a></li>
+                                            <li><i class="fa fa-check"></i> <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK car service from NJ</b></a> to NJ and NYC</li>
+                                            <li><i class="fa fa-check"></i> <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>Newark Airport car service</b></a></li>
+                                            <li><i class="fa fa-check"></i> <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LGA airport transportation</b></a></li>
                                             <li><i class="fa fa-check"></i> Meet and greet, luggage help, and confirmed rates</li>
                                         </ul>
                                     </div>

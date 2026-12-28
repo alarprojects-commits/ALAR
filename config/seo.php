@@ -19,6 +19,7 @@ $ewrFaqs = [
     ['q' => 'Do you offer Newark Airport car service for groups?', 'a' => 'Yes. Families and teams can book group transportation NJ with Sprinters or larger vehicles for EWR arrivals and departures.'],
     ['q' => 'Do you run car service from EWR to Manhattan or NYC?', 'a' => 'Yes. Car service from EWR, car service EWR to Manhattan, and car service Newark to NYC are core routes from our Edison desk. Share the hotel or office address so we confirm the rate before dispatch.'],
     ['q' => 'Can I book car service from NYC to Newark Airport?', 'a' => 'Yes. Car service from NYC to Newark Airport, car service to EWR, and EWR limo service for departures are available door-to-door. Include airline, flight number, and terminal so we time the pickup for your bank.'],
+    ['q' => 'Do you offer EWR car service from Edison and Central NJ?', 'a' => 'Yes. Newark Airport car service and EWR car service from Edison, Metuchen, Woodbridge, and nearby Middlesex addresses are reserved chauffeur trips with Terminal A, B, or C staging and a confirmed rate.'],
 ];
 
 $jfkFaqs = [
@@ -26,8 +27,19 @@ $jfkFaqs = [
     ['q' => 'What should I send for an accurate quote?', 'a' => 'Date, door-to-door addresses, passenger and bag count, airline, flight number, and terminal. That is enough to price a real JFK transfer.'],
     ['q' => 'Is this the same as a taxi or rideshare?', 'a' => 'No. Alar provides prearranged chauffeur and airport shuttle-style transfers with a confirmed rate-aligned with chauffeur service and airport shuttle service, not metered taxi or self-drive van rental.'],
     ['q' => 'Do you offer limo service from JFK to New Jersey?', 'a' => 'Yes. Limo service from JFK, limo to JFK for departures, and car service JFK to NJ are core routes. Confirm the drop-off city or hotel so we price tunnels, tolls, and vehicle size correctly.'],
-    ['q' => 'Do you run Stamford or Greenwich to JFK?', 'a' => 'Yes. Fairfield County pickups-including Stamford and Greenwich-are common for international JFK banks. Share the door address and flight details for a confirmed rate.'],
     ['q' => 'Do you provide chauffeur service JFK for NJ and Tri-State guests?', 'a' => 'Yes. Chauffeur service JFK and JFK to New Jersey transfers dispatch from our Edison desk with flight tracking and a confirmed rate. Share passenger count and the door address for an accurate quote.'],
+    ['q' => 'Do you run Stamford or Greenwich to JFK?', 'a' => 'Yes. Fairfield County pickups-including Stamford and Greenwich-are common for international JFK banks. Share the door address and flight details for a confirmed rate.'],
+    ['q' => 'Do you offer JFK car service from New Jersey?', 'a' => 'Yes. JFK car service from NJ, car service to JFK from NJ, and car service from NJ to JFK dispatch from our Edison desk with flight tracking and a confirmed rate. Share the pickup ZIP, terminal, and flight number.'],
+    ['q' => 'Can you pick up in Manhattan for a JFK transfer?', 'a' => 'Yes. Manhattan hotel and office pickups to JFK, and JFK arrivals back to Manhattan, are reserved chauffeur trips with a confirmed rate. Include the door address, airline, flight number, and terminal.'],
+];
+
+$lgaFaqs = [
+    ['q' => 'Do you track flights into LGA?', 'a' => 'Yes. When the flight number is on the booking, dispatch follows the live arrival-including delays-so the chauffeur is staged for your terminal, not a generic airport pin.'],
+    ['q' => 'What should I send for an accurate quote?', 'a' => 'Date, door-to-door addresses, passenger and bag count, airline, flight number, and terminal. That is enough to price a real LGA transfer.'],
+    ['q' => 'Is this the same as a taxi or rideshare?', 'a' => 'No. Alar provides prearranged chauffeur and airport shuttle-style transfers with a confirmed rate-aligned with chauffeur service and airport shuttle service, not metered taxi or self-drive van rental.'],
+    ['q' => 'When should I choose LGA instead of JFK or EWR?', 'a' => 'Choose LGA when your ticket lands there and the drive from your door beats the other hubs. Compare terminal and corridor details on our JFK and EWR guides, then book the airport on the ticket.'],
+    ['q' => 'Do you offer LaGuardia car service from New Jersey?', 'a' => 'Yes. LaGuardia car service, LGA car service, and airport transportation LGA from Hudson, Bergen, Essex, and Edison are reserved chauffeur trips with named terminal staging and a confirmed rate.'],
+    ['q' => 'Can I book airport transportation LGA into Manhattan or Queens?', 'a' => 'Yes. Arrivals can book airport transportation LGA to Manhattan or Queens hotels, and departures from those doors back to LaGuardia. Share the terminal, flight number, and door address.'],
 ];
 
 $airportHubFaqs = [
@@ -216,7 +228,7 @@ return [
             'keywords' => 'car service NJ to LGA, LGA airport car service, LaGuardia car service, LaGuardia airport transfer, car service to LaGuardia, Edison to LGA car service',
             'service_type' => 'Airport shuttle service',
             'area_served' => $triState,
-            'faqs' => $airportFaqs,
+            'faqs' => $lgaFaqs,
             'crumbs' => [
                 ['label' => 'Airports', 'url' => '/airports'],
                 ['label' => 'LaGuardia'],

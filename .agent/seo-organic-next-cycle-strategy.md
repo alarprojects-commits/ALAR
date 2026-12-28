@@ -272,6 +272,15 @@ Filled **2026-12-19** from Day 30 scorecard. Cycle B Week 1 started **2026-12-22
 - GSC Request indexing completed for remaining Day 27 primaries: airport hub, chauffeured-service, group-transportation.
 - **Next:** Weeks 3–5 primary reinforcement. Do not start new blogs or LAX rewrite yet.
 
+### Monday check + Weeks 3–5 start (2026-12-28)
+- GSC 7d **Dec 20–26**: **2 clicks / 1.13K impr / 0.2% CTR / pos 60.2**. Clicks: homepage 1 / 165 @3.4 and `/book-online` 1 / 2 @12.0. Days: Dec 21 and Dec 25.
+- GSC 28d **Nov 29–Dec 26**: **5 clicks / 10.3K / 0% / pos 68.5**. Homepage 4 / 864 @4.4. `/book-online` 2 / 50.
+- Gate URLs still **0 clicks**. 7d pages: EWR **0 / 1 @6.0**; JFK **0 / 17 @57.5**; LGA **0 / 18 @62.4**. 28d pages: EWR **0 / 298 @69.4**; JFK **0 / 231 @70.8**; LGA **0 / 339 @71.2**. Query clusters 28d: newark **0 / 214 @69.8**; ewr **0 / 95 @65.9**; jfk **0 / 278 @68.6**; lga **0 / 135 @71.7**. 7d newark queries collapsed to **0 / 2**.
+- Indexing last update **12/25/26**: Indexed **50**, not indexed **1.11K**. 404 **117**; robots **953**; 5xx **0**; crawled-not-indexed **3**.
+- URL Inspection: EWR / JFK / LGA indexed. Last crawl still **Dec 19, 2026**. SERP titles: EWR and LGA Day 27 titles live; JFK SERP is showing the H1, not the Day 27 meta title.
+- GA **Dec 21–27**: Organic Search **4** sessions / **0** key events. GA **Nov 30–Dec 27**: Organic Search **10** / 543 sessions / **0** key events.
+- Weeks 3–5 started on local primaries: EWR/JFK/LGA H2+FAQ, JFK H1 aligned to NJ intent, hub/NJ/chauffeur/group anchors including remaining corridor/list links. Live pull still required before Request indexing. LAX, new blogs, ads, and GMB unchanged.
+
 ---
 
 ## Cycle B scorecard (Week 12)

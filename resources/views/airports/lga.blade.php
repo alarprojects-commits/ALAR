@@ -50,8 +50,11 @@
                             </div>
                             <p class="mt-20"><a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book Online</b></a> or get a <a href="{{ route('free-quote') }}" style="color: var(--ve-gold);"><b>Free Quote</b></a> for your LGA transfer.</p>
 
+                            <h2>LaGuardia car service and airport transportation <span>LGA</span></h2>
+                            <p>This is the primary page for <b>LaGuardia car service</b>, <b>LGA car service</b>, and <b>airport transportation LGA</b>. Multi-airport comparisons stay on the <a href="{{ route('services.airport-transportation') }}" style="color: var(--ve-gold);"><b>airport transportation</b></a> hub; named LaGuardia terminal staging lives here.</p>
+
                             <h2>New Jersey &amp; Tri-State pickups to <span>LGA</span></h2>
-                            <p>Hudson, Bergen, Essex, and Middlesex travelers book car service NJ to LGA when LaGuardia is the right ticket and they want a confirmed vehicle instead of bridge-and-tunnel guesswork. Edison and Central Jersey guests often compare LGA with EWR on the same itinerary.</p>
+                            <p>Hudson, Bergen, Essex, and Middlesex travelers book <b>LaGuardia car service</b>, <b>LGA car service</b>, and <b>airport transportation LGA</b> when LaGuardia is the right ticket and they want a confirmed vehicle instead of bridge-and-tunnel guesswork. Edison and Central Jersey guests often compare LGA with EWR on the same itinerary.</p>
                             <p>Share pickup ZIP, airline, flight number, and terminal so we price the real drive and stage at the right door. Statewide coverage sits on our <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>New Jersey car service</b></a> page. Corporate itineraries often pair LGA with <a href="{{ route('services.corporate-transportation') }}" style="color: var(--ve-gold);"><b>corporate transportation New Jersey</b></a>; solo executives use <a href="{{ route('services.chauffeured-service') }}" style="color: var(--ve-gold);"><b>chauffeur service NJ</b></a>.</p>
 
                             <h2>Airport pickup and meet points at <span>LGA</span></h2>
@@ -154,6 +157,30 @@
                                         <div id="lgaFaq4" class="collapse" data-parent="#lgaFaq">
                                             <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
                                                 <p>Choose LGA when your ticket lands there and the drive from your door beats the other hubs. Compare terminal and corridor details on our <a href="{{ route('airports.jfk') }}">JFK</a> and <a href="{{ route('airports.ewr') }}">EWR</a> guides, then book the airport on the ticket.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="card ve-faq-card">
+                                        <div class="card-header ve-faq-card-header">
+                                            <button class="btn ve-faq-toggle btn-block text-left collapsed px-4 py-3" type="button" data-toggle="collapse" data-target="#lgaFaq5">
+                                                <h3 class="m-0" style="font-size: 1.2rem; color: inherit; font-weight: 700;">Do you offer LaGuardia car service from New Jersey?</h3>
+                                            </button>
+                                        </div>
+                                        <div id="lgaFaq5" class="collapse" data-parent="#lgaFaq">
+                                            <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
+                                                <p>Yes. LaGuardia car service, LGA car service, and airport transportation LGA from Hudson, Bergen, Essex, and Edison are reserved chauffeur trips with named terminal staging and a confirmed rate.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="card ve-faq-card">
+                                        <div class="card-header ve-faq-card-header">
+                                            <button class="btn ve-faq-toggle btn-block text-left collapsed px-4 py-3" type="button" data-toggle="collapse" data-target="#lgaFaq6">
+                                                <h3 class="m-0" style="font-size: 1.2rem; color: inherit; font-weight: 700;">Can I book airport transportation LGA into Manhattan or Queens?</h3>
+                                            </button>
+                                        </div>
+                                        <div id="lgaFaq6" class="collapse" data-parent="#lgaFaq">
+                                            <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
+                                                <p>Yes. Arrivals can book airport transportation LGA to Manhattan or Queens hotels, and departures from those doors back to LaGuardia. Share the terminal, flight number, and door address.</p>
                                             </div>
                                         </div>
                                     </div>

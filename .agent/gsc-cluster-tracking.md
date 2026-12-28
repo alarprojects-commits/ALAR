@@ -75,3 +75,15 @@ For each money query, confirm one dominant URL. If two URLs share impressions, s
 **Day 30 cluster check (2026-12-19):** Group NJ ≤20 ❌ · Chauffeur top-10/CTR ❌ · EWR ≤20 ❌ · JFK ≤25 ❌ · LAX 80s→40s ❌ (~80.7)
 
 **Week 1 refresh (2026-12-22, GSC Nov 23–Dec 20):** EWR 456@70.4 / 0 clicks · JFK 366@74.5 / 0 · LGA 505@72.2 / 0 · NJ 168@69.3 / chauffeured 127@71.1 · Group 45@54.3 · Airport hub 76@72.4 · LAX 7,400@80.3. Gates still missed. Top 20 queue lives in `seo-organic-next-cycle-strategy.md`.
+
+| Date | Cluster | Avg pos (sample) | Clicks | Notes |
+|------|---------|------------------|--------|-------|
+| 2026-12-28 | EWR | 69.4 | 0 | 28d Nov 29–Dec 26: primary 298 impr. 7d collapsed to 1 impr @6.0. newark queries 214@69.8 / 0. |
+| 2026-12-28 | JFK | 70.8 | 0 | 28d primary 231 impr. 7d 17@57.5. jfk queries 278@68.6 / 0. SERP title currently H1, not Day 27 meta. |
+| 2026-12-28 | LGA | 71.2 | 0 | 28d primary 339 impr. 7d 18@62.4. lga queries 135@71.7 / 0. |
+| 2026-12-28 | NJ chauffeur | NJ 61.5 / chauffeured 70.4 | 0 / 0 | NJ 102 impr; chauffeured 87. |
+| 2026-12-28 | Group NJ | 51.7 | 0 | 44 impr; ≤20 miss. |
+| 2026-12-28 | Airport svc | 73.7 | 0 | Hub 56 impr @73.7. |
+| 2026-12-28 | LAX (watch) | 79.0 | 0 | 5,854 impr — still deferred. |
+
+**Monday cluster check (2026-12-28, GSC Nov 29–Dec 26):** Group NJ ≤20 ❌ · Chauffeur top-10/CTR ❌ · EWR ≤20 ❌ · JFK ≤25 ❌ · LAX 80s→40s ❌ (~79.0). Weeks 3–5 started because EWR/JFK/LGA still 0 clicks.

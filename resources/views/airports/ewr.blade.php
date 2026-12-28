@@ -50,8 +50,11 @@
                             </div>
                             <p class="mt-20"><a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book Online</b></a> or get a <a href="{{ route('free-quote') }}" style="color: var(--ve-gold);"><b>Free Quote</b></a> for your EWR transfer.</p>
 
+                            <h2>Newark Airport car service and <span>EWR</span> car service</h2>
+                            <p>This is the primary page for <b>Newark Airport car service</b> and <b>EWR car service</b> from our Edison desk. Guests book a reserved chauffeur to or from Newark Liberty with flight tracking, meet and greet, and a confirmed rate-not a rideshare curb queue.</p>
+
                             <h2>Edison &amp; Central NJ to <span>EWR</span></h2>
-                            <p>Edison, Metuchen, Woodbridge, New Brunswick, and nearby Middlesex addresses are among our most booked corridors to Newark Liberty. Jersey City, Hoboken, and North Jersey travelers also book private car service to EWR when they want a confirmed vehicle instead of a taxi line.</p>
+                            <p>Edison, Metuchen, Woodbridge, New Brunswick, and nearby Middlesex addresses are among our most booked corridors for <b>Newark Airport car service</b> and <b>EWR car service</b>. Jersey City, Hoboken, and North Jersey travelers also book private car service to EWR when they want a confirmed vehicle instead of a taxi line.</p>
                             <p>Share pickup ZIP, airline, flight number, and terminal so we price the real drive and stage at Terminal A, B, or C-not a generic curb pin. Statewide coverage sits on our <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>New Jersey car service</b></a> page. Corporate itineraries often pair EWR with <a href="{{ route('services.corporate-transportation') }}" style="color: var(--ve-gold);"><b>corporate transportation New Jersey</b></a>; solo executives use <a href="{{ route('services.chauffeured-service') }}" style="color: var(--ve-gold);"><b>chauffeur service NJ</b></a>.</p>
 
                             <h2>Airport pickup and meet points at <span>EWR</span></h2>
@@ -193,6 +196,18 @@
                                         <div id="ewrFaq6" class="collapse" data-parent="#ewrFaq">
                                             <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
                                                 <p>Yes. Car service from NYC to Newark Airport, car service to EWR, and EWR limo service for departures are available door-to-door. Include airline, flight number, and terminal so we time the pickup for your bank.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="card ve-faq-card">
+                                        <div class="card-header ve-faq-card-header">
+                                            <button class="btn ve-faq-toggle btn-block text-left collapsed px-4 py-3" type="button" data-toggle="collapse" data-target="#ewrFaq7">
+                                                <h3 class="m-0" style="font-size: 1.2rem; color: inherit; font-weight: 700;">Do you offer EWR car service from Edison and Central NJ?</h3>
+                                            </button>
+                                        </div>
+                                        <div id="ewrFaq7" class="collapse" data-parent="#ewrFaq">
+                                            <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
+                                                <p>Yes. Newark Airport car service and EWR car service from Edison, Metuchen, Woodbridge, and nearby Middlesex addresses are reserved chauffeur trips with Terminal A, B, or C staging and a confirmed rate.</p>
                                             </div>
                                         </div>
                                     </div>

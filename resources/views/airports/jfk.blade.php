@@ -9,8 +9,8 @@
         <div class="container">
             <div class="ve-hero-simple-content">
                 <span class="ve-section-tag">Airport Guides</span>
-                <h1>JFK Airport Car Service From Our Edison Desk</h1>
-                <p>Reserve a chauffeur for JFK arrivals and departures-flight tracking, terminal-specific meet points, and a confirmed rate before dispatch.</p>
+                <h1>JFK Car Service From NJ</h1>
+                <p>Reserve a chauffeur for JFK arrivals and departures from New Jersey and Manhattan-flight tracking, terminal-specific meet points, and a confirmed rate before dispatch from our Edison desk.</p>
                 <div class="ve-hero-ctas">
                     <a href="{{ route('book-online') }}" class="ve-btn-primary">Book Online</a>
                     <a href="{{ route('free-quote') }}" class="ve-btn-outline">Free Quote</a>
@@ -50,9 +50,13 @@
                             </div>
                             <p class="mt-20"><a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book Online</b></a> or get a <a href="{{ route('free-quote') }}" style="color: var(--ve-gold);"><b>Free Quote</b></a> for your JFK transfer.</p>
 
-                            <h2>New Jersey to <span>JFK</span></h2>
-                            <p>Edison, Jersey City, Hoboken, Princeton, and nearby Central and North Jersey addresses are among our most booked corridors to JFK. Guests book reserved car service NJ to JFK when they want a confirmed vehicle instead of Turnpike-plus-Van Wyck uncertainty.</p>
-                            <p>Share pickup ZIP, airline, flight number, and terminal so we price the real drive and stage at the right door. Statewide coverage sits on our <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>New Jersey car service</b></a> page. For leave-time buffers by town, see our support guide on <a href="{{ route('blog.car-service-nj-to-jfk-edison-jersey-city-hoboken') }}" style="color: var(--ve-gold);"><b>NJ to JFK timing</b></a>. Corporate itineraries often pair JFK with <a href="{{ route('services.corporate-transportation') }}" style="color: var(--ve-gold);"><b>corporate transportation New Jersey</b></a>; solo executives use <a href="{{ route('services.chauffeured-service') }}" style="color: var(--ve-gold);"><b>chauffeur service NJ</b></a>.</p>
+                            <h2>JFK car service from <span>New Jersey</span></h2>
+                            <p>Travelers searching <b>JFK car service</b>, <b>car service to JFK from NJ</b>, or <b>car service from NJ to JFK</b> book a reserved chauffeur from our Edison desk. Edison, Jersey City, Hoboken, Princeton, and nearby Central and North Jersey addresses are among our most booked corridors. Guests choose car service NJ to JFK when they want a confirmed vehicle instead of Turnpike-plus-Van Wyck uncertainty.</p>
+                            <p>Share pickup ZIP, airline, flight number, and terminal so we price the real drive and stage at the right door. Edison to JFK airport runs are timed from the door, not a citywide average. Statewide coverage sits on our <a href="{{ route('service-area.new-jersey') }}" style="color: var(--ve-gold);"><b>New Jersey car service</b></a> page. For leave-time buffers by town, see our support guide on <a href="{{ route('blog.car-service-nj-to-jfk-edison-jersey-city-hoboken') }}" style="color: var(--ve-gold);"><b>NJ to JFK timing</b></a>. Corporate itineraries often pair JFK with <a href="{{ route('services.corporate-transportation') }}" style="color: var(--ve-gold);"><b>corporate transportation New Jersey</b></a>; solo executives use <a href="{{ route('services.chauffeured-service') }}" style="color: var(--ve-gold);"><b>chauffeur service NJ</b></a>.</p>
+
+                            <h2>Manhattan pickup for <span>JFK</span> car service</h2>
+                            <p>Manhattan hotels and offices book JFK car service when they want a timed lobby pickup and a confirmed rate into the terminal. Share the street address, airline, and flight number so we plan Midtown, Downtown, or Upper Manhattan traffic into JFK without a curb scramble. Arrivals can reverse the same corridor from the named JFK terminal back to the Manhattan door.</p>
+                            <p>This JFK page stays the booking primary. Timing notes for that corridor live on our support guide for <a href="{{ route('blog.car-service-to-jfk-from-manhattan') }}" style="color: var(--ve-gold);"><b>Manhattan to JFK timing</b></a>.</p>
 
                             <h2>JFK to New Jersey &amp; chauffeur service JFK</h2>
                             <p>Arrivals booking JFK to New Jersey get a reserved transfer from your terminal into Edison, Jersey City, Hoboken, Princeton, and Middlesex addresses. Chauffeur service JFK and limo to JFK for outbound trips from ALAR mean a confirmed rate and flight tracking-not a curb queue or metered taxi.</p>
@@ -189,6 +193,30 @@
                                         <div id="jfkFaq5" class="collapse" data-parent="#jfkFaq">
                                             <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
                                                 <p>Yes. Fairfield County pickups-including Stamford and Greenwich-are common for international JFK banks. Share the door address and flight details for a confirmed rate.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="card ve-faq-card">
+                                        <div class="card-header ve-faq-card-header">
+                                            <button class="btn ve-faq-toggle btn-block text-left collapsed px-4 py-3" type="button" data-toggle="collapse" data-target="#jfkFaq7">
+                                                <h3 class="m-0" style="font-size: 1.2rem; color: inherit; font-weight: 700;">Do you offer JFK car service from New Jersey?</h3>
+                                            </button>
+                                        </div>
+                                        <div id="jfkFaq7" class="collapse" data-parent="#jfkFaq">
+                                            <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
+                                                <p>Yes. JFK car service from NJ, car service to JFK from NJ, and car service from NJ to JFK dispatch from our Edison desk with flight tracking and a confirmed rate. Share the pickup ZIP, terminal, and flight number.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="card ve-faq-card">
+                                        <div class="card-header ve-faq-card-header">
+                                            <button class="btn ve-faq-toggle btn-block text-left collapsed px-4 py-3" type="button" data-toggle="collapse" data-target="#jfkFaq8">
+                                                <h3 class="m-0" style="font-size: 1.2rem; color: inherit; font-weight: 700;">Can you pick up in Manhattan for a JFK transfer?</h3>
+                                            </button>
+                                        </div>
+                                        <div id="jfkFaq8" class="collapse" data-parent="#jfkFaq">
+                                            <div class="card-body ve-faq-card-body pt-0 px-4 pb-4">
+                                                <p>Yes. Manhattan hotel and office pickups to JFK, and JFK arrivals back to Manhattan, are reserved chauffeur trips with a confirmed rate. Include the door address, airline, flight number, and terminal.</p>
                                             </div>
                                         </div>
                                     </div>

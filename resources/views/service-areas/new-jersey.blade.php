@@ -83,7 +83,7 @@
                         <div class="ve-area-intro mb-50">
                             <h2>Reserved chauffeur across <span>New Jersey</span></h2>
                             <p class="ve-lead"><a href="{{ route('home') }}" style="color: var(--ve-gold);"><b>ALAR Chauffeur Service</b></a> runs <b>New Jersey car service</b>, luxury car service New Jersey, and limo service NJ from our Edison desk at <b>10 Fairmount Ave, Edison, NJ 08820</b>. We arrange reserved black car and Sprinter transfers with a confirmed rate before dispatch-not a curb rideshare queue.</p>
-                            <p>Share pickup ZIP, passenger count, and flight details when you need an airport. Start here for statewide coverage, then open the airport or service primary that matches the trip and <a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book Online</b></a> or request a <a href="{{ route('free-quote') }}" style="color: var(--ve-gold);"><b>Free Quote</b></a>.</p>
+                            <p>Share pickup ZIP, passenger count, and flight details when you need an airport. Start here for statewide coverage, then open <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>Newark Airport car service</b></a>, <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK car service from NJ</b></a>, or <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LGA airport transportation</b></a>, plus <a href="{{ route('services.chauffeured-service') }}" style="color: var(--ve-gold);"><b>chauffeur service NJ</b></a> and <a href="{{ route('services.group-transportation') }}" style="color: var(--ve-gold);"><b>group transportation NJ</b></a>. Then <a href="{{ route('book-online') }}" style="color: var(--ve-gold);"><b>Book Online</b></a> or request a <a href="{{ route('free-quote') }}" style="color: var(--ve-gold);"><b>Free Quote</b></a>.</p>
                         </div>
 
                         <div class="ve-area-description">
@@ -107,10 +107,10 @@
                             <p>Shortest core corridor from our desk. Use the primary <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>Newark Airport car service</b></a> page for Terminals A, B, and C.</p>
 
                             <h3>NJ → JFK</h3>
-                            <p>International banks and long-haul luggage. Book through <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK airport car service</b></a> for NJ corridors and leave-time context.</p>
+                            <p>International banks and long-haul luggage. Book through <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK car service from NJ</b></a> for NJ corridors and leave-time context.</p>
 
                             <h3>NJ → LGA</h3>
-                            <p>Domestic and short-haul tickets into Queens. Start on <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LaGuardia airport car service</b></a> for named terminal staging.</p>
+                            <p>Domestic and short-haul tickets into Queens. Start on <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LGA airport transportation</b></a> for named terminal staging.</p>
 
                             <h3>North Jersey → TEB</h3>
                             <p>Private aviation FBOs at Teterboro. Coordinate on our <a href="{{ route('airports.teb') }}" style="color: var(--ve-gold);"><b>Teterboro (TEB) car service</b></a> guide. Compare all hubs on the <a href="{{ route('services.airport-transportation') }}" style="color: var(--ve-gold);"><b>airport transportation</b></a> page.</p>
@@ -118,9 +118,9 @@
                             <h2>Airports we serve from <span>New Jersey</span></h2>
                             <div class="ve-amenities-list">
                                 <ul>
-                                    <li><i class="fa fa-check"></i> <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>Newark Liberty (EWR)</b></a></li>
-                                    <li><i class="fa fa-check"></i> <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK</b></a></li>
-                                    <li><i class="fa fa-check"></i> <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LaGuardia (LGA)</b></a></li>
+                                    <li><i class="fa fa-check"></i> <a href="{{ route('airports.ewr') }}" style="color: var(--ve-gold);"><b>Newark Airport car service</b></a></li>
+                                    <li><i class="fa fa-check"></i> <a href="{{ route('airports.jfk') }}" style="color: var(--ve-gold);"><b>JFK car service from NJ</b></a></li>
+                                    <li><i class="fa fa-check"></i> <a href="{{ route('airports.lga') }}" style="color: var(--ve-gold);"><b>LGA airport transportation</b></a></li>
                                     <li><i class="fa fa-check"></i> <a href="{{ route('airports.teb') }}" style="color: var(--ve-gold);"><b>Teterboro (TEB)</b></a></li>
                                     <li><i class="fa fa-check"></i> <a href="{{ route('airports.hpn') }}" style="color: var(--ve-gold);"><b>Westchester (HPN)</b></a></li>
                                     <li><i class="fa fa-check"></i> Nearby: <a href="{{ route('airports.phl') }}" style="color: var(--ve-gold);"><b>PHL</b></a> · <a href="{{ route('airports.bdl') }}" style="color: var(--ve-gold);"><b>BDL</b></a> · <a href="{{ route('airports.index') }}" style="color: var(--ve-gold);"><b>all airport guides</b></a></li>
