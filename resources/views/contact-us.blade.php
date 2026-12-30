@@ -1,6 +1,6 @@
 @extends('main')
 @section('meta_title', 'Contact Alar: Talk to a Real Dispatcher 24/7 | Edison NJ')
-@section('meta_description', 'Need a ride now or a quote for later? Call (201) 431-4275 or send a request. Our Edison, NJ desk confirms every booking before dispatch, day or night.')
+@section('meta_description', 'Need a ride now or a quote for later? Call (201) 431-4320 or send a request. Our Edison, NJ desk confirms every booking before dispatch, day or night.')
 
 @push('schema')
 <script type="application/ld+json">

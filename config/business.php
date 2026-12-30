@@ -5,7 +5,7 @@ return [
     'legal_name' => 'ALAR Chauffeur Service',
     'url' => 'https://alarchauffeurservice.com',
     'email' => env('EMAIL_ADDRESS', 'limo@alarchauffeurservice.com'),
-    'telephone' => env('CONTACT_NUMBER_TEL', '+12014314275'),
+    'telephone' => env('CONTACT_NUMBER_TEL', '+12014314320'),
     'price_range' => '$$',
     // Square brand mark for schema / Google SERP brand icon (min 112x112, crawlable PNG).
     'logo' => '/assets/img/logo/fav-icon.png',

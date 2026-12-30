@@ -73,7 +73,7 @@ return [
     'pages' => [
         'home' => [
             'type' => 'WebPage',
-            'name' => 'ALAR Chauffeur Service — Edison NJ | (201) 431-4275',
+            'name' => 'ALAR Chauffeur Service — Edison NJ | (201) 431-4320',
             'description' => 'Official ALAR Chauffeur Service desk in Edison, NJ. Private chauffeurs for JFK, LGA & EWR—confirmed rate, flight tracking. Book online or call the desk 24/7.',
             'keywords' => 'chauffeur service, chauffeur service New Jersey, luxury chauffeur service, black car service NJ, private chauffeur NJ, hourly chauffeur, Alar Chauffeur Service',
             'service_type' => 'Chauffeur service',
@@ -495,7 +495,7 @@ return [
         'contact-us' => [
             'type' => 'ContactPage',
             'name' => 'Contact Alar: Talk to a Real Dispatcher 24/7 | Edison NJ',
-            'description' => 'Need a ride now or a quote for later? Call (201) 431-4275 or send a request. Our Edison, NJ desk confirms every booking before dispatch, day or night.',
+            'description' => 'Need a ride now or a quote for later? Call (201) 431-4320 or send a request. Our Edison, NJ desk confirms every booking before dispatch, day or night.',
             'keywords' => 'contact chauffeur service New Jersey, contact Alar Chauffeur Service, Edison NJ limo phone, book airport car service, Tri-State chauffeur desk',
             'crumbs' => [['label' => 'Contact Us']],
         ],

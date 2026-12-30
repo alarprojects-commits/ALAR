@@ -69,7 +69,7 @@
           "name": "How can I book a professional chauffeur in New York?",
           "acceptedAnswer": {
             "@@type": "Answer",
-            "text": "You can book a chauffeur service in New York through our online reservation system at alarchauffeurservice.com, by calling (201) 431-4275, or contacting us via WhatsApp. Advance reservations are recommended for airport transfers and special events."
+            "text": "You can book a chauffeur service in New York through our online reservation system at alarchauffeurservice.com, by calling (201) 431-4320, or contacting us via WhatsApp. Advance reservations are recommended for airport transfers and special events."
           }
         },
         {
@@ -341,7 +341,7 @@
                                     </div>
                                     <div id="collapseOne" class="collapse show" aria-labelledby="headingOne" data-parent="#nyFaqAccordion">
                                         <div class="card-body">
-                                            You can book a chauffeur service in New York through our online reservation system at alarchauffeurservice.com, by calling (201) 431-4275, or contacting us via WhatsApp. Advance reservations are recommended for airport transfers and special events.
+                                            You can book a chauffeur service in New York through our online reservation system at alarchauffeurservice.com, by calling (201) 431-4320, or contacting us via WhatsApp. Advance reservations are recommended for airport transfers and special events.
                                         </div>
                                     </div>
                                 </div>
